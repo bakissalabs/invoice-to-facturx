@@ -8,6 +8,7 @@ SHA-256 and the verdicts, without times or dates, so the same files always give 
 from __future__ import annotations
 
 import json
+import os
 import re
 import subprocess
 from pathlib import Path
@@ -20,7 +21,8 @@ from invoice_to_facturx import dataset
 REPORT = Path("reports/validation.json")
 RAW_DIR = Path("build/validation")
 VALIDATOR = "Mustang 2.17.0 (veraPDF embedded), container `validator`"
-COMMAND = ("docker", "compose", "run", "--rm", "--build", "validator", "/in", "/out")
+SOME_INVALID = 3
+"""Exit code of the validator when it ran and some file is invalid."""
 
 FLAVOUR = re.compile(r"flavour=(\w+)")
 COMPLIANT = re.compile(r"isCompliant=(true|false)")
@@ -38,9 +40,14 @@ def run(raw_dir: Path = RAW_DIR) -> None:
     raw_dir.mkdir(parents=True, exist_ok=True)
     for old in raw_dir.glob("*.xml"):
         old.unlink()
-    result = subprocess.run(COMMAND, capture_output=True, text=True, check=False)  # noqa: S603
-    # Exit 1 means some file is invalid: that is a result, read from the reports.
-    if result.returncode not in (0, 1):
+    # Run as the calling user, so the container can write the reports to the bind mount.
+    user = f"{os.getuid()}:{os.getgid()}"
+    command = ("docker", "compose", "run", "--rm", "--build", "--user", user, "validator")
+    result = subprocess.run(  # noqa: S603
+        (*command, "/in", "/out"), capture_output=True, text=True, check=False
+    )
+    # SOME_INVALID is a result, read from the reports; any other failure is not.
+    if result.returncode not in (0, SOME_INVALID):
         raise ValidationError(f"validator failed ({result.returncode}): {result.stderr[-2000:]}")
 
 

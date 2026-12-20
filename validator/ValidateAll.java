@@ -10,9 +10,12 @@ import org.mustangproject.validator.ZUGFeRDValidator;
  * Validates every PDF of a directory in one JVM and writes one Mustang XML report per file.
  *
  * <p>Usage: {@code ValidateAll <input dir> <report dir>}. Prints {@code <file> valid|invalid}
- * per file and exits with 1 if any file is invalid.
+ * per file and exits with 3 if any file is invalid. Any other non-zero exit is a failure of the
+ * validator itself, not a verdict.
  */
 public final class ValidateAll {
+  private static final int SOME_INVALID = 3;
+
   private ValidateAll() {}
 
   public static void main(String[] args) throws IOException {
@@ -30,13 +33,21 @@ public final class ValidateAll {
     boolean allValid = true;
     for (Path file : files) {
       ZUGFeRDValidator validator = new ZUGFeRDValidator();
-      String report = validator.validate(file.toString());
-      boolean valid = validator.wasCompletelyValid();
+      String report;
+      boolean valid;
+      try {
+        report = validator.validate(file.toString());
+        valid = validator.wasCompletelyValid();
+      } catch (RuntimeException e) {
+        // One unreadable file is a verdict on that file; the others are still checked.
+        report = "<validation><error>" + e + "</error><summary status=\"invalid\"/></validation>";
+        valid = false;
+      }
       allValid &= valid;
       String name = file.getFileName().toString().replaceAll("\\.pdf$", ".xml");
       Files.writeString(reports.resolve(name), report, StandardCharsets.UTF_8);
       System.out.println(file.getFileName() + " " + (valid ? "valid" : "invalid"));
     }
-    System.exit(allValid ? 0 : 1);
+    System.exit(allValid ? 0 : SOME_INVALID);
   }
 }
