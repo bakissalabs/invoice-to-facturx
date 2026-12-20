@@ -44,6 +44,16 @@ def check(directory: Path = SOURCE_DIR) -> None:
         raise SourceError(f"{directory / INVOICES} does not match its manifest")
 
 
+def descriptor() -> dict[str, str]:
+    """Where the invoices come from, as written in the dataset's manifest and ground truth."""
+    return {
+        "repository": REPOSITORY,
+        "commit": COMMIT,
+        "version": VERSION,
+        "manifest_sha256": MANIFEST_SHA256,
+    }
+
+
 def _party(data: dict[str, str]) -> Party:
     return Party(
         name=data["name"],

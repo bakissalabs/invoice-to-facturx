@@ -147,6 +147,8 @@ def _amount_note(invoice: Invoice, rng: random.Random) -> Annotation:
 def _correction(invoice: Invoice, rng: random.Random) -> Annotation:
     """The amount due struck through by hand and another one written next to it."""
     other = invoice.grand_total - money(rng.choice((10, 20, 50, 100, 150)))
+    if other <= 0:
+        other = money(invoice.grand_total / 2)
     return Annotation("correction", formats.amount(other), "total_due")
 
 

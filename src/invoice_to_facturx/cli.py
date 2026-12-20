@@ -30,6 +30,7 @@ def _verify(args: argparse.Namespace) -> int:
     extra = sorted(
         f"{folder}/{path.name}"
         for folder in ("facturx", "photos")
+        if (args.dir / folder).is_dir()
         for path in (args.dir / folder).iterdir()
         if f"{folder}/{path.name}" not in files
     )

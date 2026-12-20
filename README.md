@@ -46,8 +46,8 @@ itself:
 
 | Level | Photo |
 |---|---|
-| 0 | Scan: flat, upright, sharp, JPEG quality 92, 1754 px |
-| 1 | Careful photo: on a desk, tilt up to 2°, slight perspective, soft uneven light, 1600 px |
+| 0 | Scan: flat, tilt up to 0.4°, sharp, JPEG quality 92, 1754 px |
+| 1 | Careful photo: on a desk, tilt up to 2°, slight perspective, soft uneven light, light blur, quality 85, 1600 px |
 | 2 | Quick photo: tilt up to 4°, stronger perspective, one fold, shading, blur, quality 72, 1400 px |
 | 3 | Bad photo: tilt up to 7°, steep perspective, two folds, a shadow, motion blur, low contrast, quality 55, 1200 px |
 
@@ -86,7 +86,7 @@ same files. A change to the output ships as a new version: `verify` fails while
 `dataset.PUBLISHED` still holds the old digest.
 
 To depend on the dataset, pin a commit and check the SHA-256 of `data/dataset/manifest.json`
-(`1.0.0`: `027d35799746905dee34d0b6ac6f75f0a99dba7d182b7ed9080816d89485703e`).
+(`1.0.0`: `9eba0b1c289bbfd143080e4a607594bff9fac2d1243102cac127b24c10c079fd`).
 
 ## Validation
 

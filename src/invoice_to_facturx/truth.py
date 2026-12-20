@@ -5,7 +5,7 @@ from __future__ import annotations
 from decimal import Decimal
 from typing import Any
 
-from invoice_to_facturx import derive, source
+from invoice_to_facturx import cii, derive, source
 from invoice_to_facturx.derive import Sample
 from invoice_to_facturx.models import Allowance, Invoice, Party
 
@@ -32,7 +32,8 @@ FIELDS = {
 }
 
 LEVELS = {
-    "0": "scan: flat page, upright, sharp, light sensor noise, JPEG quality 92, 1754 px",
+    "0": "scan: flat page, tilt up to 0.4 degree, sharp, light sensor noise, JPEG quality 92, "
+    "1754 px",
     "1": "careful photo: page on a desk, tilt up to 2 degrees, slight perspective, soft uneven "
     "light, light blur, JPEG quality 85, 1600 px",
     "2": "quick photo: tilt up to 4 degrees, stronger perspective, one fold across the page, "
@@ -100,7 +101,7 @@ def fields(invoice: Invoice) -> dict[str, Any]:
     """What the invoice says, field by field: the extractor's target."""
     return {
         "number": invoice.number,
-        "type_code": "380",
+        "type_code": cii.INVOICE_TYPE,
         "issue_date": invoice.issue_date.isoformat(),
         "due_date": invoice.due_date.isoformat(),
         "currency": invoice.currency,
@@ -163,12 +164,7 @@ def document(entries: list[dict[str, Any]], seed: int) -> dict[str, Any]:
     return {
         "version": derive.VERSION,
         "seed": seed,
-        "source": {
-            "repository": source.REPOSITORY,
-            "commit": source.COMMIT,
-            "version": source.VERSION,
-            "manifest_sha256": source.MANIFEST_SHA256,
-        },
+        "source": source.descriptor(),
         "fields": FIELDS,
         "noise_levels": LEVELS,
         "layouts": LAYOUTS,

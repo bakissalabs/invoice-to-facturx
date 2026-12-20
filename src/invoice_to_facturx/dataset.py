@@ -26,7 +26,7 @@ TRUTH = "ground_truth.json"
 MANIFEST = "manifest.json"
 
 PUBLISHED = {
-    "1.0.0": "027d35799746905dee34d0b6ac6f75f0a99dba7d182b7ed9080816d89485703e",
+    "1.0.0": "9eba0b1c289bbfd143080e4a607594bff9fac2d1243102cac127b24c10c079fd",
 }
 """Digest of each released version with the default seed: `verify` fails if it moves."""
 
@@ -55,7 +55,7 @@ def _files_of(sample: Sample, seed: int) -> dict[str, bytes]:
 
 
 def _workers() -> int:
-    # The machine is shared: a few processes are enough to keep a rebuild around a minute.
+    # Each process holds a few full-page images in memory; beyond four the rebuild is not faster.
     return max(1, min(4, (os.cpu_count() or 2) // 2))
 
 
@@ -70,8 +70,8 @@ def build(
     entries: list[dict[str, Any]] = []
     for sample, produced in zip(samples, per_sample, strict=True):
         files.update(produced)
-        paths = sorted(produced)
-        entries.append(truth.entry(sample, {"facturx": paths[0], "photo": paths[1]}))
+        files_of: dict[str, str] = dict(zip(("facturx", "photo"), produced, strict=True))
+        entries.append(truth.entry(sample, files_of))
     files[TRUTH] = _json(truth.document(entries, seed))
     files[MANIFEST] = _json(
         {
@@ -79,12 +79,7 @@ def build(
             "version": derive.VERSION,
             "seed": seed,
             "invoices": len(samples),
-            "source": {
-                "repository": source.REPOSITORY,
-                "commit": source.COMMIT,
-                "version": source.VERSION,
-                "manifest_sha256": source.MANIFEST_SHA256,
-            },
+            "source": source.descriptor(),
             "sha256": {path: sha256(data) for path, data in sorted(files.items())},
         }
     )

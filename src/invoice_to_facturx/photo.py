@@ -4,7 +4,7 @@ Four noise levels, from a flat scan to a hurried phone shot:
 
 | Level | Name | What the camera does |
 |---|---|---|
-| 0 | scan | flat page, upright, sharp, light sensor noise, JPEG quality 92 |
+| 0 | scan | flat page, tilt up to 0.4 degree, sharp, light sensor noise, JPEG quality 92 |
 | 1 | careful photo | page on a desk, slight tilt and perspective, soft uneven light, light blur |
 | 2 | quick photo | stronger perspective, one fold across the page, shading, blur, JPEG quality 72 |
 | 3 | bad photo | steep perspective, two folds, a shadow, motion blur, low contrast, heavy JPEG |
@@ -19,7 +19,6 @@ import hashlib
 import io
 import random
 from dataclasses import dataclass
-from pathlib import Path
 
 import numpy as np
 import pypdfium2 as pdfium
@@ -321,14 +320,3 @@ def photograph(
     buffer = io.BytesIO()
     image.save(buffer, "JPEG", quality=level.quality, optimize=False, progressive=False)
     return buffer.getvalue()
-
-
-def save_preview(images: list[bytes], path: Path) -> None:
-    """A contact sheet of photos, for looking at the dataset."""
-    thumbs = [Image.open(io.BytesIO(data)).convert("RGB") for data in images]
-    for thumb in thumbs:
-        thumb.thumbnail((600, 800))
-    sheet = Image.new("RGB", (600 * len(thumbs), 800), "white")
-    for index, thumb in enumerate(thumbs):
-        sheet.paste(thumb, (600 * index, 0))
-    sheet.save(path)

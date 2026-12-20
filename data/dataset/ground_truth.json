@@ -10036,7 +10036,7 @@
     "letter": "a letter: no table, one sentence per line, VAT written out; amounts `1 234,56 €`, dates `31.07.2026`"
   },
   "noise_levels": {
-    "0": "scan: flat page, upright, sharp, light sensor noise, JPEG quality 92, 1754 px",
+    "0": "scan: flat page, tilt up to 0.4 degree, sharp, light sensor noise, JPEG quality 92, 1754 px",
     "1": "careful photo: page on a desk, tilt up to 2 degrees, slight perspective, soft uneven light, light blur, JPEG quality 85, 1600 px",
     "2": "quick photo: tilt up to 4 degrees, stronger perspective, one fold across the page, shading, blur, JPEG quality 72, 1400 px",
     "3": "bad photo: tilt up to 7 degrees, steep perspective, two folds, a cast shadow, motion blur, low contrast, JPEG quality 55, 1200 px"

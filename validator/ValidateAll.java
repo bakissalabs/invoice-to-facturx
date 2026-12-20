@@ -18,6 +18,10 @@ public final class ValidateAll {
 
   private ValidateAll() {}
 
+  private static String escape(String text) {
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;");
+  }
+
   public static void main(String[] args) throws IOException {
     if (args.length != 2) {
       System.err.println("usage: ValidateAll <input dir> <report dir>");
@@ -40,7 +44,10 @@ public final class ValidateAll {
         valid = validator.wasCompletelyValid();
       } catch (RuntimeException e) {
         // One unreadable file is a verdict on that file; the others are still checked.
-        report = "<validation><error>" + e + "</error><summary status=\"invalid\"/></validation>";
+        report =
+            "<validation><error>"
+                + escape(e.toString())
+                + "</error><summary status=\"invalid\"/></validation>";
         valid = false;
       }
       allValid &= valid;
