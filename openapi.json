@@ -1,0 +1,1400 @@
+{
+  "components": {
+    "schemas": {
+      "Body_create_extraction_extractions_post": {
+        "properties": {
+          "dataset_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Or an invoice of the dataset, e.g. INV-001",
+            "title": "Dataset Id"
+          },
+          "photo": {
+            "anyOf": [
+              {
+                "contentMediaType": "application/octet-stream",
+                "format": "binary",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "JPEG or PNG of one invoice",
+            "title": "Photo"
+          }
+        },
+        "title": "Body_create_extraction_extractions_post",
+        "type": "object"
+      },
+      "DocumentAllowanceOut": {
+        "additionalProperties": false,
+        "properties": {
+          "amount": {
+            "$ref": "#/components/schemas/Num"
+          },
+          "base": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Num"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "percent": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Num"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "title": "Reason",
+            "type": "string"
+          },
+          "vat_rate": {
+            "$ref": "#/components/schemas/Num",
+            "description": "VAT rate of the base the discount lowers"
+          }
+        },
+        "required": [
+          "amount",
+          "reason",
+          "vat_rate",
+          "percent",
+          "base"
+        ],
+        "title": "DocumentAllowanceOut",
+        "type": "object"
+      },
+      "EventOut": {
+        "description": "One step of an extraction's journal, and who took it: system, agent, pa or a reviewer.",
+        "properties": {
+          "actor": {
+            "title": "Actor",
+            "type": "string"
+          },
+          "at": {
+            "title": "At",
+            "type": "string"
+          },
+          "detail": {
+            "additionalProperties": true,
+            "title": "Detail",
+            "type": "object"
+          },
+          "kind": {
+            "title": "Kind",
+            "type": "string"
+          }
+        },
+        "required": [
+          "at",
+          "kind",
+          "actor",
+          "detail"
+        ],
+        "title": "EventOut",
+        "type": "object"
+      },
+      "ExtractedInvoice": {
+        "additionalProperties": false,
+        "description": "Every field of a French invoice the extractor reads, in EN 16931 terms.",
+        "properties": {
+          "allowances": {
+            "description": "discounts at the foot",
+            "items": {
+              "$ref": "#/components/schemas/DocumentAllowanceOut"
+            },
+            "title": "Allowances",
+            "type": "array"
+          },
+          "buyer": {
+            "$ref": "#/components/schemas/PartyOut"
+          },
+          "currency": {
+            "description": "ISO 4217, EUR",
+            "title": "Currency",
+            "type": "string"
+          },
+          "due_date": {
+            "description": "YYYY-MM-DD",
+            "title": "Due Date",
+            "type": "string"
+          },
+          "iban": {
+            "description": "seller IBAN, no spaces",
+            "title": "Iban",
+            "type": "string"
+          },
+          "issue_date": {
+            "description": "YYYY-MM-DD",
+            "title": "Issue Date",
+            "type": "string"
+          },
+          "lines": {
+            "items": {
+              "$ref": "#/components/schemas/LineOut"
+            },
+            "title": "Lines",
+            "type": "array"
+          },
+          "marks": {
+            "description": "pen notes and stamps, empty if none",
+            "items": {
+              "$ref": "#/components/schemas/MarkOut"
+            },
+            "title": "Marks",
+            "type": "array"
+          },
+          "number": {
+            "title": "Number",
+            "type": "string"
+          },
+          "payment_terms": {
+            "title": "Payment Terms",
+            "type": "string"
+          },
+          "seller": {
+            "$ref": "#/components/schemas/PartyOut"
+          },
+          "totals": {
+            "$ref": "#/components/schemas/TotalsOut"
+          },
+          "vat": {
+            "description": "one entry per VAT rate",
+            "items": {
+              "$ref": "#/components/schemas/VatOut"
+            },
+            "title": "Vat",
+            "type": "array"
+          }
+        },
+        "required": [
+          "number",
+          "issue_date",
+          "due_date",
+          "currency",
+          "seller",
+          "buyer",
+          "iban",
+          "payment_terms",
+          "lines",
+          "allowances",
+          "vat",
+          "totals",
+          "marks"
+        ],
+        "title": "ExtractedInvoice",
+        "type": "object"
+      },
+      "Extraction": {
+        "description": "One extraction in full: what was read, what failed, what happened.",
+        "properties": {
+          "cost_usd": {
+            "title": "Cost Usd",
+            "type": "number"
+          },
+          "created_at": {
+            "title": "Created At",
+            "type": "string"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "events": {
+            "items": {
+              "$ref": "#/components/schemas/EventOut"
+            },
+            "title": "Events",
+            "type": "array"
+          },
+          "facturx_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Facturx Url"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ExtractedInvoice"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "flow_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Flow Id"
+          },
+          "grand_total": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Grand Total"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "invoice_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Invoice Number"
+          },
+          "issues": {
+            "items": {
+              "$ref": "#/components/schemas/IssueOut"
+            },
+            "title": "Issues",
+            "type": "array"
+          },
+          "model": {
+            "title": "Model",
+            "type": "string"
+          },
+          "model_seconds": {
+            "title": "Model Seconds",
+            "type": "number"
+          },
+          "pa_status": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PAStatus"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "photo_url": {
+            "title": "Photo Url",
+            "type": "string"
+          },
+          "provider": {
+            "title": "Provider",
+            "type": "string"
+          },
+          "retries": {
+            "title": "Retries",
+            "type": "integer"
+          },
+          "review_reasons": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Review Reasons",
+            "type": "array"
+          },
+          "seller_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seller Name"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/Status"
+          },
+          "updated_at": {
+            "title": "Updated At",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "created_at",
+          "updated_at",
+          "source",
+          "status",
+          "invoice_number",
+          "seller_name",
+          "grand_total",
+          "review_reasons",
+          "pa_status",
+          "provider",
+          "model",
+          "fields",
+          "issues",
+          "retries",
+          "cost_usd",
+          "model_seconds",
+          "flow_id",
+          "error",
+          "photo_url",
+          "facturx_url",
+          "events"
+        ],
+        "title": "Extraction",
+        "type": "object"
+      },
+      "ExtractionSummary": {
+        "description": "One extraction, as listed.",
+        "properties": {
+          "created_at": {
+            "title": "Created At",
+            "type": "string"
+          },
+          "grand_total": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Grand Total"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "invoice_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Invoice Number"
+          },
+          "pa_status": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PAStatus"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "review_reasons": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Review Reasons",
+            "type": "array"
+          },
+          "seller_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seller Name"
+          },
+          "source": {
+            "title": "Source",
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/Status"
+          },
+          "updated_at": {
+            "title": "Updated At",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "created_at",
+          "updated_at",
+          "source",
+          "status",
+          "invoice_number",
+          "seller_name",
+          "grand_total",
+          "review_reasons",
+          "pa_status"
+        ],
+        "title": "ExtractionSummary",
+        "type": "object"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "title": "Detail",
+            "type": "array"
+          }
+        },
+        "title": "HTTPValidationError",
+        "type": "object"
+      },
+      "IssueOut": {
+        "description": "A failed check: what is wrong, and the fields it involves.",
+        "properties": {
+          "code": {
+            "title": "Code",
+            "type": "string"
+          },
+          "fields": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Fields",
+            "type": "array"
+          },
+          "message": {
+            "title": "Message",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "fields",
+          "message"
+        ],
+        "title": "IssueOut",
+        "type": "object"
+      },
+      "LineAllowanceOut": {
+        "additionalProperties": false,
+        "properties": {
+          "amount": {
+            "$ref": "#/components/schemas/Num"
+          },
+          "base": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Num"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "percent": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Num"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "title": "Reason",
+            "type": "string"
+          }
+        },
+        "required": [
+          "amount",
+          "reason",
+          "percent",
+          "base"
+        ],
+        "title": "LineAllowanceOut",
+        "type": "object"
+      },
+      "LineOut": {
+        "additionalProperties": false,
+        "properties": {
+          "allowance": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/LineAllowanceOut"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "the line's discount, if printed"
+          },
+          "description": {
+            "title": "Description",
+            "type": "string"
+          },
+          "net_amount": {
+            "$ref": "#/components/schemas/Num",
+            "description": "line total excluding VAT, after its discount"
+          },
+          "number": {
+            "title": "Number",
+            "type": "integer"
+          },
+          "quantity": {
+            "$ref": "#/components/schemas/Num"
+          },
+          "unit_code": {
+            "description": "C62 for units (u., pièce, forfait), DAY for days (jour), MON for months",
+            "enum": [
+              "C62",
+              "DAY",
+              "MON"
+            ],
+            "title": "Unit Code",
+            "type": "string"
+          },
+          "unit_price": {
+            "$ref": "#/components/schemas/Num",
+            "description": "price of one unit before any line discount"
+          },
+          "vat_rate": {
+            "$ref": "#/components/schemas/Num",
+            "description": "percent, e.g. 20, 10, 5.5"
+          }
+        },
+        "required": [
+          "number",
+          "description",
+          "quantity",
+          "unit_code",
+          "unit_price",
+          "vat_rate",
+          "net_amount",
+          "allowance"
+        ],
+        "title": "LineOut",
+        "type": "object"
+      },
+      "MarkOut": {
+        "additionalProperties": false,
+        "description": "Something written or stamped on the paper after printing.",
+        "properties": {
+          "kind": {
+            "description": "note: pen note without amount; amount: pen note with an amount; correction: a printed amount struck through and rewritten by hand; stamp: rubber stamp",
+            "enum": [
+              "note",
+              "amount",
+              "correction",
+              "stamp"
+            ],
+            "title": "Kind",
+            "type": "string"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind",
+          "text"
+        ],
+        "title": "MarkOut",
+        "type": "object"
+      },
+      "Num": {
+        "pattern": "^-?[0-9]+(\\.[0-9]+)?$",
+        "type": "string"
+      },
+      "PAStatus": {
+        "description": "The last lifecycle status the PA sent for the invoice (XP Z12-013, BR-FR-CDV-CL-06).",
+        "properties": {
+          "at": {
+            "title": "At",
+            "type": "string"
+          },
+          "code": {
+            "examples": [
+              "205"
+            ],
+            "title": "Code",
+            "type": "string"
+          },
+          "name": {
+            "examples": [
+              "Approved"
+            ],
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "name",
+          "at"
+        ],
+        "title": "PAStatus",
+        "type": "object"
+      },
+      "PartyOut": {
+        "additionalProperties": false,
+        "properties": {
+          "city": {
+            "title": "City",
+            "type": "string"
+          },
+          "country": {
+            "description": "ISO 3166-1 alpha-2, FR for France",
+            "title": "Country",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "postcode": {
+            "title": "Postcode",
+            "type": "string"
+          },
+          "siren": {
+            "description": "9 digits, no spaces",
+            "title": "Siren",
+            "type": "string"
+          },
+          "street": {
+            "title": "Street",
+            "type": "string"
+          },
+          "vat_id": {
+            "description": "intra-community VAT number, e.g. FR12345678901, no spaces",
+            "title": "Vat Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "siren",
+          "vat_id",
+          "street",
+          "postcode",
+          "city",
+          "country"
+        ],
+        "title": "PartyOut",
+        "type": "object"
+      },
+      "ReviewAnswer": {
+        "description": "A reviewer's decision. `correct` carries the whole invoice as the reviewer reads it.",
+        "properties": {
+          "action": {
+            "enum": [
+              "approve",
+              "correct",
+              "reject"
+            ],
+            "title": "Action",
+            "type": "string"
+          },
+          "fields": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ExtractedInvoice"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "note": {
+            "default": "",
+            "maxLength": 1000,
+            "title": "Note",
+            "type": "string"
+          },
+          "reviewer": {
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Reviewer",
+            "type": "string"
+          }
+        },
+        "required": [
+          "action",
+          "reviewer"
+        ],
+        "title": "ReviewAnswer",
+        "type": "object"
+      },
+      "Status": {
+        "enum": [
+          "queued",
+          "extracting",
+          "review",
+          "generating",
+          "generated",
+          "submitting",
+          "submitted",
+          "rejected",
+          "failed",
+          "submit_failed"
+        ],
+        "type": "string"
+      },
+      "TotalsOut": {
+        "additionalProperties": false,
+        "properties": {
+          "allowance_total": {
+            "$ref": "#/components/schemas/Num",
+            "description": "sum of document discounts, 0.00 if none"
+          },
+          "amount_due": {
+            "$ref": "#/components/schemas/Num",
+            "description": "the PRINTED amount due, never a handwritten one"
+          },
+          "grand_total": {
+            "$ref": "#/components/schemas/Num",
+            "description": "total including VAT"
+          },
+          "line_total": {
+            "$ref": "#/components/schemas/Num",
+            "description": "sum of line net amounts"
+          },
+          "tax_basis": {
+            "$ref": "#/components/schemas/Num",
+            "description": "total excluding VAT"
+          },
+          "tax_total": {
+            "$ref": "#/components/schemas/Num"
+          }
+        },
+        "required": [
+          "line_total",
+          "allowance_total",
+          "tax_basis",
+          "tax_total",
+          "grand_total",
+          "amount_due"
+        ],
+        "title": "TotalsOut",
+        "type": "object"
+      },
+      "ValidationError": {
+        "properties": {
+          "ctx": {
+            "title": "Context",
+            "type": "object"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "title": "Location",
+            "type": "array"
+          },
+          "msg": {
+            "title": "Message",
+            "type": "string"
+          },
+          "type": {
+            "title": "Error Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError",
+        "type": "object"
+      },
+      "VatOut": {
+        "additionalProperties": false,
+        "properties": {
+          "rate": {
+            "$ref": "#/components/schemas/Num"
+          },
+          "tax_amount": {
+            "$ref": "#/components/schemas/Num"
+          },
+          "taxable_amount": {
+            "$ref": "#/components/schemas/Num"
+          }
+        },
+        "required": [
+          "rate",
+          "taxable_amount",
+          "tax_amount"
+        ],
+        "title": "VatOut",
+        "type": "object"
+      }
+    }
+  },
+  "info": {
+    "summary": "Photos of French invoices in, validated Factur-X deposited on a PA out.",
+    "title": "invoice-to-facturx",
+    "version": "0.1.0.dev0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/extractions": {
+      "get": {
+        "description": "Most recent first. `status=review` is the review queue.",
+        "operationId": "list_extractions_extractions_get",
+        "parameters": [
+          {
+            "description": "one of queued, extracting, review, generating, generated, submitting, submitted, rejected, failed, submit_failed",
+            "in": "query",
+            "name": "status",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/Status"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "one of queued, extracting, review, generating, generated, submitting, submitted, rejected, failed, submit_failed",
+              "title": "Status"
+            }
+          },
+          {
+            "in": "query",
+            "name": "limit",
+            "required": false,
+            "schema": {
+              "default": 100,
+              "maximum": 500,
+              "minimum": 1,
+              "title": "Limit",
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/ExtractionSummary"
+                  },
+                  "title": "Response List Extractions Extractions Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "List Extractions"
+      },
+      "post": {
+        "description": "Queue a photo for extraction. Poll the extraction until its status stops moving.",
+        "operationId": "create_extraction_extractions_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_create_extraction_extractions_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Extraction"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Create Extraction"
+      }
+    },
+    "/extractions/{extraction_id}": {
+      "get": {
+        "description": "One extraction in full: fields read, failed checks, journal, PA status.",
+        "operationId": "get_extraction_extractions__extraction_id__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "extraction_id",
+            "required": true,
+            "schema": {
+              "title": "Extraction Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Extraction"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Get Extraction"
+      }
+    },
+    "/extractions/{extraction_id}/facturx": {
+      "get": {
+        "description": "The generated Factur-X, once the invoice passed its checks or its review.",
+        "operationId": "extraction_facturx_extractions__extraction_id__facturx_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "extraction_id",
+            "required": true,
+            "schema": {
+              "title": "Extraction Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Extraction Facturx"
+      }
+    },
+    "/extractions/{extraction_id}/photo": {
+      "get": {
+        "description": "The photo as it was sent, JPEG or PNG.",
+        "operationId": "extraction_photo_extractions__extraction_id__photo_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "extraction_id",
+            "required": true,
+            "schema": {
+              "title": "Extraction Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Extraction Photo"
+      }
+    },
+    "/extractions/{extraction_id}/review": {
+      "post": {
+        "description": "Approve, correct or reject an extraction waiting for review. A correction must pass\nevery check; approval is refused while a check fails.",
+        "operationId": "review_extraction_extractions__extraction_id__review_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "extraction_id",
+            "required": true,
+            "schema": {
+              "title": "Extraction Id",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReviewAnswer"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Extraction"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Review Extraction"
+      }
+    },
+    "/extractions/{extraction_id}/submit": {
+      "post": {
+        "description": "Deposit again a Factur-X the PA refused or could not receive.",
+        "operationId": "resubmit_extraction_extractions__extraction_id__submit_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "extraction_id",
+            "required": true,
+            "schema": {
+              "title": "Extraction Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Extraction"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Resubmit Extraction"
+      }
+    },
+    "/health": {
+      "get": {
+        "description": "Liveness, and the version of the dataset served.",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "title": "Response Health Health Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Health"
+      }
+    },
+    "/invoices": {
+      "get": {
+        "description": "Invoices of the dataset with their difficulty, filtered by noise level, layout or trap.",
+        "operationId": "invoices_invoices_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "noise",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "maximum": 3,
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Noise"
+            }
+          },
+          {
+            "in": "query",
+            "name": "layout",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Layout"
+            }
+          },
+          {
+            "in": "query",
+            "name": "trap",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Trap"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "additionalProperties": true,
+                    "type": "object"
+                  },
+                  "title": "Response Invoices Invoices Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Invoices"
+      }
+    },
+    "/invoices/{invoice_id}": {
+      "get": {
+        "description": "The ground truth of one invoice of the dataset.",
+        "operationId": "invoice_invoices__invoice_id__get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "invoice_id",
+            "required": true,
+            "schema": {
+              "title": "Invoice Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Invoice Invoices  Invoice Id  Get",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Invoice"
+      }
+    },
+    "/invoices/{invoice_id}/facturx": {
+      "get": {
+        "description": "The reference Factur-X of one invoice of the dataset.",
+        "operationId": "invoice_facturx_invoices__invoice_id__facturx_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "invoice_id",
+            "required": true,
+            "schema": {
+              "title": "Invoice Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Invoice Facturx"
+      }
+    },
+    "/invoices/{invoice_id}/photo": {
+      "get": {
+        "description": "The noisy photo of one invoice of the dataset, JPEG.",
+        "operationId": "invoice_photo_invoices__invoice_id__photo_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "invoice_id",
+            "required": true,
+            "schema": {
+              "title": "Invoice Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            },
+            "description": "Validation Error"
+          }
+        },
+        "summary": "Invoice Photo"
+      }
+    }
+  }
+}

@@ -1,12 +1,15 @@
-"""Command line: `facturx-data generate | verify | validate [--check]`."""
+"""Command line: `facturx-data generate | verify | validate | bench | openapi`."""
 
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
 from invoice_to_facturx import dataset, derive, source, validation
+from invoice_to_facturx.agent import bench
+from invoice_to_facturx.llm.replay import recorded
 
 
 def _generate(args: argparse.Namespace) -> int:
@@ -61,6 +64,62 @@ def _validate(args: argparse.Namespace) -> int:
     return 0 if data["valid"] == data["total"] else 1
 
 
+def _bench(args: argparse.Namespace) -> int:
+    """Score the graph on the dataset, from recorded answers unless `--record`."""
+    provider = recorded(args.provider, "record" if args.record else "replay")
+    report = bench.run(provider, args.ids or None)
+    if args.record and not args.ids:
+        print(f"dropped {provider.prune()} recorded answers no longer asked for")
+    text, md = bench.render_json(report), bench.markdown(report)
+    paths = (bench.REPORT_JSON, bench.REPORT_MD)
+    if args.provider != "local":
+        paths = tuple(p.with_stem(f"{p.stem}-{args.provider}") for p in paths)
+    if args.ids:
+        print(md)
+        return 0
+    if args.check:
+        stale = [
+            p
+            for p, body in zip(paths, (text, md), strict=True)
+            if not p.is_file() or p.read_text(encoding="utf-8") != body
+        ]
+        if stale:
+            print(f"{', '.join(map(str, stale))} out of date; run `make bench`")
+            return 1
+    else:
+        for path, body in zip(paths, (text, md), strict=True):
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(body, encoding="utf-8")
+    overall = report["overall"]
+    print(
+        f"{overall['invoices']} invoices: {overall['field_accuracy']} % of fields right, "
+        f"{overall['review_share']} % to review, {overall['silent_errors']} silent errors"
+    )
+    return 0
+
+
+OPENAPI = Path("openapi.json")
+
+
+def openapi_text() -> str:
+    """The API contract as published: sorted keys, so a diff shows what changed."""
+    from invoice_to_facturx.api import app  # noqa: PLC0415 - the API is not needed elsewhere
+
+    return json.dumps(app.openapi(), ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+
+
+def _openapi(args: argparse.Namespace) -> int:
+    text = openapi_text()
+    if args.check:
+        if not OPENAPI.is_file() or OPENAPI.read_text(encoding="utf-8") != text:
+            print(f"{OPENAPI} differs from the API; run `make openapi` if the change is meant")
+            return 1
+    else:
+        OPENAPI.write_text(text, encoding="utf-8")
+    print(f"{OPENAPI}: {len(json.loads(text)['paths'])} paths")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="facturx-data", description=__doc__)
     commands = parser.add_subparsers(required=True)
@@ -79,6 +138,21 @@ def main(argv: list[str] | None = None) -> int:
         "--check", action="store_true", help="fail if reports/validation.json would change"
     )
     validate.set_defaults(run=_validate)
+
+    bench_parser = commands.add_parser("bench", help="score the extraction graph")
+    bench_parser.add_argument("--provider", choices=("local", "claude"), default="local")
+    bench_parser.add_argument(
+        "--record", action="store_true", help="ask the model for answers never recorded"
+    )
+    bench_parser.add_argument(
+        "--check", action="store_true", help="fail if the report would change"
+    )
+    bench_parser.add_argument("ids", nargs="*", help="only these invoices; prints, writes nothing")
+    bench_parser.set_defaults(run=_bench)
+
+    contract = commands.add_parser("openapi", help="write the API contract to openapi.json")
+    contract.add_argument("--check", action="store_true", help="fail if openapi.json would change")
+    contract.set_defaults(run=_openapi)
 
     args = parser.parse_args(argv)
     return args.run(args)

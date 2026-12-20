@@ -1,26 +1,115 @@
 # invoice-to-facturx
 
 Turns photos of French invoices into Factur-X files (EN 16931) that pass the official
-validators. This first part ships the test bed: 99 invoices, each as a noisy photo, a validated
-Factur-X and a field-by-field ground truth.
+validators, then deposits them on an e-invoicing platform (PA) and follows their status. It ships
+the test bed (99 invoices, each as a noisy photo, a validated Factur-X and a field-by-field ground
+truth) and the agent that reads the photos, checks what it read, asks a person when in doubt and
+submits the result.
 
 Technical demo. The author is an integrator, never a certified e-invoicing platform (PA). No
 warranty of tax compliance, no warranty of any kind.
 
 ## Quick start
 
-Needs Python 3.13, [uv](https://docs.astral.sh/uv/) and Docker.
+Needs Python 3.13, [uv](https://docs.astral.sh/uv/), Node 24 and Docker.
 
 ```sh
-make setup      # install dependencies
-make check      # lint, types, tests, dataset replay, Mustang validation (builds the validator)
-make data       # regenerate data/dataset/
-make validate   # validate every Factur-X, rewrite reports/validation.json
-make up         # the dataset over HTTP on http://127.0.0.1:8000 (Docker)
+make setup      # install dependencies (Python and the review front)
+make check      # lint, types, tests, dataset replay, Mustang, bench replay, API contract, front
+make up         # API, review front and PA mock in Docker: http://127.0.0.1:8000
+make e2e        # one photo from the API to the PA's last status, against `make up`
 ```
 
-The API is read-only: `GET /invoices?noise=3&layout=banded&trap=stamp`, `GET /invoices/{id}`
-(ground truth), `GET /invoices/{id}/photo`, `GET /invoices/{id}/facturx`.
+Other targets: `make data` regenerates `data/dataset/`, `make validate` validates every Factur-X,
+`make bench` rewrites the extraction report, `make record` asks the model for what was never
+recorded, `make openapi` rewrites the API contract, `make tracing` starts Langfuse.
+
+## Extraction agent
+
+A [LangGraph](https://langchain-ai.github.io/langgraph/) graph in `src/invoice_to_facturx/agent/`:
+
+1. **OCR**: a vision model transcribes the photo and lists what was written by hand or stamped.
+2. **Extraction**: a second call turns the transcript into a strict Pydantic model; the JSON
+   schema is the model's output grammar, amounts are decimal strings.
+3. **Checks**, deterministic (`checks.py`): EN 16931 sums (line nets, VAT per rate, totals,
+   amount due), French VAT rates, SIREN key, the VAT number derived from the SIREN, IBAN key,
+   dates.
+4. **Targeted retry**: when a check fails, the model reads the photo again for the fields that
+   check names only, with the error spelled out. Two retries at most.
+5. **Review queue**: what still fails, and any amount corrected by hand on the paper, waits for a
+   person. The graph stops (`interrupt`) and resumes from its SQLite checkpoint, even after a
+   restart. The reviewer approves, corrects the fields or rejects; a correction must pass the
+   same checks.
+6. **Generation and deposit**: the fields become the Factur-X of `facturx_pdf.py`, which is
+   deposited on the PA.
+
+The model is local by default: any OpenAI-compatible server at `LOCAL_LLM_URL` (llama.cpp's
+`llama-server` with a Qwen vision model here, thinking off, temperature 0). `EXTRACT_LLM=claude`
+switches to Claude through the Messages API (`ANTHROPIC_API_KEY`). Prices are in
+`llm/pricing.py`; every call adds its cost and time to the extraction.
+
+**Replayed by default.** Every answer of the model is recorded in `replays/<provider>.json`,
+keyed by the SHA-256 of the exact request. `EXTRACT_LLM_MODE=replay` (the default, and what
+`make check` and the tests use) answers from there and fails on a request never recorded;
+`record` asks the model for what is missing; `live` always asks. Recorded answers are traces of
+real runs, so the bench and the tests need neither a model nor a key. With `LANGFUSE_*` set, live
+calls are also traced to Langfuse (`make tracing` runs one locally).
+
+## API
+
+FastAPI, contract frozen in [`openapi.json`](openapi.json): `make check` fails if the code and
+the file differ, `make openapi` rewrites it.
+
+| Endpoint | What it does |
+|---|---|
+| `POST /extractions` | A photo (JPEG or PNG, 15 MB at most), or `dataset_id` for one of the 99 photos; 202 |
+| `GET /extractions?status=review` | The queue, most recent first |
+| `GET /extractions/{id}` | Fields read, failed checks, why it waits, cost, journal, PA status |
+| `GET /extractions/{id}/photo`, `/facturx` | The photo, the Factur-X once generated |
+| `POST /extractions/{id}/review` | `approve`, `correct` with fields, or `reject`, with the reviewer's name; 409 if not waiting, 422 if the fields fail the checks |
+| `POST /extractions/{id}/submit` | Deposit again after the PA refused or failed |
+| `GET /invoices`, `/invoices/{id}`, `/photo`, `/facturx` | The dataset, read-only |
+
+The review front (`web/`, Vite and TypeScript, no framework) is built into `web/dist` and served
+by the API at `/`: the queue with the photo beside the fields, why each one waits, and the list
+of everything sent with its PA status. Light and dark, from 360 px.
+
+The same tools are exposed over MCP for an agent host (`facturx-mcp`, stdio, local only):
+`validate_invoice`, `generate_facturx`, `submit_facturx`.
+
+### Measured
+
+`make bench` runs 40 invoices of the dataset through the graph (ten per noise level, the six
+handwritten corrections included) up to the review decision, from the recorded answers, and
+scores every field against the ground truth: [`reports/extraction.md`](reports/extraction.md).
+Recorded on 20 December 2026 with a Qwen vision model quantized IQ4_XS (32 GB), served by
+llama.cpp on one local machine shared with other work:
+
+| | |
+|---|---|
+| Field accuracy before review | 99.1 % (about 47 fields per invoice) |
+| Invoices read without a single error | 82.5 % |
+| Sent to review | 22.5 %, of which 6/6 handwritten corrections |
+| Silent errors (wrong field, every check passed) | 3 invoices: country codes, a buyer name, payment terms; never an amount |
+| Model time per invoice, median | 44 s; cost 0 |
+
+Amounts are what the checks hold: every wrong amount the model read either was fixed by a
+targeted retry or went to review. Names, addresses and payment terms have no check, so they are
+the silent errors left.
+
+## Deposit on a PA
+
+The PA is [reformock](https://github.com/bakissalabs/reformock), a mock of the AFNOR XP Z12-013
+Flow Service, built by Compose from a pinned commit. The agent gets an OAuth2 token
+(client credentials), deposits the Factur-X as a flow, subscribes once to the lifecycle
+webhooks, and verifies each one (HMAC-SHA256 over body and timestamp, five minutes of tolerance,
+every signing key it was given). A status arrives as a CDAR message; an older or repeated one
+never overwrites a newer. reformock does not read the invoice inside a Factur-X, so the deposit
+also sends the invoice number as a form field.
+
+`make e2e` sends a photo through the whole chain: extraction, review if needed (answered from the
+ground truth), generation, deposit, every status up to 212 Cashed by signed webhook, then Mustang
+on the Factur-X the PA received.
 
 ## Dataset
 

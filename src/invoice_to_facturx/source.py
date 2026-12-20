@@ -3,6 +3,10 @@
 They come from the synthetic dataset of `bakissalabs/bank-reconciliation-agent` (MIT), version
 1.0.0. Its files are copied into `data/source/` unchanged and checked against the SHA-256 of
 its manifest, so the same invoices can be followed from the bank statement to the Factur-X.
+
+That repository's release `v0.1.0` carries this same manifest, byte for byte: fetch the source
+from the tag. `COMMIT` stays the one the dataset was first built from, because the manifest of
+the published dataset records it.
 """
 
 from __future__ import annotations
