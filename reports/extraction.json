@@ -1,0 +1,868 @@
+{
+ "by_noise": {
+  "0": {
+   "auto": 7,
+   "failed": 0,
+   "field_accuracy": 99.8,
+   "invoices": 10,
+   "invoices_exact": 90.0,
+   "review": 3,
+   "review_share": 30.0,
+   "silent_errors": 1
+  },
+  "1": {
+   "auto": 9,
+   "failed": 0,
+   "field_accuracy": 99.5,
+   "invoices": 10,
+   "invoices_exact": 90.0,
+   "review": 1,
+   "review_share": 10.0,
+   "silent_errors": 1
+  },
+  "2": {
+   "auto": 9,
+   "failed": 0,
+   "field_accuracy": 100.0,
+   "invoices": 10,
+   "invoices_exact": 100.0,
+   "review": 1,
+   "review_share": 10.0,
+   "silent_errors": 0
+  },
+  "3": {
+   "auto": 6,
+   "failed": 0,
+   "field_accuracy": 97.3,
+   "invoices": 10,
+   "invoices_exact": 50.0,
+   "review": 4,
+   "review_share": 40.0,
+   "silent_errors": 1
+  }
+ },
+ "cost_usd": 0.0,
+ "fixed_by_retry": 2,
+ "invoices": [
+  {
+   "cost_usd": 0.0,
+   "fields": 56,
+   "first_check_issues": 1,
+   "id": "INV-001",
+   "issues": [
+    "buyer VAT number 'FR05851297267' does not match SIREN 851297267 (expected FR56851297267)"
+   ],
+   "layout": "classic",
+   "model_seconds": 116.55,
+   "noise": 3,
+   "outcome": "review",
+   "retries": 2,
+   "review_expected": false,
+   "traps": [
+    "line_allowance"
+   ],
+   "wrong": [
+    "buyer.country",
+    "buyer.vat_id",
+    "seller.country"
+   ]
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 49,
+   "first_check_issues": 0,
+   "id": "INV-002",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 47.45,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_amount",
+    "handwritten_note",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-003",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 46.12,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 1,
+   "id": "INV-004",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 67.49,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 1,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_amount",
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 49,
+   "first_check_issues": 0,
+   "id": "INV-005",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 54.86,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "line_allowance",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 56,
+   "first_check_issues": 4,
+   "id": "INV-006",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 58.48,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 1,
+   "review_expected": false,
+   "traps": [
+    "line_allowance",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 49,
+   "first_check_issues": 0,
+   "id": "INV-007",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 55.39,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-008",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 60.16,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "no_table",
+    "stamp"
+   ],
+   "wrong": [
+    "payment_terms"
+   ]
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-009",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 42.73,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "dotted_thousands",
+    "handwritten_note",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-010",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 49.29,
+   "noise": 0,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 53,
+   "first_check_issues": 0,
+   "id": "INV-011",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 40.96,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "dotted_thousands",
+    "multi_vat",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 56,
+   "first_check_issues": 1,
+   "id": "INV-012",
+   "issues": [
+    "IBAN 'FR7609999967645796514310229' fails its check digits"
+   ],
+   "layout": "compact",
+   "model_seconds": 46.57,
+   "noise": 3,
+   "outcome": "review",
+   "retries": 2,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_note"
+   ],
+   "wrong": [
+    "iban"
+   ]
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-013",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 57.59,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_note",
+    "line_allowance",
+    "multi_vat",
+    "stamp"
+   ],
+   "wrong": [
+    "buyer.name"
+   ]
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-014",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 97.82,
+   "noise": 2,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "line_allowance",
+    "multi_vat",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 49,
+   "first_check_issues": 0,
+   "id": "INV-015",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 61.22,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_note",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-016",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 69.88,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "line_allowance",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-017",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 63.95,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "dotted_thousands",
+    "handwritten_amount",
+    "handwritten_note",
+    "line_allowance",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-018",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 63.63,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "dotted_thousands",
+    "handwritten_note",
+    "seller_in_footer",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-019",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 44.81,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 53,
+   "first_check_issues": 0,
+   "id": "INV-020",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 63.91,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "line_allowance",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 44,
+   "first_check_issues": 0,
+   "id": "INV-023",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 54.79,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "multi_vat"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 53,
+   "first_check_issues": 0,
+   "id": "INV-024",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 43.88,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_amount",
+    "line_allowance",
+    "multi_vat"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 42,
+   "first_check_issues": 0,
+   "id": "INV-025",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 34.67,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "dotted_thousands",
+    "handwritten_note",
+    "seller_in_footer",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-026",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 33.9,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 60,
+   "first_check_issues": 4,
+   "id": "INV-027",
+   "issues": [
+    "IBAN 'FR7699999987645796514310029' fails its check digits",
+    "line 1: 1 x 1298.46 - 259.69 = 1038.77, not 1298.46",
+    "line 2: 1 x 5851.83 - 1170.37 = 4681.46, not 5851.83",
+    "line 3: 7 x 20.03 - 14.02 = 126.19, not 140.21",
+    "line 4: 1 x 507.09 - 101.42 = 405.67, not 507.09",
+    "VAT 20 %: base 7657.38, lines minus discounts give 7653.32",
+    "VAT 10 %: base 136.15, lines minus discounts give 140.21"
+   ],
+   "layout": "banded",
+   "model_seconds": 68.26,
+   "noise": 3,
+   "outcome": "review",
+   "retries": 2,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "dotted_thousands",
+    "handwritten_note",
+    "multi_vat",
+    "seller_in_footer"
+   ],
+   "wrong": [
+    "allowances[0].vat_rate",
+    "iban",
+    "lines[0].allowance.amount",
+    "lines[1].allowance.amount",
+    "lines[2].allowance.amount",
+    "lines[3].allowance.amount"
+   ]
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-028",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 30.22,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-029",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 26.45,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "dotted_thousands",
+    "handwritten_amount",
+    "handwritten_note",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-030",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 24.52,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "line_allowance",
+    "multi_vat"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-031",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 25.59,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_amount",
+    "handwritten_note",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 37,
+   "first_check_issues": 0,
+   "id": "INV-032",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 21.77,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "document_allowance",
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-034",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 18.71,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-036",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 29.25,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_amount",
+    "handwritten_note",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-037",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 24.03,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-043",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 22.98,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 58,
+   "first_check_issues": 5,
+   "id": "INV-044",
+   "issues": [
+    "IBAN 'FR7699990006687907403686017' fails its check digits",
+    "VAT breakdown has rates [Decimal('10.0'), Decimal('20.0')], lines and discounts use [Decimal('20.0')]",
+    "VAT 20.0 %: base 991.28, lines minus discounts give 1190.83",
+    "VAT 20.0 %: 991.28 x 20.0 % = 198.26, not 198.66",
+    "VAT 10.0 %: base 197.55, lines minus discounts give 0.00"
+   ],
+   "layout": "compact",
+   "model_seconds": 38.12,
+   "noise": 3,
+   "outcome": "review",
+   "retries": 2,
+   "review_expected": true,
+   "traps": [
+    "buyer_first",
+    "handwritten_correction",
+    "handwritten_note",
+    "multi_vat"
+   ],
+   "wrong": [
+    "iban",
+    "lines[0].vat_rate",
+    "vat[2E+1].taxable_amount"
+   ]
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 44,
+   "first_check_issues": 0,
+   "id": "INV-049",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 26.41,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "stamp"
+   ],
+   "wrong": [
+    "buyer.country",
+    "seller.country"
+   ]
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-054",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 26.34,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-074",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 31.21,
+   "noise": 0,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "line_allowance",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 42,
+   "first_check_issues": 0,
+   "id": "INV-086",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 25.5,
+   "noise": 1,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0,
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-088",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 27.13,
+   "noise": 0,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "stamp"
+   ],
+   "wrong": []
+  }
+ ],
+ "max_retries": 2,
+ "model": "qwen4",
+ "model_seconds_median": 44.34,
+ "overall": {
+  "auto": 31,
+  "failed": 0,
+  "field_accuracy": 99.1,
+  "invoices": 40,
+  "invoices_exact": 82.5,
+  "review": 9,
+  "review_share": 22.5,
+  "silent_errors": 3
+ },
+ "params": {
+  "extra_body": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   }
+  },
+  "temperature": 0
+ },
+ "provider": "local",
+ "retried": 6,
+ "review_expected_caught": "6/6"
+}

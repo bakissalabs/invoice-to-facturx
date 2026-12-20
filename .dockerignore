@@ -5,3 +5,6 @@ reports
 **/__pycache__
 build
 data/source
+web/node_modules
+web/dist
+var

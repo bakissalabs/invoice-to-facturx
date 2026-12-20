@@ -98,3 +98,18 @@ redistributed by this repository.
 
 `data/source/` is a verbatim copy of the synthetic invoices of
 https://github.com/bakissalabs/bank-reconciliation-agent, version 1.0.0, MIT, same author.
+
+## Agent, API and review front
+
+Python dependencies, not vendored, pinned in `uv.lock`: LangGraph and its SQLite checkpointer
+(MIT, https://github.com/langchain-ai/langgraph), the MCP Python SDK (MIT,
+https://github.com/modelcontextprotocol/python-sdk), Pydantic (MIT), HTTPX (BSD-3-Clause),
+the OpenAI Python library (Apache-2.0), the Anthropic Python SDK (Apache-2.0), the Langfuse Python SDK
+(MIT), python-multipart (Apache-2.0). The review front is built with Vite and TypeScript
+(MIT and Apache-2.0), pinned in `web/package-lock.json`; nothing of them is shipped but the built
+files.
+
+The PA mock, reformock (MIT, https://github.com/bedis-elacheche/reformock, built from the fork
+https://github.com/bakissalabs/reformock), and
+[Langfuse](https://github.com/langfuse/langfuse) (MIT, its enterprise folders excepted, unused
+here) run as containers under Compose and are not redistributed.
