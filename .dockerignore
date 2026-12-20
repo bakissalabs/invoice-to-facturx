@@ -1,0 +1,7 @@
+.venv
+.git
+.claude
+reports
+**/__pycache__
+build
+data/source

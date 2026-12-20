@@ -1,0 +1,110 @@
+"""Validates every Factur-X of the dataset with Mustang, in its container, and records the result.
+
+Mustang checks the XML against the Factur-X XSD and the EN 16931 Schematron, and the PDF against
+PDF/A-3 with the veraPDF library it embeds. `reports/validation.json` keeps, per file, its
+SHA-256 and the verdicts, without times or dates, so the same files always give the same report.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+from pathlib import Path
+from typing import Any
+
+from lxml import etree
+
+from invoice_to_facturx import dataset
+
+REPORT = Path("reports/validation.json")
+RAW_DIR = Path("build/validation")
+VALIDATOR = "Mustang 2.17.0 (veraPDF embedded), container `validator`"
+COMMAND = ("docker", "compose", "run", "--rm", "--build", "validator", "/in", "/out")
+
+FLAVOUR = re.compile(r"flavour=(\w+)")
+COMPLIANT = re.compile(r"isCompliant=(true|false)")
+RULE_ID = re.compile(r"\[ID ([^\]]+)\]")
+
+type Element = etree._Element  # pyright: ignore[reportPrivateUsage]
+
+
+class ValidationError(Exception):
+    """The validator could not run."""
+
+
+def run(raw_dir: Path = RAW_DIR) -> None:
+    """Run the validator container over `data/dataset/facturx`, one XML report per file."""
+    raw_dir.mkdir(parents=True, exist_ok=True)
+    for old in raw_dir.glob("*.xml"):
+        old.unlink()
+    result = subprocess.run(COMMAND, capture_output=True, text=True, check=False)  # noqa: S603
+    # Exit 1 means some file is invalid: that is a result, read from the reports.
+    if result.returncode not in (0, 1):
+        raise ValidationError(f"validator failed ({result.returncode}): {result.stderr[-2000:]}")
+
+
+def summarize(report: bytes) -> dict[str, Any]:
+    """The verdicts of one Mustang report: overall, PDF/A, XML, and the notices' rule IDs."""
+    root = etree.fromstring(report)
+    pdf = root.find("pdf")
+    xml = root.find("xml")
+    pdf_text = "" if pdf is None else (pdf.text or "")
+    flavour = FLAVOUR.search(pdf_text)
+    compliant = COMPLIANT.search(pdf_text)
+
+    def status(node: Element | None) -> str:
+        found = None if node is None else node.find("summary")
+        return "missing" if found is None else str(found.get("status"))
+
+    notices = sorted(
+        {
+            match.group(1)
+            for notice in root.iter("notice")
+            if (match := RULE_ID.search(notice.text or ""))
+        }
+    )
+    errors = sorted({(error.text or "").strip() for error in root.iter("error")})
+    return {
+        "valid": status(root) == "valid",
+        "pdf": status(pdf),
+        "pdfa": f"PDF/A-{flavour.group(1)}" if flavour else "unknown",
+        "pdfa_compliant": bool(compliant and compliant.group(1) == "true"),
+        "xml": status(xml),
+        "notices": notices,
+        "errors": errors,
+    }
+
+
+def report(raw_dir: Path = RAW_DIR, data_dir: Path = dataset.DATA_DIR) -> dict[str, Any]:
+    """The validation report of the dataset in `data_dir`, from the raw reports in `raw_dir`."""
+    manifest = dataset.load_manifest(data_dir)
+    pdfs = sorted(path for path in manifest["sha256"] if path.startswith("facturx/"))
+    files: dict[str, Any] = {}
+    for path in pdfs:
+        raw = raw_dir / f"{Path(path).stem}.xml"
+        verdict = summarize(raw.read_bytes()) if raw.is_file() else {"valid": False}
+        files[path] = {"sha256": manifest["sha256"][path], **verdict}
+    valid = sum(1 for entry in files.values() if entry["valid"])
+    notices = sorted({n for entry in files.values() for n in entry.get("notices", [])})
+    return {
+        "validator": VALIDATOR,
+        "dataset": {"version": manifest["version"], "manifest_sha256": dataset.digest_of(data_dir)},
+        "checks": [
+            "XSD Factur-X 1.0 EN 16931",
+            "Schematron EN 16931 (CII)",
+            "PDF/A-3 (veraPDF)",
+        ],
+        "notices_note": (
+            "Notices come from the XRechnung (German CIUS) and Peppol rules that Mustang also "
+            "runs; they do not make a file invalid under EN 16931 or Factur-X."
+        ),
+        "total": len(files),
+        "valid": valid,
+        "notices": notices,
+        "files": files,
+    }
+
+
+def render(data: dict[str, Any]) -> str:
+    return json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n"

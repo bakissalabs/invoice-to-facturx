@@ -1,0 +1,15 @@
+name: invoice-to-facturx
+
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+
+  # Run on demand: `make validate`.
+  validator:
+    build: validator
+    profiles: [tools]
+    volumes:
+      - ./data/dataset/facturx:/in:ro
+      - ./build/validation:/out

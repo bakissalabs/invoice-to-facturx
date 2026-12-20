@@ -1,0 +1,1708 @@
+{
+  "checks": [
+    "XSD Factur-X 1.0 EN 16931",
+    "Schematron EN 16931 (CII)",
+    "PDF/A-3 (veraPDF)"
+  ],
+  "dataset": {
+    "manifest_sha256": "027d35799746905dee34d0b6ac6f75f0a99dba7d182b7ed9080816d89485703e",
+    "version": "1.0.0"
+  },
+  "files": {
+    "facturx/INV-001.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "29ff7976584b9bf52654cb555abbbe4ac59d62d328e3efad6b59780a761e2009",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-002.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "a811f3390b42a648c575940b50268b2a913c4dbb6fb7331668783643f56c3b06",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-003.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "ae28d03ece51e30e54aafb9048d0fd10ec35d92cd0b889cd19dfedf360e3bcce",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-004.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "d8433339ff58bee7d5fcc7a3fecfd1f91feec1131c7a2e393b5a37615425782e",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-005.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "e1f1be837b9f51ff6668bf219d1f16f02f8cc173f42a7910954f86588a60f9d1",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-006.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "e4145e90b728557c1b6068b66ee7d91f6308b652451b6e9a70e536fa29231d35",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-007.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "3b9c3535830691c879e4120eec0339065c0c185787438612408f260f7f98a603",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-008.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "40539250bfff45b56f3a4078212e3d2f7adbf6f71cab658c2bd50ab690bd4076",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-009.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "92827d76df5dee96e455778a0721531a019e8861ce8545d37210285eb04bc1b9",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-010.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "7c2ea244d6d470a4495a627664b069b37423403421c3fb7b40e6cbb950cc4243",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-011.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "31f524d02924dc2f0d8c9be06aecf9f0d376be9f64feae526ba437ce17fbb19b",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-012.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "92fc2bb81917d25e3347d86ed011c2968eecadbd1698eb9f9f5ce7e83ac7b001",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-013.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "8c0f86479db1ccad960660a399ebec71858d8ed703ebec1f0f41c01b4d8ab982",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-014.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "6052f440400ac9ca2e88302db60cba8e437945f31c4ee2716cbb1de358427cb5",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-015.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "cf285c755b2537f6c99d7f0663d4f44a565a7a2447f93dc1fefd70085652a91a",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-016.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "63573abffb048db7c7edb86bbb18fea36e06bc8d9c5840f89de4ccef8c2fa2a6",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-017.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "777e873817640c99e3aff007cb518dc9509cc496c0389cd85dbbecea6589e5b9",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-018.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "fce9697c012c4ba84f3e0c2c404eeffe88e839d65378b64bc9bd117d404f8590",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-019.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "2a004e45288c84e203766029b97e8e95c04a6a9c821d2b9300c8dc3d894e1f10",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-020.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "07f6fb782751eeb2a9ea515d74d5bc2af99a5c93958739f97fd9d90614b13b79",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-021.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "1bebd42ed67dd2371d2cd683a406035ed3e45077cd8b5207654a8ac63090b4f1",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-022.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "14d8d43602eba5cd90215ee7cbada69cf246d2dedc80d8cd04e22246dbdeff11",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-023.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "76e5ac6228396b197c4c82330ec4e2c22f5b26ba8c1706b9a8e7ff697cb9dae3",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-024.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "652c452b7dbf796cac0961226f2c9b95288d3c675b64616487244cf410518c24",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-025.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "d07355a5f01e18ef0125836ca7dd8c392fb93f1a6b0d18d32938f19dc9b2c69d",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-026.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "01815f8e7aeb53912a2e1b8ea4116f169d952cfb4dd5fd05c7d16eabd011dc23",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-027.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "ac7826254dc8ccce7f00d7e0802bec254517c5d7769e07ceb6db806373515581",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-028.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "f7a38959d6f4cceb60b140bd585610d0f622c26089690998f8232ec99aa3bf72",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-029.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "a05c3c6bda258b35a277492c8f9a63948fea48b46511230ee40242bd3e97edf5",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-030.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "52e2eb7037af91049c8192e17be496e304a2f946bbadca9df2cb446cb489d2c4",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-031.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "7898a0b83b7b212a78843f208454729ffac2d899bf1747e79b7022c6c5257cf5",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-032.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "5e30245fc2b774d3e6bd31f1b277ca56891ccfc5c7d6ffd6ee51d8754db2bd15",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-033.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "663b60dece363397deb1ff391e1aa913e93e27daafc970c99f14212ff1559fa6",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-034.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "1895ccc23a22956824bdcb520c3e2c89413f6817a6091a01a2c5a05e69ec1cf4",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-035.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "60596c351eac2d79b38ed2ddd8bad7a2f387d1804dbfcb14b1d41c06262fc99a",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-036.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "abe48d86beddd232784bfbd369ee45f0d41cdcd579e9910180a01629aebdabfe",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-037.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "d6f2a45c9162b72d18fb9436336ca2c336ba6b7f900d78442c25fcd672017ffe",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-038.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "993d569083d6844d439880e5ea56752220dac0a35b2cb0b940546d0ab4b41133",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-039.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "0530b6ffd83250b9e9c99e42e4830e54c359e2194ea883a782a133f67cb69a69",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-040.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "3d51473cd21ddd3ddf801a60c1f6f5c43e655496e43614a880993bf906f97d8e",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-041.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "9bbda52bee6b50df790669a5244fd5c3daa5d9d7d776fb26d4ab01c34ef305b8",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-042.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "2204dd08c61066564711aa2c7d145d0e74cedc0b53ab04a6ce2a1f39ffd8bf21",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-043.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "e77bc255f02fe3de9427d71a72d947ccfc5cdf4c4304728bee9ed95c52cf4d8e",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-044.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "648c6ae17bbe151473d474aff208ee45b56c800e221233123c958339c0b54600",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-045.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "e60dd3d214836166cce390375d8684651807829ad63c75e8b5fd29b06070d6fd",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-046.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "74360d127cb5ced0022197082eb5ef501e1e2b7585e3517d3a6d049127cb7975",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-047.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "d98f5bef5399ad47f7011d3bf5746f5eea2a04bf27d0fd8873e27b17ff2548be",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-048.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "953962abb248d71e11bdb77c2e04c2c704282a17810cea0654d8cbaeaaf3cca1",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-049.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "2a4297659267dfc93906a0e555092f6798dfd9f4ab2a7a31907360c61b9f2d40",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-050.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "b2c5d055cb56756e2220f983619869af6e4d5f7fd90565f757afe1e3b5851997",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-051.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "51ba3eabf415469d82577a4a42694ea9a11df8e972498c83d7978673a23a8880",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-052.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "e8b953093b48a86107bfb046e2258ae9a32601a2b035f455a4335d84cbe007f2",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-053.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "ae9628f756a92b9ea56bcee5d840fbe80175bc3978877f106f54bd0bb34c865d",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-054.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "e2bdb8607cad11b4356bd1cccf814c098832a49cd3945365fdc683a6b2cd1e5f",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-055.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "d830c32be534c72e9a1d7cd28b740a3bb3b01313eb8775c23210d5087d09003f",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-056.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "7838b4f1f1ce3e121c0a104c4c7b658728385d647cf5e0463d2e2aeb56417838",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-057.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "77d12a7e1929d66ac1681c49cd421e35579af86a7b700ebb529a6f7a11996719",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-058.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "9546d726213de65a70425ebe1c43aa3e372b5edc23fc7ced52773a80b3f765a7",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-059.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "c6463756f8f3388693932f4a09a529bba938f2444d000331389c2cea8d5c9c89",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-060.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "ea43dbf7583e3791a544c40b402202d54580a5c395b67dacbe5c9f0f65319ee7",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-061.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "ed29bd37f679c6f6e06e0384161f4c38dd697af4c1cebfd9a3aa5caa4528ab11",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-062.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "a9b7ed9235898abe65e3579a955d7f0445617cd84629181f492c441093e3a9dc",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-063.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "2e663be87f4d0d95f37bc17bf2e06af49f42aee1d73ceb24496ee10f75fc0cde",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-064.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "a1fbadb97002a755c99921a29452a3c28162524242ace6217aeb0e4c9275e3cc",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-065.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "9cf494b4740151d4ae6f4024b3a311b5a743a90dbc82d46853166a3c8daa7761",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-066.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "46fcc54e6b3af6ac615d368eb1a7c999cbc9386f241f701852514b6002e7b224",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-067.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "9deffcd0b037dd6f645ea5ca169546b39565d8ca28c3fecaa03aa47ff6fac699",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-068.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "7b18e2b966de45ea110c32fa57062fd148e904484542aa131efa4380e08d6fd9",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-069.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "5317567e56c0cc1825cdc4bbcde8247b0a585d9fe358af1ba03d1a03779d2dcd",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-070.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "634cfcfece1f203f5d754b75b917df1a0c170fe0623bd1f26ad0e1d4591c22b5",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-071.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "0b9720fed85113ac7e5f6e6b986b9b53de04a3d799afad0f62706e4c424b83b3",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-072.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "09905a9061f6ad1db8a5345322fa8ff3916203c2325a90c0bd70c52a83dac6a4",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-073.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "78b7f73d4cd3908741c80d14fbe50cd82bfb8889dc69c2a54d747a9907c6a86f",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-074.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "a33f4aa8d7143c3cb27e9676367855ca338fa8e18bb2a88f98ae112b9ddb4d47",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-075.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "e1e9b30e59810530f4b2316f3d01dbc2001cddc2f1d84e27e7865faa846726ef",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-076.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "63053e21a04b1ce04a00865c12e1bc2505c8b6c2a0d09ecc3130c317a291b177",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-077.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "435a68feab5eed4b28af1c616217856451f96b5446f1a64c8295f1b210773cfd",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-078.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "169d0ec57b7b69a2823faf5a3f8dcd8ac580b9845e07e2087444f684e1a55b32",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-079.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "1f68205509a726bccb1074117eb920146feb19f91cd141d434fe5355d042095a",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-080.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "7b21e846676b161f163fea9b7fb81fc0ff011d6a184eed2145b645c63afa2108",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-081.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "f5aa9deb5f2798775f6b70a04a0ef8658a9e0ad0c1a4c81215b5083dca3f13a6",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-082.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "4585c7f2557a9ecb420cc6a70cfb7d125a0321581827f0f319b907ea71eb8a45",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-083.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "ab10f33c1ae18e2e8ec08497f6cc35b42c3c140c6b70e3953f3a0b2af1fbbea9",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-084.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "ae84cd358218a34db2760c7cdb5d62dc4a2df62d948f64c200a6940928088482",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-085.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "c45adededdd21b25e3ff6cf3925ef2a50c8987cc2456e1b17b3b54e803b93f3c",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-086.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "7524d16496493fcf2c377f8a13ac2f3db10dcf941ecf3e21defe8b90e180cdf7",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-087.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "e89981b375108cb00fa73a434fa23ec250a792b5efe6a1fa91f237fe65624cf2",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-088.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "72c56aaea6df28fe74635b396c47ed0947b572652270102863f12dfcb2d460c5",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-089.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "a3ec4e002f2caf7a73541869978d9bfe9b7c8db4962f5ad934458f6bf9d76855",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-090.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "00dd2581f3a85c6050e08396b12dc6534de12bb5ba3eaf50c2e1df18e3a9bdbd",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-091.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "5db605e42b36501fe813d090e7265d490d7786eeaadceafc9ac56ed6f972e977",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-092.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "190c986bde24896c15581578464e3d3ae48e8fde63fde91018eb28aa38017f95",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-093.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "afd0725e9eba2e0363b0213bde061dcca19a43c64f9fea4c192566fbae8b98da",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-094.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "201c8c5e8942a1b4177899b1815ecebd5de536523f524beb95f2fed2b1e4ef7a",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-095.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "5923631f9b07e871aaf5ce0074fbc06552f855199e9004a12f21839693ceaa3d",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-096.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "6141e85370e4e3452ab1fb7752ad9d39c41d83ba4548b3b56a517a4735ddad04",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-097.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "4f381741844605eaf36e49f4b5093c62f165742238c2455d5f53042f83a4f9de",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-098.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "715bc54f7ed99847e633fec99da8292364747ce215d8227eb8cf54af24e0ae21",
+      "valid": true,
+      "xml": "valid"
+    },
+    "facturx/INV-099.pdf": {
+      "errors": [],
+      "notices": [
+        "BR-DE-15",
+        "BR-DE-2",
+        "BR-DE-21",
+        "PEPPOL-EN16931-R001",
+        "PEPPOL-EN16931-R010",
+        "PEPPOL-EN16931-R020"
+      ],
+      "pdf": "valid",
+      "pdfa": "PDF/A-3b",
+      "pdfa_compliant": true,
+      "sha256": "cfcbfd79386c138881993aa1be6f6de911235fc1b2e680732bc3fb7f32640ff8",
+      "valid": true,
+      "xml": "valid"
+    }
+  },
+  "notices": [
+    "BR-DE-15",
+    "BR-DE-2",
+    "BR-DE-21",
+    "PEPPOL-EN16931-R001",
+    "PEPPOL-EN16931-R010",
+    "PEPPOL-EN16931-R020"
+  ],
+  "notices_note": "Notices come from the XRechnung (German CIUS) and Peppol rules that Mustang also runs; they do not make a file invalid under EN 16931 or Factur-X.",
+  "total": 99,
+  "valid": 99,
+  "validator": "Mustang 2.17.0 (veraPDF embedded), container `validator`"
+}
