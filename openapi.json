@@ -878,7 +878,7 @@
   "info": {
     "summary": "Photos of French invoices in, validated Factur-X deposited on a PA out.",
     "title": "invoice-to-facturx",
-    "version": "0.1.0.dev0"
+    "version": "0.1.0"
   },
   "openapi": "3.1.0",
   "paths": {

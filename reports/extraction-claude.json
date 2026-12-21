@@ -1,0 +1,1041 @@
+{
+ "by_noise": {
+  "0": {
+   "auto": 7,
+   "failed": 0,
+   "field_accuracy": 100.0,
+   "invoices": 10,
+   "invoices_exact": 100.0,
+   "review": 3,
+   "review_share": 30.0,
+   "silent_errors": 0
+  },
+  "1": {
+   "auto": 9,
+   "failed": 0,
+   "field_accuracy": 100.0,
+   "invoices": 10,
+   "invoices_exact": 100.0,
+   "review": 1,
+   "review_share": 10.0,
+   "silent_errors": 0
+  },
+  "2": {
+   "auto": 9,
+   "failed": 0,
+   "field_accuracy": 100.0,
+   "invoices": 10,
+   "invoices_exact": 100.0,
+   "review": 1,
+   "review_share": 10.0,
+   "silent_errors": 0
+  },
+  "3": {
+   "auto": 9,
+   "failed": 0,
+   "field_accuracy": 99.8,
+   "invoices": 10,
+   "invoices_exact": 90.0,
+   "review": 1,
+   "review_share": 10.0,
+   "silent_errors": 0
+  }
+ },
+ "cost_per_invoice_usd": 0.02341,
+ "cost_usd": 0.9362,
+ "facturx_generated": 39,
+ "facturx_valid": 39,
+ "facturx_valid_rate": 97.5,
+ "fixed_by_retry": 0,
+ "invoices": [
+  {
+   "cost_usd": 0.032343,
+   "facturx": {
+    "generated": true,
+    "sha256": "32eee5ae2fa77763e4caebf841dfb2adc5534d51aaa27705953995cd62dffa11",
+    "valid": true
+   },
+   "fields": 56,
+   "first_check_issues": 0,
+   "id": "INV-001",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.025454,
+   "facturx": {
+    "generated": true,
+    "sha256": "e10320002a8f49e0a535c34def80bd5d1041f2ff00be67665d0ffda9ed0736c0",
+    "valid": true
+   },
+   "fields": 49,
+   "first_check_issues": 0,
+   "id": "INV-002",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_amount",
+    "handwritten_note",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.022008,
+   "facturx": {
+    "generated": true,
+    "sha256": "84aef77a7ccd412ddf3e40bbcace57399a609323e9538cfebcb12b50bef12013",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-003",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.021006,
+   "facturx": {
+    "generated": true,
+    "sha256": "107deccf1676a929895f773e879257bd0a0a3c928230ee5828b5fd8dbcf76894",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-004",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_amount",
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.024128,
+   "facturx": {
+    "generated": true,
+    "sha256": "151d52a55680024c89d9fc4f58819be21a6bd3d68280ced798b3fdea69e5bbc7",
+    "valid": true
+   },
+   "fields": 49,
+   "first_check_issues": 0,
+   "id": "INV-005",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "line_allowance",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.021384,
+   "facturx": {
+    "generated": true,
+    "sha256": "52b98c980f1002db2b648a367389d0f64539b3779e5e7f51f75458d513ce28f1",
+    "valid": true
+   },
+   "fields": 56,
+   "first_check_issues": 0,
+   "id": "INV-006",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "line_allowance",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.023212,
+   "facturx": {
+    "generated": true,
+    "sha256": "23969b0862cc034d322ee3ec5491d0f4cbf916f7f0c8bb94e19ea97df1307cf3",
+    "valid": true
+   },
+   "fields": 49,
+   "first_check_issues": 0,
+   "id": "INV-007",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.021308,
+   "facturx": {
+    "generated": true,
+    "sha256": "4b83cb15ada6a04ed0a2cc6cbb4c4ad3ab1de7859c88da9d98bd013183c6c4e0",
+    "valid": true
+   },
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-008",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "no_table",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.021878,
+   "facturx": {
+    "generated": true,
+    "sha256": "5667a6d58d1615386045f47c72bf1840211f88879d18a61f3f1239f47b96a031",
+    "valid": true
+   },
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-009",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "dotted_thousands",
+    "handwritten_note",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.023746,
+   "facturx": {
+    "generated": true,
+    "sha256": "05396418302e20c46bf5ae617e10af96bf26a646ada0aeac994ffcac47d85102",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-010",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.026442,
+   "facturx": {
+    "generated": true,
+    "sha256": "d6f577135407b6881f8d8c71ae9ad4a2d273e0491d7fcc703153a19627bb2cf5",
+    "valid": true
+   },
+   "fields": 53,
+   "first_check_issues": 0,
+   "id": "INV-011",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "dotted_thousands",
+    "multi_vat",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.023746,
+   "facturx": {
+    "generated": true,
+    "sha256": "a792d7ba23ade067d206efd03423a128e31255d59cab903b8ebe43e614b945e0",
+    "valid": true
+   },
+   "fields": 56,
+   "first_check_issues": 0,
+   "id": "INV-012",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.027836,
+   "facturx": {
+    "generated": true,
+    "sha256": "6f0d830ab88ebdbad42bf51d618a01527bf0f78f6c7df349b841d442e079951a",
+    "valid": true
+   },
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-013",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_note",
+    "line_allowance",
+    "multi_vat",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.0239,
+   "facturx": {
+    "generated": true,
+    "sha256": "c516b14aaec6870f4f9af3eaec4b0263c601944fa1aa546424ad06f7d8223cf6",
+    "valid": true
+   },
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-014",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "line_allowance",
+    "multi_vat",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.021106,
+   "facturx": {
+    "generated": true,
+    "sha256": "ca19753b1a86d65b0ff48191be361aa3a2c1676cca7070be29310eb0921c7e07",
+    "valid": true
+   },
+   "fields": 49,
+   "first_check_issues": 0,
+   "id": "INV-015",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_note",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.02178,
+   "facturx": {
+    "generated": true,
+    "sha256": "f9b62be148f4ab0433eb52af3fa8cec025adb3a9efa72e81a5ba043a206014fd",
+    "valid": true
+   },
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-016",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "line_allowance",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.024098,
+   "facturx": {
+    "generated": true,
+    "sha256": "c93119d512f99f80c2a71c8d756ded97736ff5cfa4b0ba193b3a38eabde9fe54",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-017",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "dotted_thousands",
+    "handwritten_amount",
+    "handwritten_note",
+    "line_allowance",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.02085,
+   "facturx": {
+    "generated": true,
+    "sha256": "973727b6427f9dd65b25800a130356bba251968d86a306e9ae481ccc911a69ab",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-018",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "dotted_thousands",
+    "handwritten_note",
+    "seller_in_footer",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.022612,
+   "facturx": {
+    "generated": true,
+    "sha256": "608dbdf027e25c20c388ad1521e87fa75c84079e09d85339cd660cb1c6a344c1",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-019",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.026998,
+   "facturx": {
+    "generated": true,
+    "sha256": "f6bc8c3cdca29535cdd3b545ebd9032b3fd337b71a9b53bbbf14561de78b5e32",
+    "valid": true
+   },
+   "fields": 53,
+   "first_check_issues": 0,
+   "id": "INV-020",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "line_allowance",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.022198,
+   "facturx": {
+    "generated": true,
+    "sha256": "f81d918c1fee41347070d28d0d2ed3ba2248bec42af27606fa250b2febcc01b8",
+    "valid": true
+   },
+   "fields": 44,
+   "first_check_issues": 0,
+   "id": "INV-023",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "multi_vat"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.022486,
+   "facturx": {
+    "generated": true,
+    "sha256": "9a5dadd0946c0f6a33f342ab8aa23f7b9f253c6cc743ce74b5cc8d1e60335ce5",
+    "valid": true
+   },
+   "fields": 53,
+   "first_check_issues": 0,
+   "id": "INV-024",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_amount",
+    "line_allowance",
+    "multi_vat"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.01903,
+   "facturx": {
+    "generated": true,
+    "sha256": "745863fb9f60144ef97fa5b95d657e59d1a1158bed3beb3740b2540728b1eb8e",
+    "valid": true
+   },
+   "fields": 42,
+   "first_check_issues": 0,
+   "id": "INV-025",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "dotted_thousands",
+    "handwritten_note",
+    "seller_in_footer",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.016196,
+   "facturx": {
+    "generated": true,
+    "sha256": "41c4103bf5b9fd813d68d5b026feee87ee9525178294209f10fedc7b3bf08d0c",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-026",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.022078,
+   "facturx": {
+    "generated": true,
+    "sha256": "aea07ea013eb0795c9e59dc84a6fee9362ba4fade1d828eb147a70048efb521c",
+    "valid": true
+   },
+   "fields": 60,
+   "first_check_issues": 0,
+   "id": "INV-027",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "dotted_thousands",
+    "handwritten_note",
+    "multi_vat",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.020948,
+   "facturx": {
+    "generated": true,
+    "sha256": "dea8b5a9a3f361c624200fa45952f40111dcf7816fe50c911e9e007b27a339e7",
+    "valid": true
+   },
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-028",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.023534,
+   "facturx": {
+    "generated": true,
+    "sha256": "86ead9d0654663302867f0a624b4341182c307ab8a837c59de720f1ba5efc5a1",
+    "valid": true
+   },
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-029",
+   "issues": [],
+   "layout": "banded",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "dotted_thousands",
+    "handwritten_amount",
+    "handwritten_note",
+    "seller_in_footer"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.02134,
+   "facturx": {
+    "generated": true,
+    "sha256": "5eb3795762618fe86de883bf3f7a9d07d43a711eaeb48fb4798f2e1429e7b5a2",
+    "valid": true
+   },
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-030",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "line_allowance",
+    "multi_vat"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.021778,
+   "facturx": {
+    "generated": true,
+    "sha256": "7af60f8c9d8246fe41be7092924741a5a33ec9f97564dd358de90d3cb5687fdb",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-031",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_amount",
+    "handwritten_note",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.019094,
+   "facturx": {
+    "generated": true,
+    "sha256": "cbd0f738634642e04c02feac58fac0c519e91fad0fd20241855456d69ee3e887",
+    "valid": true
+   },
+   "fields": 37,
+   "first_check_issues": 0,
+   "id": "INV-032",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 2,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "document_allowance",
+    "handwritten_note"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.017354,
+   "facturx": {
+    "generated": true,
+    "sha256": "31c1020c1aa1e3b4aa01edc5450af8c15eb2abc0814b9c01504d36e6fbd1d7f9",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-034",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.025636,
+   "facturx": {
+    "generated": true,
+    "sha256": "17cd31d7141834b2903a2df2d9f69b576b7fc5ddd3498b9accbc3bc8314e5b80",
+    "valid": true
+   },
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-036",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_amount",
+    "handwritten_note",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.021202,
+   "facturx": {
+    "generated": true,
+    "sha256": "6f5ccf8301a7535ac42156e627dfbc1fc7663e46aa62f0bf85c8e8dde1f900c5",
+    "valid": true
+   },
+   "fields": 58,
+   "first_check_issues": 0,
+   "id": "INV-037",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "handwritten_note",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.020928,
+   "facturx": {
+    "generated": true,
+    "sha256": "b389735787dcd4f75bc0e4662c1c1c75bcfb6065aa3122460c320e65d3abf239",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-043",
+   "issues": [],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "buyer_first",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.046542,
+   "facturx": {
+    "generated": false,
+    "why": "1 failed checks"
+   },
+   "fields": 58,
+   "first_check_issues": 1,
+   "id": "INV-044",
+   "issues": [
+    "IBAN 'FR7699999000687907403686017' fails its check digits"
+   ],
+   "layout": "compact",
+   "model_seconds": 0.0,
+   "noise": 3,
+   "outcome": "review",
+   "retries": 2,
+   "review_expected": true,
+   "traps": [
+    "buyer_first",
+    "handwritten_correction",
+    "handwritten_note",
+    "multi_vat"
+   ],
+   "wrong": [
+    "iban"
+   ]
+  },
+  {
+   "cost_usd": 0.023484,
+   "facturx": {
+    "generated": true,
+    "sha256": "2933bef223c82b9226f9198164e6192efa52bdb40ee8c8776c72378d6ad32de1",
+    "valid": true
+   },
+   "fields": 44,
+   "first_check_issues": 0,
+   "id": "INV-049",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "document_allowance",
+    "stamp"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.023384,
+   "facturx": {
+    "generated": true,
+    "sha256": "1b1320dffb1b194540d8422ce58bb5cfb5f5794d0f3f98fd985799a3d8df41b8",
+    "valid": true
+   },
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-054",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "auto",
+   "retries": 0,
+   "review_expected": false,
+   "traps": [
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.026734,
+   "facturx": {
+    "generated": true,
+    "sha256": "98746ba68793495a5dd5a8705469e8c4316307fce396e4a1a15dd2d832081dd0",
+    "valid": true
+   },
+   "fields": 51,
+   "first_check_issues": 0,
+   "id": "INV-074",
+   "issues": [],
+   "layout": "letter",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "line_allowance",
+    "multi_vat",
+    "no_table"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.022746,
+   "facturx": {
+    "generated": true,
+    "sha256": "5f78b881ef4f920a3cfcd4ee8f68f9b398f1dd6b5e36d78270d996dbc2147567",
+    "valid": true
+   },
+   "fields": 42,
+   "first_check_issues": 0,
+   "id": "INV-086",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 1,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "line_allowance"
+   ],
+   "wrong": []
+  },
+  {
+   "cost_usd": 0.023714,
+   "facturx": {
+    "generated": true,
+    "sha256": "ee7bf5cd600a770e79f0463506a9b9747a8c6f197739115875b0c8b0051d7710",
+    "valid": true
+   },
+   "fields": 35,
+   "first_check_issues": 0,
+   "id": "INV-088",
+   "issues": [],
+   "layout": "classic",
+   "model_seconds": 0.0,
+   "noise": 0,
+   "outcome": "review",
+   "retries": 0,
+   "review_expected": true,
+   "traps": [
+    "handwritten_correction",
+    "stamp"
+   ],
+   "wrong": []
+  }
+ ],
+ "latency_p50": null,
+ "latency_p95": null,
+ "latency_sample": {
+  "cost_per_invoice_usd": 0.0521,
+  "invoices": 10,
+  "latency_p50": 10.21,
+  "latency_p95": 13.89,
+  "recorded_on": "2026-12-21"
+ },
+ "max_retries": 2,
+ "model": "claude-opus-5-5",
+ "model_seconds_median": null,
+ "overall": {
+  "auto": 34,
+  "failed": 0,
+  "field_accuracy": 99.9,
+  "invoices": 40,
+  "invoices_exact": 97.5,
+  "review": 6,
+  "review_share": 15.0,
+  "silent_errors": 0
+ },
+ "params": {
+  "max_tokens_extra": 8000,
+  "output_config": {
+   "effort": "low"
+  }
+ },
+ "provider": "claude",
+ "recorded_on": "2026-12-21",
+ "retried": 1,
+ "review_expected_caught": "6/6"
+}

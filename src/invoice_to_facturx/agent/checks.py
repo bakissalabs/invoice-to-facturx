@@ -1,4 +1,5 @@
-"""Deterministic checks on extracted fields: sums, VAT, SIREN, VAT number, IBAN, dates.
+"""Deterministic checks on extracted fields: number, sums, VAT, SIREN, VAT number, IBAN,
+country, dates.
 
 Each failure names the top-level fields it involves, so a retry can ask the model to read
 those fields again and only those. The sums mirror the EN 16931 business rules a validator
@@ -8,6 +9,7 @@ totals agree with its lines.
 
 from __future__ import annotations
 
+import re
 from collections.abc import Iterator
 from dataclasses import dataclass
 from datetime import date
@@ -60,11 +62,22 @@ def iban_valid(iban: str) -> bool:
     return int("".join(str(int(char, 36)) for char in moved.upper())) % 97 == 1
 
 
+COUNTRY = re.compile(r"[A-Z]{2}")
+
+INVOICE_NUMBER = re.compile(r"[A-Za-z0-9+\-_/]{1,35}")
+"""What the French rules let an invoice number hold (BR-FR-01, BR-FR-02): a PA rejects any
+other, so a number read with a space or a dot is read again, not deposited."""
+
+
 def _close(a: Decimal, b: Decimal) -> bool:
     return abs(a - b) <= TOLERANCE
 
 
 def _party(party: PartyOut, role: str) -> Iterator[Issue]:
+    # EN 16931 needs a country code (BR-09, BR-11): an address read without one makes a
+    # Factur-X that every validator rejects.
+    if not COUNTRY.fullmatch(party.country.strip().upper()):
+        yield Issue("country", (role,), f"{role} country {party.country!r} is no ISO 3166 code")
     siren = party.siren.replace(" ", "")
     if not siren_valid(siren):
         yield Issue("siren", (role,), f"{role} SIREN {party.siren!r} fails its check digit")
@@ -185,8 +198,12 @@ def check(fields: ExtractedInvoice) -> list[Issue]:
     if not fields.lines:
         return [Issue("lines", ("lines",), "no invoice line was read")]
     issues: list[Issue] = []
-    if not fields.number.strip():
+    number = fields.number.strip()
+    if not number:
         issues.append(Issue("number", ("number",), "no invoice number was read"))
+    elif not INVOICE_NUMBER.fullmatch(number):
+        message = f"invoice number {number!r} has characters or a length BR-FR-01/02 refuse"
+        issues.append(Issue("number", ("number",), message))
     issues += _party(fields.seller, "seller")
     issues += _party(fields.buyer, "buyer")
     if not iban_valid(fields.iban.replace(" ", "")):

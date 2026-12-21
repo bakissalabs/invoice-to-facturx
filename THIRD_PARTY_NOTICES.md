@@ -91,8 +91,11 @@ fonts at gnome dot org.
 
 `validator/` builds an image that downloads Mustang 2.17.0 (Apache-2.0,
 https://www.mustangproject.org) from Maven Central, checked by SHA-256. Mustang embeds the
-veraPDF validation library (GPL-3.0-or-later or MPL-2.0, https://verapdf.org). Neither is
-redistributed by this repository.
+veraPDF validation library (GPL-3.0-or-later or MPL-2.0, https://verapdf.org) and Saxon-HE
+(MPL-2.0, https://www.saxonica.com). The image also downloads the French BR-FR Schematron
+(CTC-FR), compiled to XSLT, from the FNFE-MPE's repository https://github.com/fnfempe/France_RFE
+at a pinned commit, checked by SHA-256. The repository is licensed Apache-2.0; the file's own
+header names the EUPL. None of these is redistributed by this repository.
 
 ## Source invoices (MIT)
 

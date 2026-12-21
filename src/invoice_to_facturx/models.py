@@ -16,6 +16,12 @@ def money(value: Decimal | int | str) -> Decimal:
     return Decimal(value).quantize(CENT, rounding=ROUND_HALF_UP)
 
 
+LATE_PAYMENT_RATE = "3 fois le taux d'intérêt légal"
+"""The issuer's late payment penalty rate, printed on the invoice and written in its XML."""
+RECOVERY_FEE = "40 €"
+"""The fixed recovery fee French law sets for a late business payment."""
+
+
 @dataclass(frozen=True, slots=True)
 class Party:
     """Seller (BG-4) or buyer (BG-7)."""

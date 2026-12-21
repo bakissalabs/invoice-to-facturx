@@ -12,7 +12,7 @@ from fastapi.testclient import TestClient
 from PIL import Image
 
 from conftest import FakePA
-from invoice_to_facturx import dataset, pa
+from invoice_to_facturx import dataset, derive, pa
 from invoice_to_facturx.agent import graph
 from invoice_to_facturx.agent.extractor import ocr_request
 from invoice_to_facturx.agent.platform import Platform
@@ -31,7 +31,7 @@ def _own_data_dir(monkeypatch: pytest.MonkeyPatch, data_dir: Path) -> None:
 
 def test_dataset_over_http() -> None:
     with TestClient(app) as client:
-        assert client.get("/health").json() == {"status": "ok", "dataset": "1.0.0"}
+        assert client.get("/health").json() == {"status": "ok", "dataset": derive.VERSION}
         listed = client.get("/invoices").json()
         assert len(listed) == 99
         hard = client.get("/invoices", params={"noise": 3}).json()

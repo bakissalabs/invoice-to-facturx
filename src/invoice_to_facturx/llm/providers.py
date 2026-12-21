@@ -9,7 +9,7 @@ from __future__ import annotations
 import base64
 import os
 import time
-from collections.abc import Mapping
+from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass, field
 from typing import TYPE_CHECKING, Any, Protocol, cast
 
@@ -57,6 +57,8 @@ class Usage:
     output_tokens: int = 0
     cache_read_tokens: int = 0
     cache_write_tokens: int = 0
+    service: str = "standard"
+    """`batch` when answered through a batch API, billed at half the price."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -167,54 +169,118 @@ class Claude:
         self.spec = spec
         self.client = anthropic.Anthropic(api_key=_key("ANTHROPIC_API_KEY"), max_retries=4)
 
+    def params(self, request: Request) -> dict[str, Any]:
+        """The Messages API parameters of one request."""
+        content: list[Any] = [
+            {
+                "type": "image",
+                "source": {
+                    "type": "base64",
+                    "media_type": image.media_type,
+                    "data": _b64(image.data),
+                },
+            }
+            for image in request.images
+        ]
+        content.append({"type": "text", "text": request.text})
+        options: dict[str, Any] = dict(self.spec.params)
+        # Thinking cannot be turned off and counts against max_tokens: without room for it, an
+        # answer the local model gives in full would come back cut.
+        extra = int(options.pop("max_tokens_extra", 0))
+        if request.schema is not None:
+            options["output_config"] = {
+                "format": {"type": "json_schema", "schema": request.schema},
+                **options.pop("output_config", {}),
+            }
+        return {
+            "model": self.spec.model,
+            "max_tokens": request.max_tokens + extra,
+            "system": [
+                {"type": "text", "text": request.system, "cache_control": {"type": "ephemeral"}}
+            ],
+            "messages": [{"role": "user", "content": content}],
+            **options,
+        }
+
+    @staticmethod
+    def reply(message: Any, seconds: float, service: str = "standard") -> Reply:
+        """A Messages API answer as a `Reply`; a cut or refused answer has no text."""
+        text = next((b.text for b in message.content if b.type == "text"), "")
+        if message.stop_reason in {"refusal", "max_tokens"}:
+            text = ""
+        u = message.usage
+        return Reply(
+            text=text,
+            usage=Usage(
+                input_tokens=u.input_tokens,
+                output_tokens=u.output_tokens,
+                cache_read_tokens=u.cache_read_input_tokens or 0,
+                cache_write_tokens=u.cache_creation_input_tokens or 0,
+                service=service,
+            ),
+            seconds=seconds,
+        )
+
     def complete(self, requests: Mapping[str, Request]) -> dict[str, Reply]:
-        """One Messages API call per request, the instructions cached."""
+        """One Messages API call per request."""
         replies: dict[str, Reply] = {}
         for key, request in requests.items():
-            content: list[Any] = [
-                {
-                    "type": "image",
-                    "source": {
-                        "type": "base64",
-                        "media_type": image.media_type,
-                        "data": _b64(image.data),
-                    },
-                }
-                for image in request.images
-            ]
-            content.append({"type": "text", "text": request.text})
-            options: dict[str, Any] = dict(self.spec.params)
-            if request.schema is not None:
-                options["output_config"] = {
-                    "format": {"type": "json_schema", "schema": request.schema},
-                    **options.pop("output_config", {}),
-                }
             start = time.monotonic()
-            create = cast(Any, self.client.messages).create
-            message = create(
-                model=self.spec.model,
-                max_tokens=request.max_tokens,
-                system=[
-                    {"type": "text", "text": request.system, "cache_control": {"type": "ephemeral"}}
-                ],
-                messages=[{"role": "user", "content": content}],
-                **options,
-            )
-            text = next((b.text for b in message.content if b.type == "text"), "")
-            if message.stop_reason in {"refusal", "max_tokens"}:
-                text = ""
-            u = message.usage
-            replies[key] = Reply(
-                text=text,
-                usage=Usage(
-                    input_tokens=u.input_tokens,
-                    output_tokens=u.output_tokens,
-                    cache_read_tokens=u.cache_read_input_tokens or 0,
-                    cache_write_tokens=u.cache_creation_input_tokens or 0,
-                ),
-                seconds=round(time.monotonic() - start, 2),
-            )
+            message = cast(Any, self.client.messages).create(**self.params(request))
+            replies[key] = self.reply(message, round(time.monotonic() - start, 2))
         return replies
+
+
+class ClaudeBatch(Claude):
+    """Claude through the Message Batches API: half the price, answers within the hour.
+
+    `map` runs graphs side by side and sends their questions together (`batch.Gather`). A reply
+    has no latency of its own: its `seconds` is 0.
+    """
+
+    def __init__(self, spec: Spec, poll_seconds: float = 20) -> None:
+        from invoice_to_facturx.llm.batch import Gather  # noqa: PLC0415 - imports this module
+
+        super().__init__(spec)
+        self.poll_seconds = poll_seconds
+        self.gather = Gather(self._send)
+
+    def complete(self, requests: Mapping[str, Request]) -> dict[str, Reply]:
+        """Answered with the other questions waiting, or on its own outside `map`."""
+        return self.gather.complete(requests)
+
+    def map[T](self, jobs: Sequence[Callable[[], T]]) -> list[T]:
+        """Run the jobs side by side, their questions sent in batches."""
+        return self.gather.map(jobs)
+
+    def _send(self, requests: dict[str, Request]) -> dict[str, Reply]:
+        replies: dict[str, Reply] = {}
+        todo = dict(requests)
+        errors: dict[str, str] = {}
+        # One more batch for the requests the API failed on (overloaded, server error): a
+        # request it refused as invalid fails the same way again and stops the run.
+        for _attempt in range(2):
+            batches = cast(Any, self.client.messages.batches)
+            batch = batches.create(
+                requests=[
+                    {"custom_id": key, "params": self.params(request)}
+                    for key, request in todo.items()
+                ]
+            )
+            while batch.processing_status != "ended":
+                time.sleep(self.poll_seconds)
+                batch = batches.retrieve(batch.id)
+            errors: dict[str, str] = {}
+            for result in batches.results(batch.id):
+                if result.result.type == "succeeded":
+                    replies[result.custom_id] = self.reply(result.result.message, 0.0, "batch")
+                else:
+                    errors[result.custom_id] = result.result.type
+            todo = {key: todo[key] for key in errors}
+            if not todo:
+                return replies
+        kinds = sorted(set(errors.values()))
+        raise RuntimeError(f"{len(todo)} batch requests failed twice: {kinds}")
 
 
 LOCAL_URL = "http://127.0.0.1:8642/v1"
@@ -226,16 +292,20 @@ SPECS: dict[str, Spec] = {
         "qwen4",
         {"temperature": 0, "extra_body": {"chat_template_kwargs": {"enable_thinking": False}}},
     ),
-    "claude": Spec("claude", "claude-opus-5-5", {"output_config": {"effort": "low"}}),
+    # Opus 5.5 at low effort; thinking cannot be turned off, so it gets room on top of the
+    # answer's own max_tokens.
+    "claude": Spec(
+        "claude", "claude-opus-5-5", {"output_config": {"effort": "low"}, "max_tokens_extra": 8000}
+    ),
 }
 """One configuration per provider. Changing one invalidates its recorded answers."""
 
 
-def live_provider(name: str) -> Provider:
-    """Build the provider that really calls the model."""
+def live_provider(name: str, *, batch: bool = False) -> Provider:
+    """Build the provider that really calls the model; `batch`: Claude through the Batches API."""
     spec = SPECS[name]
     if name == "local":
         return OpenAICompatible(spec, os.environ.get("LOCAL_LLM_URL") or LOCAL_URL, "local")
     if name == "claude":
-        return Claude(spec)
+        return ClaudeBatch(spec) if batch else Claude(spec)
     raise ValueError(f"unknown provider {name!r}")
