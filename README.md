@@ -216,7 +216,8 @@ difference back at the foot. Pen marks and stamps are on the paper only, never i
 `make check` rebuilds the whole dataset and compares it byte for byte (`facturx-data verify`).
 Every random choice comes from the seed, every photo from a per-invoice seed, and every date in
 the PDFs is noon UTC on the issue date. With the libraries of `uv.lock`, the same seed gives the
-same files. A change to the output ships as a new version: `verify` fails while
+same files, on macOS arm64 and Linux arm64 and x86-64. On an AVX-512 machine, numpy's float
+routines change some photo pixels: the Makefile turns them off (`NPY_DISABLE_CPU_FEATURES`). A change to the output ships as a new version: `verify` fails while
 `dataset.PUBLISHED` still holds the old digest.
 
 To depend on the dataset, pin a commit and check the SHA-256 of `data/dataset/manifest.json`:
