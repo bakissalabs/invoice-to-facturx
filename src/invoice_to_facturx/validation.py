@@ -64,7 +64,7 @@ def run(raw_dir: Path = RAW_DIR, pdf_dir: Path | None = None) -> None:
 
 
 def verdicts(pdf_dir: Path, raw_dir: Path) -> dict[str, bool]:
-    """Mustang's verdict on every PDF of `pdf_dir`, by file stem."""
+    """The verdict of Mustang and BR-FR on every PDF of `pdf_dir`, by file stem."""
     run(raw_dir, pdf_dir)
     return {
         pdf.stem: (raw_dir / f"{pdf.stem}.xml").is_file()
@@ -139,8 +139,8 @@ def report(raw_dir: Path = RAW_DIR, data_dir: Path = dataset.DATA_DIR) -> dict[s
             "Schematron BR-FR (CTC-FR) 1.4.0.04, FNFE-MPE",
         ],
         "notices_note": (
-            "Notices come from the XRechnung (German CIUS) and Peppol rules that Mustang also "
-            "runs; they do not make a file invalid under EN 16931 or Factur-X."
+            "Notices come from the XRechnung (German CIUS) rules that Mustang also runs; "
+            "they do not make a file invalid under EN 16931 or Factur-X."
         ),
         "total": len(files),
         "valid": valid,

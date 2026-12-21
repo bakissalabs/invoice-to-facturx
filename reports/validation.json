@@ -1600,7 +1600,7 @@
     "BR-DE-2",
     "BR-DE-21"
   ],
-  "notices_note": "Notices come from the XRechnung (German CIUS) and Peppol rules that Mustang also runs; they do not make a file invalid under EN 16931 or Factur-X.",
+  "notices_note": "Notices come from the XRechnung (German CIUS) rules that Mustang also runs; they do not make a file invalid under EN 16931 or Factur-X.",
   "total": 99,
   "valid": 99,
   "validator": "Mustang 2.17.0 (veraPDF embedded) and the FNFE-MPE BR-FR Schematron 1.4.0.04, container `validator`"

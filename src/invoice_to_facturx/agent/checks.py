@@ -1,4 +1,5 @@
-"""Deterministic checks on extracted fields: sums, VAT, SIREN, VAT number, IBAN, dates.
+"""Deterministic checks on extracted fields: number, sums, VAT, SIREN, VAT number, IBAN,
+country, dates.
 
 Each failure names the top-level fields it involves, so a retry can ask the model to read
 those fields again and only those. The sums mirror the EN 16931 business rules a validator
@@ -62,6 +63,10 @@ def iban_valid(iban: str) -> bool:
 
 
 COUNTRY = re.compile(r"[A-Z]{2}")
+
+INVOICE_NUMBER = re.compile(r"[A-Za-z0-9+\-_/]{1,35}")
+"""What the French rules let an invoice number hold (BR-FR-01, BR-FR-02): a PA rejects any
+other, so a number read with a space or a dot is read again, not deposited."""
 
 
 def _close(a: Decimal, b: Decimal) -> bool:
@@ -193,8 +198,12 @@ def check(fields: ExtractedInvoice) -> list[Issue]:
     if not fields.lines:
         return [Issue("lines", ("lines",), "no invoice line was read")]
     issues: list[Issue] = []
-    if not fields.number.strip():
+    number = fields.number.strip()
+    if not number:
         issues.append(Issue("number", ("number",), "no invoice number was read"))
+    elif not INVOICE_NUMBER.fullmatch(number):
+        message = f"invoice number {number!r} has characters or a length BR-FR-01/02 refuse"
+        issues.append(Issue("number", ("number",), message))
     issues += _party(fields.seller, "seller")
     issues += _party(fields.buyer, "buyer")
     if not iban_valid(fields.iban.replace(" ", "")):

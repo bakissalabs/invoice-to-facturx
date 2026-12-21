@@ -21,7 +21,7 @@ from reportlab.pdfgen.canvas import Canvas
 
 from invoice_to_facturx import formats
 from invoice_to_facturx.formats import AmountStyle, DateStyle
-from invoice_to_facturx.models import Invoice, Layout, Line
+from invoice_to_facturx.models import LATE_PAYMENT_RATE, RECOVERY_FEE, Invoice, Layout, Line
 
 WIDTH, HEIGHT = A4
 FONT_DIR = Path(reportlab.__file__).parent / "fonts"
@@ -31,8 +31,8 @@ type Box = tuple[float, float, float, float]
 """x0, y0, x1, y1 in points, from the top-left corner of the page."""
 
 LATE_PAYMENT = (
-    "En cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal "
-    "et indemnité forfaitaire de 40 € pour frais de recouvrement."
+    f"En cas de retard de paiement : pénalités au taux de {LATE_PAYMENT_RATE} "
+    f"et indemnité forfaitaire de {RECOVERY_FEE} pour frais de recouvrement."
 )
 
 

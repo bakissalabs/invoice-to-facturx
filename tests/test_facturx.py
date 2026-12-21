@@ -70,3 +70,10 @@ def test_the_invoicing_framework_follows_what_the_lines_sell(invoices: tuple[Inv
     assert cii.business_process(lines("Audit de sécurité")) == "S1"
     assert cii.business_process(lines("Fournitures de bureau", "Ouvrages techniques")) == "B1"
     assert cii.business_process(lines("Fournitures de bureau", "Formation")) == "M1"
+    assert cii.business_process(lines("Fourniture d'un serveur")) == "B1"
+
+
+def test_a_foreign_buyer_makes_an_international_invoice(invoices: tuple[Invoice, ...]) -> None:
+    buyer = invoices[0].buyer
+    assert cii.treatment(buyer) == "B2B"
+    assert cii.treatment(dataclasses.replace(buyer, country="BE")) == "B2BINT"

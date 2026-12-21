@@ -2,6 +2,11 @@
 fields the French e-invoicing rules (CTC-FR, BR-FR Schematron of the FNFE-MPE) require.
 
 Element order follows the Factur-X XSD, which the generator checks on every file.
+
+Three things are not read from the invoice: the late payment, recovery fee and discount notes
+are the issuer's standing terms (`ISSUER_TERMS`, those printed on every invoice of the dataset),
+and the invoicing framework (BT-23) comes from a keyword rule on the line descriptions. An
+issuer with other terms sets its own before generating.
 """
 
 from __future__ import annotations
@@ -11,7 +16,14 @@ from decimal import Decimal
 
 from lxml import etree
 
-from invoice_to_facturx.models import Allowance, Invoice, Line, Party
+from invoice_to_facturx.models import (
+    LATE_PAYMENT_RATE,
+    RECOVERY_FEE,
+    Allowance,
+    Invoice,
+    Line,
+    Party,
+)
 
 RSM = "urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100"
 RAM = "urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100"
@@ -27,17 +39,15 @@ ELECTRONIC_ADDRESS_SCHEME = "0225"
 """The French directory's scheme: an electronic address is the SIREN (BR-FR-21)."""
 STANDARD_RATE = "S"
 
-GOODS = ("fournitures", "ouvrages")
-"""Line descriptions that sell goods; every other line of the dataset is a service."""
+GOODS = ("fourniture", "ouvrage")
+"""Prefixes of line descriptions that sell goods; any other line is taken for a service."""
 
-NOTES = (
+ISSUER_TERMS = (
     # The printed invoice carries the first two. It mentions no early payment discount, and
     # none is offered: the third note says so.
-    ("PMD", "Pénalités de retard : 3 fois le taux d'intérêt légal."),
-    ("PMT", "Indemnité forfaitaire pour frais de recouvrement : 40 €."),
+    ("PMD", f"Pénalités de retard : {LATE_PAYMENT_RATE}."),
+    ("PMT", f"Indemnité forfaitaire pour frais de recouvrement : {RECOVERY_FEE}."),
     ("AAB", "Pas d'escompte pour paiement anticipé."),
-    # Domestic business-to-business: an invoice the PA must forward, not report (BR-FR-20).
-    ("BAR", "B2B"),
 )
 """BT-21 subject code and BT-22 text of the notes the BR-FR rules require (BR-FR-05)."""
 
@@ -69,6 +79,12 @@ def business_process(lines: tuple[Line, ...]) -> str:
     """BT-23, the French invoicing framework: B1 goods, S1 services, M1 both (BR-FR-08)."""
     goods = {line.description.casefold().startswith(GOODS) for line in lines}
     return "M1" if len(goods) == 2 else "B1" if goods == {True} else "S1"
+
+
+def treatment(buyer: Party) -> str:
+    """The BAR note: a French buyer makes a domestic invoice the PA forwards, any other an
+    international one (BR-FR-20)."""
+    return "B2B" if buyer.country == "FR" else "B2BINT"
 
 
 def _party(parent: Element, tag: str, party: Party) -> None:
@@ -139,7 +155,7 @@ def build(invoice: Invoice) -> bytes:
     _ram(document, "ID", invoice.number)
     _ram(document, "TypeCode", INVOICE_TYPE)
     _date(document, "IssueDateTime", invoice.issue_date)
-    for code, text in NOTES:
+    for code, text in (*ISSUER_TERMS, ("BAR", treatment(invoice.buyer))):
         note = _ram(document, "IncludedNote")
         _ram(note, "Content", text)
         _ram(note, "SubjectCode", code)

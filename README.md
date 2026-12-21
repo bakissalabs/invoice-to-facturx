@@ -247,6 +247,12 @@ and reports three notices on every file (`BR-DE-2`, `BR-DE-15`, `BR-DE-21`: sell
 buyer reference, specification identifier). They do not apply to a French Factur-X and do not
 make a file invalid.
 
+What the generator writes without reading it: the late payment (3 times the legal interest
+rate), recovery fee (40 €) and discount (none) notes are the issuer's standing terms, the ones
+printed on every invoice of the dataset, and the invoicing framework (BT-23) comes from a
+keyword rule on the line descriptions (`cii.py`). The B2B note follows the buyer's country. An
+issuer with other terms sets its own before deploying the agent on its invoices.
+
 Two details of the PDF/A side, for anyone generating Factur-X in Python: ReportLab and
 `factur-x` write no output intent, so an sRGB one is added (the LittleCMS profile, its date
 fixed); and the XMP of `factur-x` 7.10 declares every namespace on `x:xmpmeta`, which veraPDF
