@@ -51,7 +51,7 @@ record:
 	$(UV) facturx-data bench --record
 
 ## record-claude: the same for Claude, through the Batches API with the instructions cached,
-## then the gate's invoices timed with plain calls. Costs money: about $2 for both.
+## then the gate's invoices timed with plain calls. Costs money: about $1.50 for both.
 record-claude:
 	$(UV) --env-file $(ENV_FILE) facturx-data bench --provider claude --record --batch
 	$(UV) --env-file $(ENV_FILE) facturx-data bench --provider claude --record --latency
@@ -60,7 +60,8 @@ record-claude:
 gate:
 	$(UV) facturx-data gate
 
-## gate-live: the same with real calls to Claude, by hand before a release (about $0.5)
+## gate-live: the same with real calls to Claude through the Batches API, by hand before a
+## release (about $0.30)
 gate-live:
 	$(UV) --env-file $(ENV_FILE) facturx-data gate --live --provider claude
 

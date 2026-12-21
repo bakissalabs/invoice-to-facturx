@@ -1,7 +1,8 @@
 name: gate-live
 
 # By hand only, before a release: the quality gate with real calls to Claude on its 10
-# invoices, about $0.5. Never on a pull request, which replays recorded answers (ci.yml).
+# invoices through the Batches API, about $0.30. Never on a pull request, which replays
+# recorded answers (ci.yml).
 # Needs the ANTHROPIC_API_KEY secret; with LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY and
 # LANGFUSE_BASE_URL set, every call is traced there.
 on:

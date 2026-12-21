@@ -1,0 +1,904 @@
+{
+ "answers": {
+  "005e7817659b133e50585befbf262b402cbe35c464bf688cb8b2dae77e0ebe09": {
+   "seconds": 0.0,
+   "text": "FACTURE N° FA-2026-0033 du 2026-09-06\néchéance 2026-10-06\n\nCLIENT\nGroupe Sauvelin SA\n113 rue Pasteur\n34000 Montpellier\nSIREN 851 297 267\nTVA FR56851297267\n\nFOURNISSEUR\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nMontants en euros.\n\nRéf | Libellé | Qté | U | PU | Rem. | Taux | HT\n01 | Maintenance mensuelle | 1 | mois | 479,27 |  | 20 % | 479,27\n\nRécapitulatif TVA\n20 % | base 479,27 | TVA 95,85\n\nTotal HT | TVA | TTC\n479,27 | 95,85 | 575,12\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999967645796514310029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[stamp] \"COMPTABILISÉ\" (red rubber stamp, over the PU / Rem. / Taux columns of the line item)",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 463,
+    "service": "batch"
+   }
+  },
+  "0197599c0ea4623102a1d7f2747f516ac70d4611f2a832e23dd8d21d4a2a171b": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFACTURE\nN° FA-2026-0005\nDate : 09/08/2026\nÉchéance : 08/09/2026\n\nClient\nGroupe Calimbre EURL\n35 allée du Moulin\n35000 Rennes\nSIREN 863 303 665\nTVA FR46863303665\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nHébergement applicatif | 3 | mois | 165,08 |  | 20 % | 495,24\nJournée de conseil | 6 | jours | 471,49 |  | 20 % | 2 828,94\nMaintenance mensuelle | 2 | mois | 444,15 |  | 20 % | 888,30\n\nTaux | Base HT | TVA\n20 % | 4 212,48 | 842,50\n\nTotal HT | 4 212,48 €\nTotal TVA | 842,50 €\nTotal TTC | 5 054,98 €\nNet à payer | 5 054,98 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] \"Cde n° 72976\" handwritten above the conditions",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 535,
+    "service": "batch"
+   }
+  },
+  "02df71203d82f38cc1e172354ecadb698168718645be149b9c1e39321e86529a": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0038\",\"issue_date\":\"2026-09-10\",\"due_date\":\"2026-10-10\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Compagnie Valbrune SAS\",\"siren\":\"714010618\",\"vat_id\":\"FR72714010618\",\"street\":\"74 boulevard Victor Hugo\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"2572.89\",\"vat_rate\":\"20\",\"net_amount\":\"2572.89\",\"allowance\":null},{\"number\":2,\"description\":\"Journée de conseil\",\"quantity\":\"5\",\"unit_code\":\"DAY\",\"unit_price\":\"510.40\",\"vat_rate\":\"20\",\"net_amount\":\"2552.00\",\"allowance\":null}],\"allowances\":[{\"amount\":\"122.52\",\"reason\":\"Geste commercial\",\"vat_rate\":\"20\",\"percent\":null,\"base\":null}],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"5002.37\",\"tax_amount\":\"1000.47\"}],\"totals\":{\"line_total\":\"5124.89\",\"allowance_total\":\"122.52\",\"tax_basis\":\"5002.37\",\"tax_total\":\"1000.47\",\"grand_total\":\"6002.84\",\"amount_due\":\"6002.84\"},\"marks\":[{\"kind\":\"stamp\",\"text\":\"REÇU LE 15 SEPT. 2026\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2966,
+    "output_tokens": 618,
+    "service": "batch"
+   }
+  },
+  "0311b815567de580f2a293bd06f23d899e8c36f6c36284df4616c0b2aafedd51": {
+   "seconds": 0.0,
+   "text": "**FACTURE**\nN° FA-2026-0001\nDate : 31/07/2026\nÉchéance : 30/08/2026\n\n**Laboratoire Tauriac SA**\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nClient\n**Groupe Sauvelin SA**\n113 rue Pasteur\n34000 Montpellier\nSIREN 851 297 267\nTVA FR56851297267\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nFormation intra-entreprise | 3 | jours | 1 461,43 | -876,87 | 20 % | 3 507,42\nMaquettes d'interface | 1 | u. | 1 178,44 | | 20 % | 1 178,44\nJournée de conseil | 8 | jours | 963,72 | | 20 % | 7 709,76\nHébergement applicatif | 1 | mois | 337,45 | | 20 % | 337,45\n\nTaux | Base HT | TVA\n20 % | 12 733,07 | 2 546,61\n\nTotal HT | 12 733,07 €\nTotal TVA | 2 546,61 €\nTotal TTC | 15 279,68 €\n**Net à payer** | **15 279,68 €**\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 823,
+    "service": "batch"
+   }
+  },
+  "099894e936444026b4e149cff8d8df5d27e57b74782a545df56319b29be14890": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0042\",\"issue_date\":\"2026-09-17\",\"due_date\":\"2026-10-17\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Agence Ostrevan EURL\",\"siren\":\"291579209\",\"vat_id\":\"FR78291579209\",\"street\":\"57 place Victor Hugo\",\"postcode\":\"33000\",\"city\":\"Bordeaux\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maintenance mensuelle\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"793.20\",\"vat_rate\":\"20\",\"net_amount\":\"1586.40\",\"allowance\":null},{\"number\":2,\"description\":\"Hébergement applicatif\",\"quantity\":\"3\",\"unit_code\":\"MON\",\"unit_price\":\"396.19\",\"vat_rate\":\"20\",\"net_amount\":\"1188.57\",\"allowance\":null},{\"number\":3,\"description\":\"Déjeuner de travail\",\"quantity\":\"4\",\"unit_code\":\"C62\",\"unit_price\":\"15.01\",\"vat_rate\":\"10\",\"net_amount\":\"60.04\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"2774.97\",\"tax_amount\":\"554.99\"},{\"rate\":\"10\",\"taxable_amount\":\"60.04\",\"tax_amount\":\"6.00\"}],\"totals\":{\"line_total\":\"2835.01\",\"allowance_total\":\"0.00\",\"tax_basis\":\"2835.01\",\"tax_total\":\"560.99\",\"grand_total\":\"3396.00\",\"amount_due\":\"3396.00\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2936,
+    "output_tokens": 644,
+    "service": "batch"
+   }
+  },
+  "0a985925cbdd305664679c1cf62cf4ef74c0ba22f9bde75396e48283fbe36382": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port · 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 09.08.2026\n\nÀ l'attention de\nBureau Corvelle EURL\n72 rue du Moulin\n34000 Montpellier\nSIREN 322 903 923\nTVA FR38322903923\n\nFacture n° : FA-2026-0006\nDate : 09.08.2026\nÉchéance : 08.09.2026\n\nDésignation des prestations :\n1. Maintenance mensuelle, 3 mois x 276,32 € HT, TVA 20 % | 828,96 €\n2. Journée de conseil, 3 jours x 482,40 € HT, TVA 20 % | 1 447,20 €\n3. Hébergement applicatif, 2 mois x 292,72 € HT, TVA 20 % | 585,44 €\n4. Audit de sécurité, 1 u. x 1 857,61 € HT, TVA 20 % | 1 857,61 €\n\nTotal hors taxes | 4 719,21 €\nRemise exceptionnelle (TVA 20 %) | -68,91 €\nTotal HT après remise | 4 650,30 €\nTVA 20 % sur 4 650,30 € | 930,06 €\nNet à payer | 5 580,36 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS:\n[stamp] REÇU LE 12 AOÛT 2026",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 618,
+    "service": "batch"
+   }
+  },
+  "0b43cc892aa12359c78aea5fcdb1b7296a73c9d817833362577fa8ea41bf8dd0": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 30.08.2026\n\nÀ l'attention de\nCabinet Aubrelin SAS\n113 avenue des Lilas\n34000 Montpellier\nSIREN 600 877 583\nTVA FR87600877583\n\nFacture n° : FA-2026-0028\nDate : 30.08.2026\nÉchéance : 29.09.2026\n\nDésignation des prestations :\n1. Hébergement applicatif, 2 mois x 271,76 € HT, TVA 20 % | 543,52 €\n2. Déjeuner de travail, 12 u. x 40,17 € HT, TVA 10 % | 482,04 €\n3. Maintenance mensuelle, 2 mois x 235,83 € HT, TVA 20 % | 471,66 €\n4. Audit de sécurité, 1 u. x 4 741,16 € HT, TVA 20 % | 4 741,16 €\n\nTotal hors taxes | 6 238,38 €\nTVA 20 % sur 5 756,34 € | 1 151,27 €\nTVA 10 % sur 482,04 € | 48,20 €\nNet à payer | 7 437,85 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS:\n[amount] Réglé 2 975,14 le 29/09\n[note] Payé le 20/09 - vir.",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 617,
+    "service": "batch"
+   }
+  },
+  "0d4835602b94da7962dfb7e971d997ee2928c988d3961948ad236990681bea34": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0019\",\"issue_date\":\"2026-08-24\",\"due_date\":\"2026-09-23\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Roquelin SARL\",\"siren\":\"407120591\",\"vat_id\":\"FR59407120591\",\"street\":\"27 impasse des Écoles\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Déjeuner de travail\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"23.41\",\"vat_rate\":\"10\",\"net_amount\":\"23.41\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"10\",\"taxable_amount\":\"23.41\",\"tax_amount\":\"2.34\"}],\"totals\":{\"line_total\":\"23.41\",\"allowance_total\":\"0.00\",\"tax_basis\":\"23.41\",\"tax_total\":\"2.34\",\"grand_total\":\"25.75\",\"amount_due\":\"25.75\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 1792,
+    "output_tokens": 462,
+    "service": "batch"
+   }
+  },
+  "0e8949280f9000fa5edad16b1bd045b3937da0b18f54c6bdc62c0043a7d3be14": {
+   "seconds": 0.0,
+   "text": "Cabinet Termanon SA\n78 allée des Tanneurs\n33000 Bordeaux\nSIREN 997 746 391\nTVA FR90997746391\n\nFACTURE\nN° 2026/0682\nDate : 21/10/2026\nÉchéance : 20/11/2026\n\nClient\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nOuvrages techniques | 3 | u. | 49,66 |  | 5,5 % | 148,98\n\nTaux | Base HT | TVA\n5,5 % | 148,98 | 8,19\n\nTotal HT | 148,98 €\nTotal TVA | 8,19 €\nTotal TTC | 157,17 €\nNet à payer | 157,17 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9030 1088 5070 1289 030\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[stamp] \"COMPTABILISÉ\" (blue rectangular stamp, left of the client block)\n[correction] Net à payer: printed \"157,17 €\" struck through, \"57,17\" written by hand below",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 507,
+    "service": "batch"
+   }
+  },
+  "0fef340e799d7610fc2932957fd6b2c51a26da5d673e2956f9d088b0be1a33d8": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0018\",\"issue_date\":\"2026-08-21\",\"due_date\":\"2026-09-20\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Cabinet Hautrive SASU\",\"siren\":\"498133719\",\"vat_id\":\"FR60498133719\",\"street\":\"39 rue des Tanneurs\",\"postcode\":\"21000\",\"city\":\"Dijon\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Déjeuner de travail\",\"quantity\":\"9\",\"unit_code\":\"C62\",\"unit_price\":\"43.30\",\"vat_rate\":\"10\",\"net_amount\":\"389.70\",\"allowance\":null},{\"number\":2,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"3693.34\",\"vat_rate\":\"20\",\"net_amount\":\"3693.34\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"3693.34\",\"tax_amount\":\"738.67\"},{\"rate\":\"10\",\"taxable_amount\":\"389.70\",\"tax_amount\":\"38.97\"}],\"totals\":{\"line_total\":\"4083.04\",\"allowance_total\":\"0.00\",\"tax_basis\":\"4083.04\",\"tax_total\":\"777.64\",\"grand_total\":\"4860.68\",\"amount_due\":\"4860.68\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2898,
+    "output_tokens": 571,
+    "service": "batch"
+   }
+  },
+  "12eefec0cb7db751bbbcd1b0d3b5664bbcc09dc0109714b56e99f3b9482fada5": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0015\",\"issue_date\":\"2026-08-19\",\"due_date\":\"2026-09-18\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Agence Ostrevan EURL\",\"siren\":\"291579209\",\"vat_id\":\"FR78291579209\",\"street\":\"57 place Victor Hugo\",\"postcode\":\"33000\",\"city\":\"Bordeaux\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1972.40\",\"vat_rate\":\"20\",\"net_amount\":\"1972.40\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1972.40\",\"tax_amount\":\"394.48\"}],\"totals\":{\"line_total\":\"1972.40\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1972.40\",\"tax_total\":\"394.48\",\"grand_total\":\"2366.88\",\"amount_due\":\"2366.88\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Payé le 12/09 - vir.\"},{\"kind\":\"stamp\",\"text\":\"REÇU LE 24 AOÛT 2026\"},{\"kind\":\"note\",\"text\":\"Compte 6156\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2422,
+    "output_tokens": 545,
+    "service": "batch"
+   }
+  },
+  "185a522f1e8fddd680b85a4d618206be11d1ecec6fd3136c2b9ad847a8a1a6e6": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 30.08.2026\n\nÀ l'attention de\nComptoir Gravonne SARL\n83 boulevard de la Gare\n67000 Strasbourg\nSIREN 273 065 995\nTVA FR17273065995\n\nFacture n° : FA-2026-0029\nDate : 30.08.2026\nÉchéance : 29.09.2026\n\nDésignation des prestations :\n1. Formation intra-entreprise, 3 jours x 994,68 € HT, TVA 20 % | 2 984,04 €\n2. Journée de conseil, 4 jours x 467,78 € HT, TVA 20 % | 1 871,12 €\n3. Déjeuner de travail, 2 u. x 35,97 € HT, TVA 10 % | 71,94 €\n4. Audit de sécurité, 1 u. x 5 699,89 € HT, TVA 20 % | 5 699,89 €\n\nTotal hors taxes | 10 626,99 €\nTVA 20 % sur 10 555,05 € | 2 111,01 €\nTVA 10 % sur 71,94 € | 7,19 €\nNet à payer | 12 745,19 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS:\n[note] Compte 6064\n[note] Saisi le 01/09",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 605,
+    "service": "batch"
+   }
+  },
+  "1b52f20df450d36cfe479c5b16f8d5415072d6bea062cb2477a789beb192091d": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0010\",\"issue_date\":\"2026-08-14\",\"due_date\":\"2026-09-13\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Cabinet Aubrelin SAS\",\"siren\":\"600877583\",\"vat_id\":\"FR87600877583\",\"street\":\"113 avenue des Lilas\",\"postcode\":\"34000\",\"city\":\"Montpellier\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Hébergement applicatif\",\"quantity\":\"1\",\"unit_code\":\"MON\",\"unit_price\":\"356.62\",\"vat_rate\":\"20\",\"net_amount\":\"356.62\",\"allowance\":null},{\"number\":2,\"description\":\"Maintenance mensuelle\",\"quantity\":\"1\",\"unit_code\":\"MON\",\"unit_price\":\"747.76\",\"vat_rate\":\"20\",\"net_amount\":\"747.76\",\"allowance\":null},{\"number\":3,\"description\":\"Déjeuner de travail\",\"quantity\":\"9\",\"unit_code\":\"C62\",\"unit_price\":\"25.08\",\"vat_rate\":\"10\",\"net_amount\":\"225.72\",\"allowance\":null},{\"number\":4,\"description\":\"Formation intra-entreprise\",\"quantity\":\"3\",\"unit_code\":\"DAY\",\"unit_price\":\"1333.87\",\"vat_rate\":\"20\",\"net_amount\":\"3801.54\",\"allowance\":{\"amount\":\"200.07\",\"reason\":\"Remise\",\"percent\":null,\"base\":null}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"4905.92\",\"tax_amount\":\"981.18\"},{\"rate\":\"10\",\"taxable_amount\":\"225.72\",\"tax_amount\":\"22.57\"}],\"totals\":{\"line_total\":\"5131.64\",\"allowance_total\":\"0.00\",\"tax_basis\":\"5131.64\",\"tax_total\":\"1003.75\",\"grand_total\":\"6135.39\",\"amount_due\":\"6135.39\"},\"marks\":[{\"kind\":\"stamp\",\"text\":\"COMPTABILISÉ\"},{\"kind\":\"note\",\"text\":\"Payé le 12/09 - vir.\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3485,
+    "output_tokens": 796,
+    "service": "batch"
+   }
+  },
+  "24c533e56ad29062b4ac51e7882715b092823f781029ff79ba2c612216e1ab16": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0056\",\"issue_date\":\"2026-10-07\",\"due_date\":\"2026-11-06\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Fabrique Ferrandiere SARL\",\"siren\":\"589842509\",\"vat_id\":\"FR92589842509\",\"street\":\"136 allée du Moulin\",\"postcode\":\"31000\",\"city\":\"Toulouse\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"4667.62\",\"vat_rate\":\"20\",\"net_amount\":\"4434.24\",\"allowance\":{\"amount\":\"233.38\",\"reason\":\"Remise\",\"percent\":\"5\",\"base\":\"4667.62\"}},{\"number\":2,\"description\":\"Déjeuner de travail\",\"quantity\":\"5\",\"unit_code\":\"C62\",\"unit_price\":\"24.21\",\"vat_rate\":\"10\",\"net_amount\":\"121.05\",\"allowance\":null},{\"number\":3,\"description\":\"Maintenance mensuelle\",\"quantity\":\"3\",\"unit_code\":\"MON\",\"unit_price\":\"830.25\",\"vat_rate\":\"20\",\"net_amount\":\"2490.75\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"6924.99\",\"tax_amount\":\"1385.00\"},{\"rate\":\"10\",\"taxable_amount\":\"121.05\",\"tax_amount\":\"12.11\"}],\"totals\":{\"line_total\":\"7046.04\",\"allowance_total\":\"0.00\",\"tax_basis\":\"7046.04\",\"tax_total\":\"1397.11\",\"grand_total\":\"8443.15\",\"amount_due\":\"8443.15\"},\"marks\":[{\"kind\":\"correction\",\"text\":\"Net à payer: printed \\\"8 443,15 €\\\" struck through, \\\"8 393,15\\\" handwritten\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3449,
+    "output_tokens": 729,
+    "service": "batch"
+   }
+  },
+  "250fcfe4be5e7f29d40d29214bc8e2b0a75a9e89c7c4cad3d70b2453c8c313dd": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0007\",\"issue_date\":\"2026-08-10\",\"due_date\":\"2026-09-09\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Maison Montclarin SASU\",\"siren\":\"996948501\",\"vat_id\":\"FR89996948501\",\"street\":\"35 avenue des Peupliers\",\"postcode\":\"69003\",\"city\":\"Lyon\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Développement logiciel\",\"quantity\":\"1\",\"unit_code\":\"DAY\",\"unit_price\":\"579.89\",\"vat_rate\":\"20\",\"net_amount\":\"579.89\",\"allowance\":null},{\"number\":2,\"description\":\"Hébergement applicatif\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"387.58\",\"vat_rate\":\"20\",\"net_amount\":\"775.16\",\"allowance\":null},{\"number\":3,\"description\":\"Formation intra-entreprise\",\"quantity\":\"2\",\"unit_code\":\"DAY\",\"unit_price\":\"1764.49\",\"vat_rate\":\"20\",\"net_amount\":\"3528.98\",\"allowance\":null}],\"allowances\":[{\"amount\":\"102.78\",\"reason\":\"Remise fidélité\",\"vat_rate\":\"20\",\"percent\":null,\"base\":null}],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"4781.25\",\"tax_amount\":\"956.25\"}],\"totals\":{\"line_total\":\"4884.03\",\"allowance_total\":\"102.78\",\"tax_basis\":\"4781.25\",\"tax_total\":\"956.25\",\"grand_total\":\"5737.50\",\"amount_due\":\"5737.50\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Bon pour accord LV\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2401,
+    "output_tokens": 673,
+    "service": "batch"
+   }
+  },
+  "28a95d944150f67a62281f28cc84cb59a6dd66e8ddce36425836a64258d81d6a": {
+   "seconds": 0.0,
+   "text": "FACTURE N° FA-2026-0009 du 2026-08-14\néchéance 2026-09-13\n\nCLIENT\nBureau Corvelle EURL\n72 rue du Moulin\n34000 Montpellier\nSIREN 322 903 923\nTVA FR38322903923\n\nFOURNISSEUR\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nMontants en euros.\n\nRéf | Libellé | Qté U | PU | Rem. | Taux | HT\n01 | Audit de sécurité | 1 u. | 2281,43 | | 20 % | 2281,43\n02 | Maintenance mensuelle | 2 mois | 422,24 | | 20 % | 844,48\n03 | Formation intra-entreprise | 2 jours | 1512,72 | | 20 % | 3025,44\n04 | Journée de conseil | 4 jours | 1107,74 | | 20 % | 4430,96\n\nRécapitulatif TVA\n20 % base 10582,31 TVA 2116,46\n\nTotal HT | TVA | TTC\n10582,31 | 2116,46 | 12698,77\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999967645796514310029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] \"Payé le 05/09 - vir.\" handwritten in blue ink across the table header area\n[note] \"Compte 6228\" handwritten below the payment terms",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 894,
+    "service": "batch"
+   }
+  },
+  "2937860cb32f26f6507e519539a839bf3b6d3e7cd1ec02a549bf734a05a49f4e": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0011\",\"issue_date\":\"2026-08-15\",\"due_date\":\"2026-09-14\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Ateliers Fendrel EURL\",\"siren\":\"110136983\",\"vat_id\":\"FR55110136983\",\"street\":\"29 allée du Marché\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Déjeuner de travail\",\"quantity\":\"3\",\"unit_code\":\"C62\",\"unit_price\":\"32.50\",\"vat_rate\":\"10\",\"net_amount\":\"97.50\",\"allowance\":null},{\"number\":2,\"description\":\"Formation intra-entreprise\",\"quantity\":\"6\",\"unit_code\":\"DAY\",\"unit_price\":\"1028.59\",\"vat_rate\":\"20\",\"net_amount\":\"6171.54\",\"allowance\":null},{\"number\":3,\"description\":\"Développement logiciel\",\"quantity\":\"3\",\"unit_code\":\"DAY\",\"unit_price\":\"541.91\",\"vat_rate\":\"20\",\"net_amount\":\"1463.16\",\"allowance\":{\"amount\":\"162.57\",\"reason\":\"Remise\",\"percent\":\"10\",\"base\":\"1625.73\"}},{\"number\":4,\"description\":\"Journée de conseil\",\"quantity\":\"2\",\"unit_code\":\"DAY\",\"unit_price\":\"505.13\",\"vat_rate\":\"20\",\"net_amount\":\"1010.26\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"8644.96\",\"tax_amount\":\"1728.99\"},{\"rate\":\"10\",\"taxable_amount\":\"97.50\",\"tax_amount\":\"9.75\"}],\"totals\":{\"line_total\":\"8742.46\",\"allowance_total\":\"0.00\",\"tax_basis\":\"8742.46\",\"tax_total\":\"1738.74\",\"grand_total\":\"10481.20\",\"amount_due\":\"10481.20\"},\"marks\":[{\"kind\":\"correction\",\"text\":\"Net à payer 10 481,20 € struck through, handwritten 10 331,20\"},{\"kind\":\"stamp\",\"text\":\"REÇU LE 16 AOÛT 2026\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2447,
+    "output_tokens": 820,
+    "service": "batch"
+   }
+  },
+  "2d93e55c94698f6a921ded5730a46014fb18e826ab5560cbb1b7d069a9a4bd0a": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0004\",\"issue_date\":\"2026-08-08\",\"due_date\":\"2026-09-07\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Bureau Corvelle EURL\",\"siren\":\"322903923\",\"vat_id\":\"FR38322903923\",\"street\":\"72 rue du Moulin\",\"postcode\":\"34000\",\"city\":\"Montpellier\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Journée de conseil\",\"quantity\":\"2\",\"unit_code\":\"DAY\",\"unit_price\":\"460.08\",\"vat_rate\":\"20\",\"net_amount\":\"920.16\",\"allowance\":null},{\"number\":2,\"description\":\"Maintenance mensuelle\",\"quantity\":\"3\",\"unit_code\":\"MON\",\"unit_price\":\"584.95\",\"vat_rate\":\"20\",\"net_amount\":\"1403.88\",\"allowance\":{\"amount\":\"350.97\",\"reason\":\"Remise\",\"percent\":\"20\",\"base\":\"1754.85\"}},{\"number\":3,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1597.17\",\"vat_rate\":\"20\",\"net_amount\":\"1597.17\",\"allowance\":null},{\"number\":4,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"5767.31\",\"vat_rate\":\"20\",\"net_amount\":\"5767.31\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"9688.52\",\"tax_amount\":\"1937.70\"}],\"totals\":{\"line_total\":\"9688.52\",\"allowance_total\":\"0.00\",\"tax_basis\":\"9688.52\",\"tax_total\":\"1937.70\",\"grand_total\":\"11626.22\",\"amount_due\":\"11626.22\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 1926,
+    "output_tokens": 716,
+    "service": "batch"
+   }
+  },
+  "2eda2a0430efb16662f19ade896587de64c621ce1198af5e5509b2d4956b8c83": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFACTURE\nN° FA-2026-0038\nDate : 10/09/2026\nÉchéance : 10/10/2026\n\nClient\nCompagnie Valbrune SAS\n74 boulevard Victor Hugo\n67000 Strasbourg\nSIREN 714 010 618\nTVA FR72714010618\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nMaquettes d'interface | 1 | u. | 2 572,89 |  | 20 % | 2 572,89\nJournée de conseil | 5 | jours | 510,40 |  | 20 % | 2 552,00\n\nTaux | Base HT | TVA\n20 % | 5 002,37 | 1 000,47\n\nTotal HT | 5 124,89 €\nGeste commercial (20 %) | -122,52 €\nNet HT | 5 002,37 €\nTotal TVA | 1 000,47 €\nTotal TTC | 6 002,84 €\nNet à payer | 6 002,84 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[stamp] \"REÇU LE 15 SEPT. 2026\" (blue rectangular stamp, over the totals area)",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 566,
+    "service": "batch"
+   }
+  },
+  "2f48f2aecfcc23679873979dcb761492c6383fdb99983a302fbc9961bea32447": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFACTURE\nN° FA-2026-0008\nDate : 12/08/2026\nÉchéance : 11/09/2026\n\nClient\nLaboratoire Sablonne SARL\n56 place des Lilas\n44000 Nantes\nSIREN 795 239 490\nTVA FR87795239490\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nFormation intra-entreprise | 6 | jours | 1 010,91 | -909,84 | 20 % | 5 155,62\n\nTaux | Base HT | TVA\n20 % | 5 155,62 | 1 031,12\n\nTotal HT | 5 155,62 €\nTotal TVA | 1 031,12 €\nTotal TTC | 6 186,74 €\nNet à payer | 6 186,74 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[correction] Net à payer: printed \"6 186,74 €\" struck through, \"6 166,74\" written by hand below",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 493,
+    "service": "batch"
+   }
+  },
+  "3085ba718206199a8133b9a28061e2ef979915840808c5575804e64f5582e538": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"2026/0680\",\"issue_date\":\"2026-08-23\",\"due_date\":\"2026-09-22\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Cabinet Termanon SA\",\"siren\":\"997746391\",\"vat_id\":\"FR90997746391\",\"street\":\"78 allée des Tanneurs\",\"postcode\":\"33000\",\"city\":\"Bordeaux\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999030108850701289030\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Fournitures de bureau\",\"quantity\":\"4\",\"unit_code\":\"C62\",\"unit_price\":\"39.42\",\"vat_rate\":\"20\",\"net_amount\":\"157.68\",\"allowance\":null},{\"number\":2,\"description\":\"Transport de marchandises\",\"quantity\":\"7\",\"unit_code\":\"C62\",\"unit_price\":\"152.02\",\"vat_rate\":\"20\",\"net_amount\":\"1064.14\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1221.82\",\"tax_amount\":\"244.36\"}],\"totals\":{\"line_total\":\"1221.82\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1221.82\",\"tax_total\":\"244.36\",\"grand_total\":\"1466.18\",\"amount_due\":\"1466.18\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Payé le 15/09 - vir.\"},{\"kind\":\"stamp\",\"text\":\"PAYÉ\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 1929,
+    "output_tokens": 581,
+    "service": "batch"
+   }
+  },
+  "30cd3a89284db89d16a7b0456844f1a10f09277da18d53d750b999c98d6e4dfd": {
+   "seconds": 0.0,
+   "text": "FACTURE\nFA-2026-0015\némise le 19 août 2026\n\nFACTURÉ À\nAgence Ostrevan EURL\n57 place Victor Hugo\n33000 Bordeaux\nSIREN 291 579 209\nTVA FR78291579209\n\nDÉTAILS\nDate d'émission : 19 août 2026\nÉchéance : 18 septembre 2026\nRéférence : FA-2026-0015\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nMaquettes d'interface | 1 u. | 1.972,40 |  | 20 % | 1.972,40\n\nSous-total HT | 1.972,40 EUR\nTotal HT | 1.972,40 EUR\nTVA 20 % | 394,48 EUR\nTOTAL TTC | 2.366,88 EUR\n\nBase TVA 20 % : 1.972,40 EUR\n\nLaboratoire Tauriac SA\n101 allée du Port, 35000 Rennes\nSIREN 551280472 - TVA FR61551280472 - IBAN FR76 9999 9967 6457 9651 4310 029\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] \"Payé le 12/09 - vir.\" handwritten in blue under the DÉTAILS block\n[stamp] red rubber stamp \"REÇU LE 24 AOÛT 2026\", partly overlapping the \"Total HT\" and \"TVA 20 %\" labels\n[note] \"Compte 6156\" handwritten in blue below the VAT base line",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 600,
+    "service": "batch"
+   }
+  },
+  "35463fec4613e1358fc9e88cf96a88c25d04c37de747663641b06c90072f7c00": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0063\",\"issue_date\":\"2026-10-17\",\"due_date\":\"2026-11-16\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Calimbre EURL\",\"siren\":\"863303665\",\"vat_id\":\"FR46863303665\",\"street\":\"35 allée du Moulin\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Hébergement applicatif\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"358.51\",\"vat_rate\":\"20\",\"net_amount\":\"717.02\",\"allowance\":null},{\"number\":2,\"description\":\"Développement logiciel\",\"quantity\":\"1\",\"unit_code\":\"DAY\",\"unit_price\":\"630.24\",\"vat_rate\":\"20\",\"net_amount\":\"535.70\",\"allowance\":{\"amount\":\"94.54\",\"reason\":\"Remise\",\"percent\":\"15\",\"base\":\"630.24\"}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1252.72\",\"tax_amount\":\"250.54\"}],\"totals\":{\"line_total\":\"1252.72\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1252.72\",\"tax_total\":\"250.54\",\"grand_total\":\"1503.26\",\"amount_due\":\"1503.26\"},\"marks\":[{\"kind\":\"correction\",\"text\":\"Net à payer: printed 1 503,26 € struck through, handwritten 1 493,26\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2912,
+    "output_tokens": 609,
+    "service": "batch"
+   }
+  },
+  "386d6bad58b44e6ff42fdc839eb30100f2526a19fc94aba47b1c364a1e64e9ed": {
+   "seconds": 0.0,
+   "text": "FACTURE N° FA-2026-0002 du 2026-08-06\néchéance 2026-09-05\n\nCLIENT\nGroupe Calimbre EURL\n35 allée du Moulin\n35000 Rennes\nSIREN 863 303 665\nTVA FR46863303665\n\nFOURNISSEUR\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nMontants en euros.\nRéf | Libellé | Qté | U | PU | Rem. | Taux | HT\n01 | Maintenance mensuelle | 3 | mois | 876,42 | | 20 % | 2629,26\n\nRécapitulatif TVA\n20 % | base 2629,26 | TVA 525,85\n\nTotal HT | TVA | TTC\n2629,26 | 525,85 | 3155,11\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999967645796514310029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[amount] Reste dû : 1 577,55\n[note] Cde n° 89845",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 447,
+    "service": "batch"
+   }
+  },
+  "3b632c547a048c302db072da1dead4b1769d788287ba1760fbef8551264525b4": {
+   "seconds": 0.0,
+   "text": "FACTURE\nFA-2026-0020\némise le 26 août 2026\n\nFACTURÉ À\nLaboratoire Sablonne SARL\n56 place des Lilas\n44000 Nantes\nSIREN 795 239 490\nTVA FR87795239490\n\nDÉTAILS\nDate d'émission : 26 août 2026\nÉchéance : 25 septembre 2026\nRéférence : FA-2026-0020\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nMaquettes d'interface | 1 u. | 1.298,46 | | 20 % | 1.298,46\nAudit de sécurité | 1 u. | 5.851,83 | | 20 % | 5.851,83\nDéjeuner de travail | 7 u. | 20,03 | | 10 % | 140,21\nMaintenance mensuelle | 1 mois | 507,09 | | 20 % | 507,09\n\nSous-total HT | 7.797,59 EUR\nRemise exceptionnelle | -4,06 EUR\nTotal HT | 7.793,53 EUR\nTVA 20 % | 1.531,48 EUR\nTVA 10 % | 13,62 EUR\nTOTAL TTC | 9.338,63 EUR\n\nBase TVA 20 % : 7.657,38 EUR\nBase TVA 10 % : 136,15 EUR\n\nLaboratoire Tauriac SA\n101 allée du Port, 35000 Rennes\nSIREN 551280472 - TVA FR61551280472 - IBAN FR76 9999 9967 6457 9651 4310 029\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] \"Compte 6226\" handwritten above the footer, right side",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 663,
+    "service": "batch"
+   }
+  },
+  "3be48557b4111ab2f2722e53197255863db93130eae2bcf339ca181d82d6685b": {
+   "seconds": 0.0,
+   "text": "échéance 2026-09-27\nFACTURE N° FA-2026-0024 du 2026-08-28\n\nCLIENT\nCompagnie Valbrune SAS\n74 boulevard Victor Hugo\n67000 Strasbourg\nSIREN 714 010 618\nTVA FR72714010618\n\nFOURNISSEUR\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nMontants en euros.\nRéf | Libellé | Qté | U | PU | Rem. | Taux | HT\n01 | Maquettes d'interface | 1 | u. | 1473,22 | | 20 % | 1473,22\n\nRécapitulatif TVA\n20 % base 1430,31 TVA 286,06\n\nTotal HT | Remise | Base HT | TVA | TTC\n1473,22 | -42,91 | 1430,31 | 286,06 | 1716,37\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999967645796514310029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] Payé le 19/09 - vir.",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 462,
+    "service": "batch"
+   }
+  },
+  "3c50afd9bc8071d8c8518019908a87cfcd232b7b3639dc352a5a75978d5c5a3f": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFACTURE\nN° FA-2026-0023\nDate : 28/08/2026\nÉchéance : 27/09/2026\n\nClient\nGroupe Orbessan SAS\n118 allée Pasteur\n37000 Tours\nSIREN 337 352 447\nTVA FR93337352447\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nHébergement applicatif | 2 | mois | 70,51 | -21,16 | 20 % | 119,86\n\nTaux | Base HT | TVA\n20 % | 119,86 | 23,97\n\nTotal HT | 119,86 €\nTotal TVA | 23,97 €\nTotal TTC | 143,83 €\nNet à payer | 143,83 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[amount] Reste dû : 100,68\n[note] Compte 6156\n[note] Payé le 27/09 - vir.",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 478,
+    "service": "batch"
+   }
+  },
+  "3db0b97a037193d7a927a05e59ba7fffe9a34057c1646e144b792c4aa9b929b9": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"INV-00574\",\"issue_date\":\"2026-09-06\",\"due_date\":\"2026-10-06\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Maison Lorvane SA\",\"siren\":\"264761479\",\"vat_id\":\"FR46264761479\",\"street\":\"136 boulevard des Peupliers\",\"postcode\":\"69003\",\"city\":\"Lyon\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999000687907403686017\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Traiteur pour séminaire\",\"quantity\":\"5\",\"unit_code\":\"C62\",\"unit_price\":\"39.51\",\"vat_rate\":\"10\",\"net_amount\":\"197.55\",\"allowance\":null},{\"number\":2,\"description\":\"Fournitures de bureau\",\"quantity\":\"9\",\"unit_code\":\"C62\",\"unit_price\":\"38.70\",\"vat_rate\":\"20\",\"net_amount\":\"348.30\",\"allowance\":null},{\"number\":3,\"description\":\"Location de matériel\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"73.42\",\"vat_rate\":\"20\",\"net_amount\":\"146.84\",\"allowance\":null},{\"number\":4,\"description\":\"Prestation de nettoyage\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"249.07\",\"vat_rate\":\"20\",\"net_amount\":\"498.14\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"993.28\",\"tax_amount\":\"198.66\"},{\"rate\":\"10\",\"taxable_amount\":\"197.55\",\"tax_amount\":\"19.76\"}],\"totals\":{\"line_total\":\"1190.83\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1190.83\",\"tax_total\":\"218.42\",\"grand_total\":\"1409.25\",\"amount_due\":\"1409.25\"},\"marks\":[{\"kind\":\"correction\",\"text\":\"TTC 1409,25 struck through, handwritten 1 359,25\"},{\"kind\":\"note\",\"text\":\"Compte 6226\"},{\"kind\":\"note\",\"text\":\"Cde n° 84208\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 1952,
+    "output_tokens": 783,
+    "service": "batch"
+   }
+  },
+  "3e59beeb111fe12c4765705a9bf316715632d7fd4681bb205ccdab886e4ec3bc": {
+   "seconds": 0.0,
+   "text": "FACTURE\nFA-2026-0022\némise le 27 août 2026\n\nFACTURÉ À\nAteliers Fendrel EURL\n29 allée du Marché\n35000 Rennes\nSIREN 110 136 983\nTVA FR55110136983\n\nDÉTAILS\nDate d'émission : 27 août 2026\nÉchéance : 26 septembre 2026\nRéférence : FA-2026-0022\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nDéveloppement logiciel | 6 jours | 535,28 | | 20 % | 3.211,68\nAudit de sécurité | 1 u. | 1.538,24 | | 20 % | 1.538,24\nJournée de conseil | 3 jours | 1.011,25 | | 20 % | 3.033,75\nFormation intra-entreprise | 8 jours | 891,77 | | 20 % | 7.134,16\n\nSous-total HT | 14.917,83 EUR\nRemise fidélité | -528,48 EUR\nTotal HT | 14.389,35 EUR\nTVA 20 % | 2.877,87 EUR\nTOTAL TTC | 17.267,22 EUR\n\nBase TVA 20 % : 14.389,35 EUR\n\nLaboratoire Tauriac SA\n101 allée du Port, 35000 Rennes\nSIREN 551280472 - TVA FR61551280472 - IBAN FR76 9999 9967 6457 9651 4310 029\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] Bon pour accord PK\n[amount] Acompte versé 4 316,81 €",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 632,
+    "service": "batch"
+   }
+  },
+  "403c8be465a4cb2b8a56e9be02ab2697608e1062c35b70c599b124d2512733f0": {
+   "seconds": 0.0,
+   "text": "Compagnie Jarlemont EURL\n6 allée Jean Jaurès - 59000 Lille\nSIREN 856002340 · TVA intracommunautaire FR29856002340\n\nLille, le 05.08.2026\nÀ l'attention de\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFacture n° : F2026-869\nDate : 05.08.2026\nÉchéance : 04.09.2026\n\nDésignation des prestations :\n1. Ouvrages techniques, 12 u. x 77,37 € HT, TVA 5,5 % | 928,44 €\n\nTotal hors taxes | 928,44 €\nTVA 5,5 % sur 928,44 € | 51,06 €\nNet à payer | 979,50 €\n\nRèglement par virement sur le compte FR76 9999 9190 1599 7301 8223 117.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 419,
+    "service": "batch"
+   }
+  },
+  "493bf5920a0704a7768629f895af01e5d668462112d1d98a88e0560970781d15": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0021\",\"issue_date\":\"2026-08-27\",\"due_date\":\"2026-09-26\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Cabinet Hautrive SASU\",\"siren\":\"498133719\",\"vat_id\":\"FR60498133719\",\"street\":\"39 rue des Tanneurs\",\"postcode\":\"21000\",\"city\":\"Dijon\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"757.29\",\"vat_rate\":\"20\",\"net_amount\":\"757.29\",\"allowance\":null},{\"number\":2,\"description\":\"Déjeuner de travail\",\"quantity\":\"12\",\"unit_code\":\"C62\",\"unit_price\":\"31.13\",\"vat_rate\":\"10\",\"net_amount\":\"373.56\",\"allowance\":null},{\"number\":3,\"description\":\"Développement logiciel\",\"quantity\":\"1\",\"unit_code\":\"DAY\",\"unit_price\":\"780.68\",\"vat_rate\":\"20\",\"net_amount\":\"780.68\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1537.97\",\"tax_amount\":\"307.59\"},{\"rate\":\"10\",\"taxable_amount\":\"373.56\",\"tax_amount\":\"37.36\"}],\"totals\":{\"line_total\":\"1911.53\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1911.53\",\"tax_total\":\"344.95\",\"grand_total\":\"2256.48\",\"amount_due\":\"2256.48\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2351,
+    "output_tokens": 640,
+    "service": "batch"
+   }
+  },
+  "4c63086150d9656d5e07e9227d6f7a6ab74604a317f22f9f7163af02da28949c": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0005\",\"issue_date\":\"2026-08-09\",\"due_date\":\"2026-09-08\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Calimbre EURL\",\"siren\":\"863303665\",\"vat_id\":\"FR46863303665\",\"street\":\"35 allée du Moulin\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Hébergement applicatif\",\"quantity\":\"3\",\"unit_code\":\"MON\",\"unit_price\":\"165.08\",\"vat_rate\":\"20\",\"net_amount\":\"495.24\",\"allowance\":null},{\"number\":2,\"description\":\"Journée de conseil\",\"quantity\":\"6\",\"unit_code\":\"DAY\",\"unit_price\":\"471.49\",\"vat_rate\":\"20\",\"net_amount\":\"2828.94\",\"allowance\":null},{\"number\":3,\"description\":\"Maintenance mensuelle\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"444.15\",\"vat_rate\":\"20\",\"net_amount\":\"888.30\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"4212.48\",\"tax_amount\":\"842.50\"}],\"totals\":{\"line_total\":\"4212.48\",\"allowance_total\":\"0.00\",\"tax_basis\":\"4212.48\",\"tax_total\":\"842.50\",\"grand_total\":\"5054.98\",\"amount_due\":\"5054.98\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Cde n° 72976\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2935,
+    "output_tokens": 628,
+    "service": "batch"
+   }
+  },
+  "4eb629b6bba98cd5d08e8fdea1c9593f79278c1a13c004facc9b33708add7512": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFACTURE\nN° FA-2026-0018\nDate : 21/08/2026\nÉchéance : 20/09/2026\n\nClient\nCabinet Hautrive SASU\n39 rue des Tanneurs\n21000 Dijon\nSIREN 498 133 719\nTVA FR60498133719\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nDéjeuner de travail | 9 | u. | 43,30 |  | 10 % | 389,70\nAudit de sécurité | 1 | u. | 3 693,34 |  | 20 % | 3 693,34\n\nTaux | Base HT | TVA\n20 % | 3 693,34 | 738,67\n10 % | 389,70 | 38,97\n\nTotal HT | 4 083,04 €\nTotal TVA | 777,64 €\nTotal TTC | 4 860,68 €\nNet à payer | 4 860,68 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 498,
+    "service": "batch"
+   }
+  },
+  "56fde0aa05632176ef193cb93bf3792d8ad00a4ea32379be4d7e6216bdc073c2": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0028\",\"issue_date\":\"2026-08-30\",\"due_date\":\"2026-09-29\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Cabinet Aubrelin SAS\",\"siren\":\"600877583\",\"vat_id\":\"FR87600877583\",\"street\":\"113 avenue des Lilas\",\"postcode\":\"34000\",\"city\":\"Montpellier\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Hébergement applicatif\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"271.76\",\"vat_rate\":\"20\",\"net_amount\":\"543.52\",\"allowance\":null},{\"number\":2,\"description\":\"Déjeuner de travail\",\"quantity\":\"12\",\"unit_code\":\"C62\",\"unit_price\":\"40.17\",\"vat_rate\":\"10\",\"net_amount\":\"482.04\",\"allowance\":null},{\"number\":3,\"description\":\"Maintenance mensuelle\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"235.83\",\"vat_rate\":\"20\",\"net_amount\":\"471.66\",\"allowance\":null},{\"number\":4,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"4741.16\",\"vat_rate\":\"20\",\"net_amount\":\"4741.16\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"5756.34\",\"tax_amount\":\"1151.27\"},{\"rate\":\"10\",\"taxable_amount\":\"482.04\",\"tax_amount\":\"48.20\"}],\"totals\":{\"line_total\":\"6238.38\",\"allowance_total\":\"0.00\",\"tax_basis\":\"6238.38\",\"tax_total\":\"1199.47\",\"grand_total\":\"7437.85\",\"amount_due\":\"7437.85\"},\"marks\":[{\"kind\":\"amount\",\"text\":\"Réglé 2 975,14 le 29/09\"},{\"kind\":\"note\",\"text\":\"Payé le 20/09 - vir.\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3017,
+    "output_tokens": 772,
+    "service": "batch"
+   }
+  },
+  "58dafbca0399c6c9fffcb41f3934e7dcf647abbf554b73b232c621a38df25f92": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"F2026-869\",\"issue_date\":\"2026-08-05\",\"due_date\":\"2026-09-04\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Compagnie Jarlemont EURL\",\"siren\":\"856002340\",\"vat_id\":\"FR29856002340\",\"street\":\"6 allée Jean Jaurès\",\"postcode\":\"59000\",\"city\":\"Lille\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999190159973018223117\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Ouvrages techniques\",\"quantity\":\"12\",\"unit_code\":\"C62\",\"unit_price\":\"77.37\",\"vat_rate\":\"5.5\",\"net_amount\":\"928.44\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"5.5\",\"taxable_amount\":\"928.44\",\"tax_amount\":\"51.06\"}],\"totals\":{\"line_total\":\"928.44\",\"allowance_total\":\"0.00\",\"tax_basis\":\"928.44\",\"tax_total\":\"51.06\",\"grand_total\":\"979.50\",\"amount_due\":\"979.50\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3276,
+    "output_tokens": 464,
+    "service": "batch"
+   }
+  },
+  "5b804d91fe672a06e5d978a4e05081e0ccdfb359784add623d71fed0ab83e373": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFACTURE\nN° FA-2026-0063\nDate : 17/10/2026\nÉchéance : 16/11/2026\n\nClient\nGroupe Calimbre EURL\n35 allée du Moulin\n35000 Rennes\nSIREN 863 303 665\nTVA FR46863303665\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nHébergement applicatif | 2 | mois | 358,51 |  | 20 % | 717,02\nDéveloppement logiciel | 1 | jour | 630,24 | -15 % | 20 % | 535,70\n\nTaux | Base HT | TVA\n20 % | 1 252,72 | 250,54\n\nTotal HT | 1 252,72 €\nTotal TVA | 250,54 €\nTotal TTC | 1 503,26 €\nNet à payer | 1 503,26 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[correction] Net à payer: printed 1 503,26 € struck through, handwritten 1 493,26",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 512,
+    "service": "batch"
+   }
+  },
+  "5df5e4bd733ea40d131bcb8e585b6ad29eb1cea6b845bce18f4b52e0f22dbb82": {
+   "seconds": 0.0,
+   "text": "FACTURE\n202600058\némise le 12 août 2026\n\nFACTURÉ À\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nDÉTAILS\nDate d'émission : 12 août 2026\nÉchéance : 11 septembre 2026\nRéférence : 202600058\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nOuvrages techniques | 3 u. | 38,65 |  | 5,5 % | 115,95\nTraiteur pour séminaire | 10 u. | 21,81 |  | 10 % | 218,10\nPrestation de nettoyage | 3 mois | 622,32 |  | 20 % | 1.866,96\n\nSous-total HT | 2.201,01 EUR\nTotal HT | 2.201,01 EUR\nTVA 20 % | 373,39 EUR\nTVA 10 % | 21,81 EUR\nTVA 5,5 % | 6,38 EUR\nTOTAL TTC | 2.602,59 EUR\n\nBase TVA 20 % : 1.866,96 EUR\nBase TVA 10 % : 218,10 EUR\nBase TVA 5,5 % : 115,95 EUR\n\nAteliers Mirandol SAS\n114 place de la République, 35000 Rennes\nSIREN 453631558 - TVA FR12453631558 - IBAN FR76 9999 9607 1322 3825 6358 514\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 616,
+    "service": "batch"
+   }
+  },
+  "5eceb1f558bafd8f37faceea7b01517c30aed82a064c76d1ea5c56ae90786d2f": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 07.10.2026\nÀ l'attention de\nFabrique Ferrandiere SARL\n136 allée du Moulin\n31000 Toulouse\nSIREN 589 842 509\nTVA FR92589842509\n\nFacture n° : FA-2026-0056\nDate : 07.10.2026\nÉchéance : 06.11.2026\n\nDésignation des prestations :\n1. Audit de sécurité, 1 u. x 4 667,62 € HT, TVA 20 % | \nremise 5 % : -233,38 € | 4 434,24 €\n2. Déjeuner de travail, 5 u. x 24,21 € HT, TVA 10 % | 121,05 €\n3. Maintenance mensuelle, 3 mois x 830,25 € HT, TVA 20 % | 2 490,75 €\n\nTotal hors taxes | 7 046,04 €\nTVA 20 % sur 6 924,99 € | 1 385,00 €\nTVA 10 % sur 121,05 € | 12,11 €\nNet à payer | 8 443,15 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS:\n[correction] Net à payer: printed \"8 443,15 €\" struck through, \"8 393,15\" handwritten",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 592,
+    "service": "batch"
+   }
+  },
+  "6552b5166663fa62681921fa4bb1295b35080dc42de48bb657d54a6f88bf8475": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0024\",\"issue_date\":\"2026-08-28\",\"due_date\":\"2026-09-27\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Compagnie Valbrune SAS\",\"siren\":\"714010618\",\"vat_id\":\"FR72714010618\",\"street\":\"74 boulevard Victor Hugo\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1473.22\",\"vat_rate\":\"20\",\"net_amount\":\"1473.22\",\"allowance\":null}],\"allowances\":[{\"amount\":\"42.91\",\"reason\":\"Remise\",\"vat_rate\":\"20\",\"percent\":null,\"base\":null}],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1430.31\",\"tax_amount\":\"286.06\"}],\"totals\":{\"line_total\":\"1473.22\",\"allowance_total\":\"42.91\",\"tax_basis\":\"1430.31\",\"tax_total\":\"286.06\",\"grand_total\":\"1716.37\",\"amount_due\":\"1716.37\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Payé le 19/09 - vir.\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2284,
+    "output_tokens": 535,
+    "service": "batch"
+   }
+  },
+  "6866b53515e28b8b9b3e2be5cfa54e452dfa9fbfffa35f7a64ceb64a3ea7cf63": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0020\",\"issue_date\":\"2026-08-26\",\"due_date\":\"2026-09-25\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Sablonne SARL\",\"siren\":\"795239490\",\"vat_id\":\"FR87795239490\",\"street\":\"56 place des Lilas\",\"postcode\":\"44000\",\"city\":\"Nantes\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1298.46\",\"vat_rate\":\"20\",\"net_amount\":\"1298.46\",\"allowance\":null},{\"number\":2,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"5851.83\",\"vat_rate\":\"20\",\"net_amount\":\"5851.83\",\"allowance\":null},{\"number\":3,\"description\":\"Déjeuner de travail\",\"quantity\":\"7\",\"unit_code\":\"C62\",\"unit_price\":\"20.03\",\"vat_rate\":\"10\",\"net_amount\":\"140.21\",\"allowance\":null},{\"number\":4,\"description\":\"Maintenance mensuelle\",\"quantity\":\"1\",\"unit_code\":\"MON\",\"unit_price\":\"507.09\",\"vat_rate\":\"20\",\"net_amount\":\"507.09\",\"allowance\":null}],\"allowances\":[{\"amount\":\"4.06\",\"reason\":\"Remise exceptionnelle\",\"vat_rate\":\"10\",\"percent\":null,\"base\":null}],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"7657.38\",\"tax_amount\":\"1531.48\"},{\"rate\":\"10\",\"taxable_amount\":\"136.15\",\"tax_amount\":\"13.62\"}],\"totals\":{\"line_total\":\"7797.59\",\"allowance_total\":\"4.06\",\"tax_basis\":\"7793.53\",\"tax_total\":\"1545.10\",\"grand_total\":\"9338.63\",\"amount_due\":\"9338.63\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Compte 6226\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2018,
+    "output_tokens": 779,
+    "service": "batch"
+   }
+  },
+  "6895b6aa8c9ac2632b4985ceb2dd6731e45b958893dfd87a06237a653a7483c6": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0002\",\"issue_date\":\"2026-08-06\",\"due_date\":\"2026-09-05\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Calimbre EURL\",\"siren\":\"863303665\",\"vat_id\":\"FR46863303665\",\"street\":\"35 allée du Moulin\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maintenance mensuelle\",\"quantity\":\"3\",\"unit_code\":\"MON\",\"unit_price\":\"876.42\",\"vat_rate\":\"20\",\"net_amount\":\"2629.26\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"2629.26\",\"tax_amount\":\"525.85\"}],\"totals\":{\"line_total\":\"2629.26\",\"allowance_total\":\"0.00\",\"tax_basis\":\"2629.26\",\"tax_total\":\"525.85\",\"grand_total\":\"3155.11\",\"amount_due\":\"3155.11\"},\"marks\":[{\"kind\":\"amount\",\"text\":\"Reste dû : 1 577,55\"},{\"kind\":\"note\",\"text\":\"Cde n° 89845\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2847,
+    "output_tokens": 513,
+    "service": "batch"
+   }
+  },
+  "6a97c33acc59209dda73465e4ba6b1235e1c89d0a8e327677724fa10269cd794": {
+   "seconds": 0.0,
+   "text": "FACTURE\nFA-2026-0007\némise le 10 août 2026\n\nFACTURÉ À\nMaison Montclarin SASU\n35 avenue des Peupliers\n69003 Lyon\nSIREN 996 948 501\nTVA FR89996948501\n\nDÉTAILS\nDate d'émission : 10 août 2026\nÉchéance : 9 septembre 2026\nRéférence : FA-2026-0007\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nDéveloppement logiciel | 1 jour | 579,89 |  | 20 % | 579,89\nHébergement applicatif | 2 mois | 387,58 |  | 20 % | 775,16\nFormation intra-entreprise | 2 jours | 1.764,49 |  | 20 % | 3.528,98\n\nSous-total HT | 4.884,03 EUR\nRemise fidélité | -102,78 EUR\nTotal HT | 4.781,25 EUR\nTVA 20 % | 956,25 EUR\nTOTAL TTC | 5.737,50 EUR\n\nBase TVA 20 % : 4.781,25 EUR\n\nLaboratoire Tauriac SA\n101 allée du Port, 35000 Rennes\nSIREN 551280472 - TVA FR61551280472 - IBAN FR76 9999 9967 6457 9651 4310 029\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] \"Bon pour accord LV\"",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 579,
+    "service": "batch"
+   }
+  },
+  "6be480f2c3afcbb0d0104a9d1f7ec0132ebf6f31d311f70c99406b7ce4210534": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0022\",\"issue_date\":\"2026-08-27\",\"due_date\":\"2026-09-26\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Ateliers Fendrel EURL\",\"siren\":\"110136983\",\"vat_id\":\"FR55110136983\",\"street\":\"29 allée du Marché\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Développement logiciel\",\"quantity\":\"6\",\"unit_code\":\"DAY\",\"unit_price\":\"535.28\",\"vat_rate\":\"20\",\"net_amount\":\"3211.68\",\"allowance\":null},{\"number\":2,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1538.24\",\"vat_rate\":\"20\",\"net_amount\":\"1538.24\",\"allowance\":null},{\"number\":3,\"description\":\"Journée de conseil\",\"quantity\":\"3\",\"unit_code\":\"DAY\",\"unit_price\":\"1011.25\",\"vat_rate\":\"20\",\"net_amount\":\"3033.75\",\"allowance\":null},{\"number\":4,\"description\":\"Formation intra-entreprise\",\"quantity\":\"8\",\"unit_code\":\"DAY\",\"unit_price\":\"891.77\",\"vat_rate\":\"20\",\"net_amount\":\"7134.16\",\"allowance\":null}],\"allowances\":[{\"amount\":\"528.48\",\"reason\":\"Remise fidélité\",\"vat_rate\":\"20\",\"percent\":null,\"base\":null}],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"14389.35\",\"tax_amount\":\"2877.87\"}],\"totals\":{\"line_total\":\"14917.83\",\"allowance_total\":\"528.48\",\"tax_basis\":\"14389.35\",\"tax_total\":\"2877.87\",\"grand_total\":\"17267.22\",\"amount_due\":\"17267.22\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Bon pour accord PK\"},{\"kind\":\"amount\",\"text\":\"Acompte versé 4 316,81 €\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2454,
+    "output_tokens": 775,
+    "service": "batch"
+   }
+  },
+  "71b81bcbd0e8e5a68f24f382517d31e719fec126871f8d6604c9edd836ffe73e": {
+   "seconds": 0.0,
+   "text": "FACTURE\n2026/0680\némise le 23 août 2026\n\nFACTURÉ À\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nDÉTAILS\nDate d'émission : 23 août 2026\nÉchéance : 22 septembre 2026\nRéférence : 2026/0680\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nFournitures de bureau | 4 u. | 39,42 | | 20 % | 157,68\nTransport de marchandises | 7 u. | 152,02 | | 20 % | 1.064,14\n\nSous-total HT | 1.221,82 EUR\nTotal HT | 1.221,82 EUR\nTVA 20 % | 244,36 EUR\nTOTAL TTC | 1.466,18 EUR\n\nBase TVA 20 % : 1.221,82 EUR\n\nCabinet Termanon SA\n78 allée des Tanneurs, 33000 Bordeaux\nSIREN 997746391 - TVA FR90997746391 - IBAN FR76 9999 9030 1088 5070 1289 030\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] \"Payé le 15/09 - vir.\" (handwritten, blue ink, near the top right of the item table)\n[stamp] \"PAYÉ\" (red rubber stamp, top right of the item table)",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 574,
+    "service": "batch"
+   }
+  },
+  "7808ac77664799e9f8d4bc1e7c7e681e445f82a7fcc57886e14b742a329a329e": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFACTURE\nN° FA-2026-0019\nDate : 24/08/2026\nÉchéance : 23/09/2026\n\nClient\nGroupe Roquelin SARL\n27 impasse des Écoles\n67000 Strasbourg\nSIREN 407 120 591\nTVA FR59407120591\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nDéjeuner de travail | 1 | u. | 23,41 |  | 10 % | 23,41\n\nTaux | Base HT | TVA\n10 % | 23,41 | 2,34\n\nTotal HT | 23,41 €\nTotal TVA | 2,34 €\nTotal TTC | 25,75 €\nNet à payer | 25,75 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement – IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 437,
+    "service": "batch"
+   }
+  },
+  "7b4b5e27f0f032df506fd5f7dcad7473fd360f7d207608b699be6faae150deaf": {
+   "seconds": 0.0,
+   "text": "FACTURE N° FA-2026-0016 du 2026-08-19 | échéance 2026-09-18\n\nCLIENT\nGroupe Sauvelin SA\n113 rue Pasteur\n34000 Montpellier\nSIREN 851 297 267\nTVA FR56851297267\n\nFOURNISSEUR\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nMontants en euros.\n\nRéf | Libellé | Qté | U | PU | Rem | Taux | HT\n01 | Maquettes d'interface | 1 | u. | 1124,41 | | 20 % | 1124,41\n\nRécapitulatif TVA\n20 % | base 1124,41 | TVA 224,88\n\nTotal HT | TVA | TTC\n1124,41 | 224,88 | 1349,29\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999967645796514310029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] \"Compte 6226\" handwritten in blue ink over the PU / Rem column headers",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 451,
+    "service": "batch"
+   }
+  },
+  "7cd32c24560f42f8fa9760ddba702605d116d9f1b571e672361494aebe74f170": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FC000249\",\"issue_date\":\"2026-08-23\",\"due_date\":\"2026-09-22\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Ateliers Gervalon SAS\",\"siren\":\"516688090\",\"vat_id\":\"FR14516688090\",\"street\":\"62 boulevard Jean Jaurès\",\"postcode\":\"13002\",\"city\":\"Marseille\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999856048782959703390\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Traiteur pour séminaire\",\"quantity\":\"2\",\"unit_code\":\"C62\",\"unit_price\":\"40.70\",\"vat_rate\":\"10\",\"net_amount\":\"65.12\",\"allowance\":{\"amount\":\"16.28\",\"reason\":\"Remise\",\"percent\":\"20\",\"base\":\"81.40\"}},{\"number\":2,\"description\":\"Prestation de nettoyage\",\"quantity\":\"1\",\"unit_code\":\"MON\",\"unit_price\":\"650.29\",\"vat_rate\":\"20\",\"net_amount\":\"650.29\",\"allowance\":null},{\"number\":3,\"description\":\"Ouvrages techniques\",\"quantity\":\"7\",\"unit_code\":\"C62\",\"unit_price\":\"62.47\",\"vat_rate\":\"5.5\",\"net_amount\":\"437.29\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"650.29\",\"tax_amount\":\"130.06\"},{\"rate\":\"10\",\"taxable_amount\":\"65.12\",\"tax_amount\":\"6.51\"},{\"rate\":\"5.5\",\"taxable_amount\":\"437.29\",\"tax_amount\":\"24.05\"}],\"totals\":{\"line_total\":\"1152.70\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1152.70\",\"tax_total\":\"160.62\",\"grand_total\":\"1313.32\",\"amount_due\":\"1313.32\"},\"marks\":[{\"kind\":\"amount\",\"text\":\"Acompte versé 656,66 €\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2400,
+    "output_tokens": 735,
+    "service": "batch"
+   }
+  },
+  "7d4adb93858ea17c8a6d0eb66342d13748daa377d49e32d004cb967c55d819bc": {
+   "seconds": 0.0,
+   "text": "FACTURE\nFA-2026-0014\némise le 18 août 2026\n\nFACTURÉ À\nCompagnie Valbrune SAS\n74 boulevard Victor Hugo\n67000 Strasbourg\nSIREN 714 010 618\nTVA FR72714010618\n\nDÉTAILS\nDate d'émission : 18 août 2026\nÉchéance : 17 septembre 2026\nRéférence : FA-2026-0014\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nAudit de sécurité | 1 u. | 1.724,94 | -10 % | 20 % | 1.552,45\n\nSous-total HT | 1.552,45 EUR\nTotal HT | 1.552,45 EUR\nTVA 20 % | 310,49 EUR\nTOTAL TTC | 1.862,94 EUR\n\nBase TVA 20 % : 1.552,45 EUR\n\nLaboratoire Tauriac SA\n101 allée du Port, 35000 Rennes\nSIREN 551280472 - TVA FR61551280472 - IBAN FR76 9999 9967 6457 9651 4310 029\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[amount] Réglé 931,47 le 17/09\n[note] Cde n° 32434",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 519,
+    "service": "batch"
+   }
+  },
+  "7f65a2242ff7c8f1598766bb606de1b69419c7eb0758c79661e2fe9ac5adf1cc": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 28.08.2026\n\nÀ l'attention de\nFabrique Ferrandiere SARL\n136 allée du Moulin\n31000 Toulouse\nSIREN 589 842 509\nTVA FR92589842509\n\nFacture n° : FA-2026-0026\nDate : 28.08.2026\nÉchéance : 27.09.2026\n\nDésignation des prestations :\n1. Formation intra-entreprise, 1 jour x 1 584,69 € HT, TVA 20 % | 1 584,69 €\n\nTotal hors taxes | 1 584,69 €\nTVA 20 % sur 1 584,69 € | 316,94 €\nNet à payer | 1 901,63 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS:\n[note] \"Payé le 21/09 - vir.\" (handwritten, left of the recipient block)\n[note] \"Bon pour accord LE\" (handwritten, lower left)",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 486,
+    "service": "batch"
+   }
+  },
+  "80fb23e31683b843ba6a316ad95df8d8330412023a7a585147e4e6015638950b": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0016\",\"issue_date\":\"2026-08-19\",\"due_date\":\"2026-09-18\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Sauvelin SA\",\"siren\":\"851297267\",\"vat_id\":\"FR56851297267\",\"street\":\"113 rue Pasteur\",\"postcode\":\"34000\",\"city\":\"Montpellier\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1124.41\",\"vat_rate\":\"20\",\"net_amount\":\"1124.41\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1124.41\",\"tax_amount\":\"224.88\"}],\"totals\":{\"line_total\":\"1124.41\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1124.41\",\"tax_total\":\"224.88\",\"grand_total\":\"1349.29\",\"amount_due\":\"1349.29\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Compte 6226\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3308,
+    "output_tokens": 486,
+    "service": "batch"
+   }
+  },
+  "849bd218026565cd7b81db019bbdfe7b6717b024ffbeda76133970745949f225": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0026\",\"issue_date\":\"2026-08-28\",\"due_date\":\"2026-09-27\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Fabrique Ferrandiere SARL\",\"siren\":\"589842509\",\"vat_id\":\"FR92589842509\",\"street\":\"136 allée du Moulin\",\"postcode\":\"31000\",\"city\":\"Toulouse\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Formation intra-entreprise\",\"quantity\":\"1\",\"unit_code\":\"DAY\",\"unit_price\":\"1584.69\",\"vat_rate\":\"20\",\"net_amount\":\"1584.69\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1584.69\",\"tax_amount\":\"316.94\"}],\"totals\":{\"line_total\":\"1584.69\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1584.69\",\"tax_total\":\"316.94\",\"grand_total\":\"1901.63\",\"amount_due\":\"1901.63\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Payé le 21/09 - vir.\"},{\"kind\":\"note\",\"text\":\"Bon pour accord LE\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 1841,
+    "output_tokens": 519,
+    "service": "batch"
+   }
+  },
+  "85d6a6028667787c2dbbab80eee0e15f5f80621ba041c9f22d00c255177218b3": {
+   "seconds": 0.0,
+   "text": "FACTURE N° FA-2026-0012 du 2026-08-15\néchéance 2026-09-14\n\nCLIENT\nComptoir Gravonne SARL\n83 boulevard de la Gare\n67000 Strasbourg\nSIREN 273 065 995\nTVA FR17273065995\n\nFOURNISSEUR\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nMontants en euros.\n\nRéf | Libellé | Qté | U | PU | Rem. | Taux | HT\n01 | Formation intra-entreprise | 3 | jours | 926,24 |  | 20 % | 2778,72\n02 | Audit de sécurité | 1 | u. | 2144,85 |  | 20 % | 2144,85\n03 | Hébergement applicatif | 1 | mois | 185,56 | -15 % | 20 % | 157,73\n\nRécapitulatif TVA\n20 % | base 5081,30 | TVA 1016,26\n\nTotal HT | TVA | TTC\n5081,30 | 1016,26 | 6097,56\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999967645796514310029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[note] Cde n° 68903",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 518,
+    "service": "batch"
+   }
+  },
+  "87837b2ab6da016556b1f94682178c7ef06adec997c87fef147edcdb3a694329": {
+   "seconds": 0.0,
+   "text": "Ateliers Gervalon SAS\n62 boulevard Jean Jaurès - 13002 Marseille\nSIREN 516688090 · TVA intracommunautaire FR14516688090\n\nMarseille, le 19.08.2026\n\nÀ l'attention de\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFacture n° : FC000248\nDate : 19.08.2026\nÉchéance : 18.09.2026\n\nDésignation des prestations :\n1. Licence logicielle annuelle, 1 u. x 1 200,65 € HT, TVA 20 % | 1 200,65 €\n2. Traiteur pour séminaire, 4 u. x 32,63 € HT, TVA 10 % | 130,52 €\n3. Ouvrages techniques, 9 u. x 90,87 € HT, TVA 5,5 % — remise 15 % : -122,67 € | 695,16 €\n\nTotal hors taxes | 2 026,33 €\nTVA 20 % sur 1 200,65 € | 240,13 €\nTVA 10 % sur 130,52 € | 13,05 €\nTVA 5,5 % sur 695,16 € | 38,23 €\nNet à payer | 2 317,74 €\n\nRèglement par virement sur le compte FR76 9999 9856 0487 8295 9703 390.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS:\n[note] \"Saisi le 30/08\" handwritten in blue ink, left side below the date line",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 609,
+    "service": "batch"
+   }
+  },
+  "89d5408631fbdd7475e3a6638e8256406f2296b2c2d299bfe46f92650923563d": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"202600058\",\"issue_date\":\"2026-08-12\",\"due_date\":\"2026-09-11\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Ateliers Mirandol SAS\",\"siren\":\"453631558\",\"vat_id\":\"FR12453631558\",\"street\":\"114 place de la République\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999607132238256358514\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Ouvrages techniques\",\"quantity\":\"3\",\"unit_code\":\"C62\",\"unit_price\":\"38.65\",\"vat_rate\":\"5.5\",\"net_amount\":\"115.95\",\"allowance\":null},{\"number\":2,\"description\":\"Traiteur pour séminaire\",\"quantity\":\"10\",\"unit_code\":\"C62\",\"unit_price\":\"21.81\",\"vat_rate\":\"10\",\"net_amount\":\"218.10\",\"allowance\":null},{\"number\":3,\"description\":\"Prestation de nettoyage\",\"quantity\":\"3\",\"unit_code\":\"MON\",\"unit_price\":\"622.32\",\"vat_rate\":\"20\",\"net_amount\":\"1866.96\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1866.96\",\"tax_amount\":\"373.39\"},{\"rate\":\"10\",\"taxable_amount\":\"218.10\",\"tax_amount\":\"21.81\"},{\"rate\":\"5.5\",\"taxable_amount\":\"115.95\",\"tax_amount\":\"6.38\"}],\"totals\":{\"line_total\":\"2201.01\",\"allowance_total\":\"0.00\",\"tax_basis\":\"2201.01\",\"tax_total\":\"401.58\",\"grand_total\":\"2602.59\",\"amount_due\":\"2602.59\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3473,
+    "output_tokens": 671,
+    "service": "batch"
+   }
+  },
+  "8c287c1c94a014d73721fe614e149e30b0eb51cb697c52e0b271fbf9857e2ca4": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0008\",\"issue_date\":\"2026-08-12\",\"due_date\":\"2026-09-11\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Sablonne SARL\",\"siren\":\"795239490\",\"vat_id\":\"FR87795239490\",\"street\":\"56 place des Lilas\",\"postcode\":\"44000\",\"city\":\"Nantes\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Formation intra-entreprise\",\"quantity\":\"6\",\"unit_code\":\"DAY\",\"unit_price\":\"1010.91\",\"vat_rate\":\"20\",\"net_amount\":\"5155.62\",\"allowance\":{\"amount\":\"909.84\",\"reason\":\"Remise\",\"percent\":null,\"base\":null}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"5155.62\",\"tax_amount\":\"1031.12\"}],\"totals\":{\"line_total\":\"5155.62\",\"allowance_total\":\"0.00\",\"tax_basis\":\"5155.62\",\"tax_total\":\"1031.12\",\"grand_total\":\"6186.74\",\"amount_due\":\"6186.74\"},\"marks\":[{\"kind\":\"correction\",\"text\":\"Net à payer: printed \\\"6 186,74 €\\\" struck through, \\\"6 166,74\\\" written by hand below\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3350,
+    "output_tokens": 549,
+    "service": "batch"
+   }
+  },
+  "94357d4acdbc7dda5276cb5fc5f6453daca07ff9f50c55153b90988c8401a2e1": {
+   "seconds": 0.0,
+   "text": "FACTURE N° FA-2026-0010 du 2026-08-14 | échéance 2026-09-13\n\nCLIENT\nCabinet Aubrelin SAS\n113 avenue des Lilas\n34000 Montpellier\nSIREN 600 877 583\nTVA FR87600877583\n\nFOURNISSEUR\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nMontants en euros.\n\nRéf | Libellé | Qté | U | PU | Rem. | Taux | HT\n01 | Hébergement applicatif | 1 | mois | 356,62 | | 20 % | 356,62\n02 | Maintenance mensuelle | 1 | mois | 747,76 | | 20 % | 747,76\n03 | Déjeuner de travail | 9 | u. | 25,08 | | 10 % | 225,72\n04 | Formation intra-entreprise | 3 | jours | 1333,87 | -200,07 | 20 % | 3801,54\n\nRécapitulatif TVA\n20 % | base 4905,92 | TVA 981,18\n10 % | base 225,72 | TVA 22,57\n\nTotal HT | TVA | TTC\n5131,64 | 1003,75 | 6135,39\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999967645796514310029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[stamp] \"COMPTABILISÉ\" (blue, over the PU / Rem. / Taux columns of the table header and lines 01–03)\n[note] \"Payé le 12/09 - vir.\"",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 628,
+    "service": "batch"
+   }
+  },
+  "94597dd98b16f4d0f517d522db697c963444cb1b08662a05eb5143b3b011e712": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 27.08.2026\n\nÀ l'attention de\nCabinet Hautrive SASU\n39 rue des Tanneurs\n21000 Dijon\nSIREN 498 133 719\nTVA FR60498133719\n\nFacture n° : FA-2026-0021\nDate : 27.08.2026\nÉchéance : 26.09.2026\n\nDésignation des prestations :\n1. Maquettes d'interface, 1 u. x 757,29 € HT, TVA 20 % | 757,29 €\n2. Déjeuner de travail, 12 u. x 31,13 € HT, TVA 10 % | 373,56 €\n3. Développement logiciel, 1 jour x 780,68 € HT, TVA 20 % | 780,68 €\n\nTotal hors taxes | 1 911,53 €\nTVA 20 % sur 1 537,97 € | 307,59 €\nTVA 10 % sur 373,56 € | 37,36 €\nNet à payer | 2 256,48 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 529,
+    "service": "batch"
+   }
+  },
+  "956f414ce7f51b8403c9931534e133b353630b825a8024d9f937983c7eb1adca": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0013\",\"issue_date\":\"2026-08-17\",\"due_date\":\"2026-09-16\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Calimbre EURL\",\"siren\":\"863303665\",\"vat_id\":\"FR46863303665\",\"street\":\"35 allée du Moulin\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maintenance mensuelle\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"503.02\",\"vat_rate\":\"20\",\"net_amount\":\"1006.04\",\"allowance\":null},{\"number\":2,\"description\":\"Déjeuner de travail\",\"quantity\":\"3\",\"unit_code\":\"C62\",\"unit_price\":\"29.90\",\"vat_rate\":\"10\",\"net_amount\":\"80.73\",\"allowance\":{\"amount\":\"8.97\",\"reason\":\"Remise\",\"percent\":\"10\",\"base\":\"89.70\"}},{\"number\":3,\"description\":\"Développement logiciel\",\"quantity\":\"6\",\"unit_code\":\"DAY\",\"unit_price\":\"585.70\",\"vat_rate\":\"20\",\"net_amount\":\"3514.20\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"4520.24\",\"tax_amount\":\"904.05\"},{\"rate\":\"10\",\"taxable_amount\":\"80.73\",\"tax_amount\":\"8.07\"}],\"totals\":{\"line_total\":\"4600.97\",\"allowance_total\":\"0.00\",\"tax_basis\":\"4600.97\",\"tax_total\":\"912.12\",\"grand_total\":\"5513.09\",\"amount_due\":\"5513.09\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Cde n° 39309\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2377,
+    "output_tokens": 692,
+    "service": "batch"
+   }
+  },
+  "9f50ddaa3193e40ef3582c372d74239a34d89bab24dab284f8746704a463029b": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0001\",\"issue_date\":\"2026-07-31\",\"due_date\":\"2026-08-30\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Sauvelin SA\",\"siren\":\"851297267\",\"vat_id\":\"FR56851297267\",\"street\":\"113 rue Pasteur\",\"postcode\":\"34000\",\"city\":\"Montpellier\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Formation intra-entreprise\",\"quantity\":\"3\",\"unit_code\":\"DAY\",\"unit_price\":\"1461.43\",\"vat_rate\":\"20\",\"net_amount\":\"3507.42\",\"allowance\":{\"amount\":\"876.87\",\"reason\":\"Remise\",\"percent\":null,\"base\":null}},{\"number\":2,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1178.44\",\"vat_rate\":\"20\",\"net_amount\":\"1178.44\",\"allowance\":null},{\"number\":3,\"description\":\"Journée de conseil\",\"quantity\":\"8\",\"unit_code\":\"DAY\",\"unit_price\":\"963.72\",\"vat_rate\":\"20\",\"net_amount\":\"7709.76\",\"allowance\":null},{\"number\":4,\"description\":\"Hébergement applicatif\",\"quantity\":\"1\",\"unit_code\":\"MON\",\"unit_price\":\"337.45\",\"vat_rate\":\"20\",\"net_amount\":\"337.45\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"12733.07\",\"tax_amount\":\"2546.61\"}],\"totals\":{\"line_total\":\"12733.07\",\"allowance_total\":\"0.00\",\"tax_basis\":\"12733.07\",\"tax_total\":\"2546.61\",\"grand_total\":\"15279.68\",\"amount_due\":\"15279.68\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3962,
+    "input_tokens": 1926,
+    "output_tokens": 713,
+    "service": "batch"
+   }
+  },
+  "a029a79d7f1a0c5a4a468f45b55098af6a759b74096222999fd35ed6770d764d": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"2026/0425\",\"issue_date\":\"2026-08-27\",\"due_date\":\"2026-09-26\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Atelier Lussigny SA\",\"siren\":\"701052870\",\"vat_id\":\"FR63701052870\",\"street\":\"125 boulevard des Écoles\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999447183088363421247\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Transport de marchandises\",\"quantity\":\"11\",\"unit_code\":\"C62\",\"unit_price\":\"661.41\",\"vat_rate\":\"20\",\"net_amount\":\"7275.51\",\"allowance\":null},{\"number\":2,\"description\":\"Ouvrages techniques\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"29.34\",\"vat_rate\":\"5.5\",\"net_amount\":\"29.34\",\"allowance\":null},{\"number\":3,\"description\":\"Location de matériel\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"406.91\",\"vat_rate\":\"20\",\"net_amount\":\"732.44\",\"allowance\":{\"amount\":\"81.38\",\"reason\":\"Remise\",\"percent\":\"10\",\"base\":\"813.82\"}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"8007.95\",\"tax_amount\":\"1601.59\"},{\"rate\":\"5.5\",\"taxable_amount\":\"29.34\",\"tax_amount\":\"1.61\"}],\"totals\":{\"line_total\":\"8037.29\",\"allowance_total\":\"0.00\",\"tax_basis\":\"8037.29\",\"tax_total\":\"1603.20\",\"grand_total\":\"9640.49\",\"amount_due\":\"9640.49\"},\"marks\":[]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2357,
+    "output_tokens": 672,
+    "service": "batch"
+   }
+  },
+  "a818353bcc0e100a4886dda8884a3a3c2e261afc0337187f3fbe6b220414afea": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0009\",\"issue_date\":\"2026-08-14\",\"due_date\":\"2026-09-13\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Bureau Corvelle EURL\",\"siren\":\"322903923\",\"vat_id\":\"FR38322903923\",\"street\":\"72 rue du Moulin\",\"postcode\":\"34000\",\"city\":\"Montpellier\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"2281.43\",\"vat_rate\":\"20\",\"net_amount\":\"2281.43\",\"allowance\":null},{\"number\":2,\"description\":\"Maintenance mensuelle\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"422.24\",\"vat_rate\":\"20\",\"net_amount\":\"844.48\",\"allowance\":null},{\"number\":3,\"description\":\"Formation intra-entreprise\",\"quantity\":\"2\",\"unit_code\":\"DAY\",\"unit_price\":\"1512.72\",\"vat_rate\":\"20\",\"net_amount\":\"3025.44\",\"allowance\":null},{\"number\":4,\"description\":\"Journée de conseil\",\"quantity\":\"4\",\"unit_code\":\"DAY\",\"unit_price\":\"1107.74\",\"vat_rate\":\"20\",\"net_amount\":\"4430.96\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"10582.31\",\"tax_amount\":\"2116.46\"}],\"totals\":{\"line_total\":\"10582.31\",\"allowance_total\":\"0.00\",\"tax_basis\":\"10582.31\",\"tax_total\":\"2116.46\",\"grand_total\":\"12698.77\",\"amount_due\":\"12698.77\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Payé le 05/09 - vir.\"},{\"kind\":\"note\",\"text\":\"Compte 6228\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 1937,
+    "output_tokens": 731,
+    "service": "batch"
+   }
+  },
+  "a914729b09b16a2a16b0dab6547c66ff2dde44a6434c3ccf0c6c793b9266cb53": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 07.08.2026\n\nÀ l'attention de\nComptoir Gravonne SARL\n83 boulevard de la Gare\n67000 Strasbourg\nSIREN 273 065 995\nTVA FR17273065995\n\nFacture n° : FA-2026-0003\nDate : 07.08.2026\nÉchéance : 06.09.2026\n\nDésignation des prestations :\n1. Journée de conseil, 6 jours x 620,42 € HT, TVA 20 % | 3 722,52 €\n2. Maquettes d'interface, 1 u. x 2 269,04 € HT, TVA 20 % | 2 269,04 €\n3. Audit de sécurité, 1 u. x 3 067,75 € HT, TVA 20 % remise 20 % : -613,55 € | 2 454,20 €\n\nTotal hors taxes | 8 445,76 €\nTVA 20 % sur 8 445,76 € | 1 689,15 €\nNet à payer | 10 134,91 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS:\n[note] Compte 6064\n[note] Payé le 30/08 - vir.",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 558,
+    "service": "batch"
+   }
+  },
+  "abfbc1217d41e3b9efa4936370b0d6ccfddf91f3a212476c888aef95d43ffc04": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0023\",\"issue_date\":\"2026-08-28\",\"due_date\":\"2026-09-27\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Orbessan SAS\",\"siren\":\"337352447\",\"vat_id\":\"FR93337352447\",\"street\":\"118 allée Pasteur\",\"postcode\":\"37000\",\"city\":\"Tours\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Hébergement applicatif\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"70.51\",\"vat_rate\":\"20\",\"net_amount\":\"119.86\",\"allowance\":{\"amount\":\"21.16\",\"reason\":\"Remise\",\"percent\":null,\"base\":null}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"119.86\",\"tax_amount\":\"23.97\"}],\"totals\":{\"line_total\":\"119.86\",\"allowance_total\":\"0.00\",\"tax_basis\":\"119.86\",\"tax_total\":\"23.97\",\"grand_total\":\"143.83\",\"amount_due\":\"143.83\"},\"marks\":[{\"kind\":\"amount\",\"text\":\"Reste dû : 100,68\"},{\"kind\":\"note\",\"text\":\"Compte 6156\"},{\"kind\":\"note\",\"text\":\"Payé le 27/09 - vir.\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2878,
+    "output_tokens": 553,
+    "service": "batch"
+   }
+  },
+  "ac1fa21c462bf935721d934d4d08730de16aed6dac71c50d4c20ac931b22e112": {
+   "seconds": 0.0,
+   "text": "Atelier Lussigny SA\n125 boulevard des Écoles\n67000 Strasbourg\nSIREN 701 052 870\nTVA FR63701052870\n\nFACTURE\nN° 2026/0425\nDate : 27/08/2026\nÉchéance : 26/09/2026\n\nClient\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nTransport de marchandises | 11 | u. | 661,41 | | 20 % | 7 275,51\nOuvrages techniques | 1 | u. | 29,34 | | 5,5 % | 29,34\nLocation de matériel | 2 | mois | 406,91 | -10 % | 20 % | 732,44\n\nTaux | Base HT | TVA\n20 % | 8 007,95 | 1 601,59\n5,5 % | 29,34 | 1,61\n\nTotal HT | 8 037,29 €\nTotal TVA | 1 603,20 €\nTotal TTC | 9 640,49 €\nNet à payer | 9 640,49 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9447 1830 8836 3421 247\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 535,
+    "service": "batch"
+   }
+  },
+  "b14b816e91d3f7b7776e93b277146c29d065cf9f3da8dcd6a8ef77d69132140f": {
+   "seconds": 0.0,
+   "text": "{\"iban\":\"FR7699999000687907403686017\"}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 3300,
+    "input_tokens": 2074,
+    "output_tokens": 21,
+    "service": "batch"
+   }
+  },
+  "c05226da67b621d2169ade46ca2a2f40ccd76fa9c45b618bf68c3b632710772c": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0006\",\"issue_date\":\"2026-08-09\",\"due_date\":\"2026-09-08\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Bureau Corvelle EURL\",\"siren\":\"322903923\",\"vat_id\":\"FR38322903923\",\"street\":\"72 rue du Moulin\",\"postcode\":\"34000\",\"city\":\"Montpellier\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maintenance mensuelle\",\"quantity\":\"3\",\"unit_code\":\"MON\",\"unit_price\":\"276.32\",\"vat_rate\":\"20\",\"net_amount\":\"828.96\",\"allowance\":null},{\"number\":2,\"description\":\"Journée de conseil\",\"quantity\":\"3\",\"unit_code\":\"DAY\",\"unit_price\":\"482.40\",\"vat_rate\":\"20\",\"net_amount\":\"1447.20\",\"allowance\":null},{\"number\":3,\"description\":\"Hébergement applicatif\",\"quantity\":\"2\",\"unit_code\":\"MON\",\"unit_price\":\"292.72\",\"vat_rate\":\"20\",\"net_amount\":\"585.44\",\"allowance\":null},{\"number\":4,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1857.61\",\"vat_rate\":\"20\",\"net_amount\":\"1857.61\",\"allowance\":null}],\"allowances\":[{\"amount\":\"68.91\",\"reason\":\"Remise exceptionnelle\",\"vat_rate\":\"20\",\"percent\":null,\"base\":null}],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"4650.30\",\"tax_amount\":\"930.06\"}],\"totals\":{\"line_total\":\"4719.21\",\"allowance_total\":\"68.91\",\"tax_basis\":\"4650.30\",\"tax_total\":\"930.06\",\"grand_total\":\"5580.36\",\"amount_due\":\"5580.36\"},\"marks\":[{\"kind\":\"stamp\",\"text\":\"REÇU LE 12 AOÛT 2026\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 1973,
+    "output_tokens": 756,
+    "service": "batch"
+   }
+  },
+  "c26133a59044920b9f8d1d8f6df45331550d04fa6cf24f52a3e362d67b250bb3": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0012\",\"issue_date\":\"2026-08-15\",\"due_date\":\"2026-09-14\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Comptoir Gravonne SARL\",\"siren\":\"273065995\",\"vat_id\":\"FR17273065995\",\"street\":\"83 boulevard de la Gare\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Formation intra-entreprise\",\"quantity\":\"3\",\"unit_code\":\"DAY\",\"unit_price\":\"926.24\",\"vat_rate\":\"20\",\"net_amount\":\"2778.72\",\"allowance\":null},{\"number\":2,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"2144.85\",\"vat_rate\":\"20\",\"net_amount\":\"2144.85\",\"allowance\":null},{\"number\":3,\"description\":\"Hébergement applicatif\",\"quantity\":\"1\",\"unit_code\":\"MON\",\"unit_price\":\"185.56\",\"vat_rate\":\"20\",\"net_amount\":\"157.73\",\"allowance\":{\"amount\":\"27.83\",\"reason\":\"Remise\",\"percent\":\"15\",\"base\":\"185.56\"}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"5081.30\",\"tax_amount\":\"1016.26\"}],\"totals\":{\"line_total\":\"5081.30\",\"allowance_total\":\"0.00\",\"tax_basis\":\"5081.30\",\"tax_total\":\"1016.26\",\"grand_total\":\"6097.56\",\"amount_due\":\"6097.56\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Cde n° 68903\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2340,
+    "output_tokens": 669,
+    "service": "batch"
+   }
+  },
+  "c26f74a89bf42b014b1dba78f52a98c497ec85e732346b3eeb98b40d18c6a748": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"202600487\",\"issue_date\":\"2026-08-05\",\"due_date\":\"2026-09-04\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Atelier Escalin SA\",\"siren\":\"699642872\",\"vat_id\":\"FR45699642872\",\"street\":\"4 place des Lilas\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999353375826679478380\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Location de matériel\",\"quantity\":\"1\",\"unit_code\":\"MON\",\"unit_price\":\"295.81\",\"vat_rate\":\"20\",\"net_amount\":\"295.81\",\"allowance\":null},{\"number\":2,\"description\":\"Transport de marchandises\",\"quantity\":\"3\",\"unit_code\":\"C62\",\"unit_price\":\"763.07\",\"vat_rate\":\"20\",\"net_amount\":\"2289.21\",\"allowance\":null},{\"number\":3,\"description\":\"Fournitures de bureau\",\"quantity\":\"6\",\"unit_code\":\"C62\",\"unit_price\":\"43.41\",\"vat_rate\":\"20\",\"net_amount\":\"221.40\",\"allowance\":{\"amount\":\"39.06\",\"reason\":\"Remise\",\"percent\":null,\"base\":null}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"2806.42\",\"tax_amount\":\"561.28\"}],\"totals\":{\"line_total\":\"2806.42\",\"allowance_total\":\"0.00\",\"tax_basis\":\"2806.42\",\"tax_total\":\"561.28\",\"grand_total\":\"3367.70\",\"amount_due\":\"3367.70\"},\"marks\":[{\"kind\":\"amount\",\"text\":\"Réglé 1 683,85 le 04/09\"},{\"kind\":\"note\",\"text\":\"Payé le 02/09 - vir.\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3384,
+    "output_tokens": 679,
+    "service": "batch"
+   }
+  },
+  "c35b85796c67775fd5cf494ad3ef9462747286eecfebcba18ee553decd8dac5f": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0029\",\"issue_date\":\"2026-08-30\",\"due_date\":\"2026-09-29\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Comptoir Gravonne SARL\",\"siren\":\"273065995\",\"vat_id\":\"FR17273065995\",\"street\":\"83 boulevard de la Gare\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Formation intra-entreprise\",\"quantity\":\"3\",\"unit_code\":\"DAY\",\"unit_price\":\"994.68\",\"vat_rate\":\"20\",\"net_amount\":\"2984.04\",\"allowance\":null},{\"number\":2,\"description\":\"Journée de conseil\",\"quantity\":\"4\",\"unit_code\":\"DAY\",\"unit_price\":\"467.78\",\"vat_rate\":\"20\",\"net_amount\":\"1871.12\",\"allowance\":null},{\"number\":3,\"description\":\"Déjeuner de travail\",\"quantity\":\"2\",\"unit_code\":\"C62\",\"unit_price\":\"35.97\",\"vat_rate\":\"10\",\"net_amount\":\"71.94\",\"allowance\":null},{\"number\":4,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"5699.89\",\"vat_rate\":\"20\",\"net_amount\":\"5699.89\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"10555.05\",\"tax_amount\":\"2111.01\"},{\"rate\":\"10\",\"taxable_amount\":\"71.94\",\"tax_amount\":\"7.19\"}],\"totals\":{\"line_total\":\"10626.99\",\"allowance_total\":\"0.00\",\"tax_basis\":\"10626.99\",\"tax_total\":\"2118.20\",\"grand_total\":\"12745.19\",\"amount_due\":\"12745.19\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Compte 6064\"},{\"kind\":\"note\",\"text\":\"Saisi le 01/09\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 1960,
+    "output_tokens": 761,
+    "service": "batch"
+   }
+  },
+  "c5d20bdc167c33ae4de3f5363a290422e59b8e0887f9a4a7b9681da7941b28ff": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0003\",\"issue_date\":\"2026-08-07\",\"due_date\":\"2026-09-06\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Comptoir Gravonne SARL\",\"siren\":\"273065995\",\"vat_id\":\"FR17273065995\",\"street\":\"83 boulevard de la Gare\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Journée de conseil\",\"quantity\":\"6\",\"unit_code\":\"DAY\",\"unit_price\":\"620.42\",\"vat_rate\":\"20\",\"net_amount\":\"3722.52\",\"allowance\":null},{\"number\":2,\"description\":\"Maquettes d'interface\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"2269.04\",\"vat_rate\":\"20\",\"net_amount\":\"2269.04\",\"allowance\":null},{\"number\":3,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"3067.75\",\"vat_rate\":\"20\",\"net_amount\":\"2454.20\",\"allowance\":{\"amount\":\"613.55\",\"reason\":\"Remise\",\"percent\":\"20\",\"base\":\"3067.75\"}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"8445.76\",\"tax_amount\":\"1689.15\"}],\"totals\":{\"line_total\":\"8445.76\",\"allowance_total\":\"0.00\",\"tax_basis\":\"8445.76\",\"tax_total\":\"1689.15\",\"grand_total\":\"10134.91\",\"amount_due\":\"10134.91\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Compte 6064\"},{\"kind\":\"note\",\"text\":\"Payé le 30/08 - vir.\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2958,
+    "output_tokens": 692,
+    "service": "batch"
+   }
+  },
+  "c810f6e4d1d6c1c954d179029657d8b42dfe66eba937310055811321540a825c": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0014\",\"issue_date\":\"2026-08-18\",\"due_date\":\"2026-09-17\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Compagnie Valbrune SAS\",\"siren\":\"714010618\",\"vat_id\":\"FR72714010618\",\"street\":\"74 boulevard Victor Hugo\",\"postcode\":\"67000\",\"city\":\"Strasbourg\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Audit de sécurité\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1724.94\",\"vat_rate\":\"20\",\"net_amount\":\"1552.45\",\"allowance\":{\"amount\":\"172.49\",\"reason\":\"Remise\",\"percent\":\"10\",\"base\":\"1724.94\"}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1552.45\",\"tax_amount\":\"310.49\"}],\"totals\":{\"line_total\":\"1552.45\",\"allowance_total\":\"0.00\",\"tax_basis\":\"1552.45\",\"tax_total\":\"310.49\",\"grand_total\":\"1862.94\",\"amount_due\":\"1862.94\"},\"marks\":[{\"kind\":\"amount\",\"text\":\"Réglé 931,47 le 17/09\"},{\"kind\":\"note\",\"text\":\"Cde n° 32434\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3376,
+    "output_tokens": 553,
+    "service": "batch"
+   }
+  },
+  "d113df13d5eea082658abc57fa68892723174eb9e08ca450a45bcea8eb28af59": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"2026/0682\",\"issue_date\":\"2026-10-21\",\"due_date\":\"2026-11-20\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Cabinet Termanon SA\",\"siren\":\"997746391\",\"vat_id\":\"FR90997746391\",\"street\":\"78 allée des Tanneurs\",\"postcode\":\"33000\",\"city\":\"Bordeaux\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999030108850701289030\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Ouvrages techniques\",\"quantity\":\"3\",\"unit_code\":\"C62\",\"unit_price\":\"49.66\",\"vat_rate\":\"5.5\",\"net_amount\":\"148.98\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"5.5\",\"taxable_amount\":\"148.98\",\"tax_amount\":\"8.19\"}],\"totals\":{\"line_total\":\"148.98\",\"allowance_total\":\"0.00\",\"tax_basis\":\"148.98\",\"tax_total\":\"8.19\",\"grand_total\":\"157.17\",\"amount_due\":\"157.17\"},\"marks\":[{\"kind\":\"stamp\",\"text\":\"COMPTABILISÉ\"},{\"kind\":\"correction\",\"text\":\"Net à payer: printed 157,17 € struck through, 57,17 written by hand\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3364,
+    "output_tokens": 529,
+    "service": "batch"
+   }
+  },
+  "d32b481e3687ab8a73e298867d9ea5acd386e19f52e509ca75f43cb33cf673cc": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 - TVA intracommunautaire FR61551280472\n\nRennes, le 08.08.2026\n\nÀ l'attention de\nBureau Corvelle EURL\n72 rue du Moulin\n34000 Montpellier\nSIREN 322 903 923\nTVA FR38322903923\n\nFacture n° : FA-2026-0004\nDate : 08.08.2026\nÉchéance : 07.09.2026\n\nDésignation des prestations :\n1. Journée de conseil, 2 jours x 460,08 € HT, TVA 20 % | 920,16 €\n2. Maintenance mensuelle, 3 mois x 584,95 € HT, TVA 20 % remise 20 % : -350,97 € | 1 403,88 €\n3. Maquettes d'interface, 1 u. x 1 597,17 € HT, TVA 20 % | 1 597,17 €\n4. Audit de sécurité, 1 u. x 5 767,31 € HT, TVA 20 % | 5 767,31 €\n\nTotal hors taxes | 9 688,52 €\nTVA 20 % sur 9 688,52 € | 1 937,70 €\nNet à payer | 11 626,22 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 675,
+    "service": "batch"
+   }
+  },
+  "da1b4570052d318aa8db6bb815485b1d78d24672f33a29daa8a77e5b575cbec1": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 17.09.2026\n\nÀ l'attention de\nAgence Ostrevan EURL\n57 place Victor Hugo\n33000 Bordeaux\nSIREN 291 579 209\nTVA FR78291579209\n\nFacture n° : FA-2026-0042\nDate : 17.09.2026\nÉchéance : 17.10.2026\n\nDésignation des prestations :\n1. Maintenance mensuelle, 2 mois x 793,20 € HT, TVA 20 % | 1 586,40 €\n2. Hébergement applicatif, 3 mois x 396,19 € HT, TVA 20 % | 1 188,57 €\n3. Déjeuner de travail, 4 u. x 15,01 € HT, TVA 10 % | 60,04 €\n\nTotal hors taxes | 2 835,01 €\nTVA 20 % sur 2 774,97 € | 554,99 €\nTVA 10 % sur 60,04 € | 6,00 €\nNet à payer | 3 396,00 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS: none",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2658,
+    "output_tokens": 536,
+    "service": "batch"
+   }
+  },
+  "debfbad250b02bbd7a4bad48750391232307d48c2317ad30342b9cb7acdcac92": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FC000248\",\"issue_date\":\"2026-08-19\",\"due_date\":\"2026-09-18\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Ateliers Gervalon SAS\",\"siren\":\"516688090\",\"vat_id\":\"FR14516688090\",\"street\":\"62 boulevard Jean Jaurès\",\"postcode\":\"13002\",\"city\":\"Marseille\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"iban\":\"FR7699999856048782959703390\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Licence logicielle annuelle\",\"quantity\":\"1\",\"unit_code\":\"C62\",\"unit_price\":\"1200.65\",\"vat_rate\":\"20\",\"net_amount\":\"1200.65\",\"allowance\":null},{\"number\":2,\"description\":\"Traiteur pour séminaire\",\"quantity\":\"4\",\"unit_code\":\"C62\",\"unit_price\":\"32.63\",\"vat_rate\":\"10\",\"net_amount\":\"130.52\",\"allowance\":null},{\"number\":3,\"description\":\"Ouvrages techniques\",\"quantity\":\"9\",\"unit_code\":\"C62\",\"unit_price\":\"90.87\",\"vat_rate\":\"5.5\",\"net_amount\":\"695.16\",\"allowance\":{\"amount\":\"122.67\",\"reason\":\"Remise\",\"percent\":\"15\",\"base\":\"817.83\"}}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"1200.65\",\"tax_amount\":\"240.13\"},{\"rate\":\"10\",\"taxable_amount\":\"130.52\",\"tax_amount\":\"13.05\"},{\"rate\":\"5.5\",\"taxable_amount\":\"695.16\",\"tax_amount\":\"38.23\"}],\"totals\":{\"line_total\":\"2026.33\",\"allowance_total\":\"0.00\",\"tax_basis\":\"2026.33\",\"tax_total\":\"291.41\",\"grand_total\":\"2317.74\",\"amount_due\":\"2317.74\"},\"marks\":[{\"kind\":\"note\",\"text\":\"Saisi le 30/08\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 3466,
+    "output_tokens": 735,
+    "service": "batch"
+   }
+  },
+  "e5cc590cf91254d0d0bc1a5125703ecaf119f918a3feb9df1efc021581d251b2": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port - 35000 Rennes\nSIREN 551280472 · TVA intracommunautaire FR61551280472\n\nRennes, le 17.08.2026\n\nÀ l'attention de\nGroupe Calimbre EURL\n35 allée du Moulin\n35000 Rennes\nSIREN 863 303 665\nTVA FR46863303665\n\nFacture n° : FA-2026-0013\nDate : 17.08.2026\nÉchéance : 16.09.2026\n\nDésignation des prestations :\n1. Maintenance mensuelle, 2 mois x 503,02 € HT, TVA 20 % | 1 006,04 €\n2. Déjeuner de travail, 3 u. x 29,90 € HT, TVA 10 % remise 10 % : -8,97 € | 80,73 €\n3. Développement logiciel, 6 jours x 585,70 € HT, TVA 20 % | 3 514,20 €\n\nTotal hors taxes | 4 600,97 €\nTVA 20 % sur 4 520,24 € | 904,05 €\nTVA 10 % sur 80,73 € | 8,07 €\nNet à payer | 5 513,09 €\n\nRèglement par virement sur le compte FR76 9999 9967 6457 9651 4310 029.\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nLa direction\n\nMARKS:\n[note] Cde n° 39309",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 555,
+    "service": "batch"
+   }
+  },
+  "e9278e51ea6dc81ed87df02a3e017fe446d36ddb473e7b3f2e00631d01a67f5a": {
+   "seconds": 0.0,
+   "text": "Ateliers Gervalon SAS\n62 boulevard Jean Jaurès\n13002 Marseille\nSIREN 516 688 090\nTVA FR14516688090\n\nFACTURE\nN° FC000249\nDate : 23/08/2026\nÉchéance : 22/09/2026\n\nClient\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nTraiteur pour séminaire | 2 | u. | 40,70 | -20 % | 10 % | 65,12\nPrestation de nettoyage | 1 | mois | 650,29 |  | 20 % | 650,29\nOuvrages techniques | 7 | u. | 62,47 |  | 5,5 % | 437,29\n\nTaux | Base HT | TVA\n20 % | 650,29 | 130,06\n10 % | 65,12 | 6,51\n5,5 % | 437,29 | 24,05\n\nTotal HT | 1 152,70 €\nTotal TVA | 160,62 €\nTotal TTC | 1 313,32 €\nNet à payer | 1 313,32 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9856 0487 8295 9703 390\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[amount] \"Acompte versé 656,66 €\" handwritten below the totals",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 578,
+    "service": "batch"
+   }
+  },
+  "f59600300f13c52f5cb917899c01b0305a8858ad69ed715cae20d8600a0c2499": {
+   "seconds": 0.0,
+   "text": "FACTURE N° 202600487 du 2026-08-05\néchéance 2026-09-04\n\nCLIENT\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFOURNISSEUR\nAtelier Escalin SA\n4 place des Lilas\n67000 Strasbourg\nSIREN 699 642 872\nTVA FR45699642872\n\nMontants en euros.\n\nRéf | Libellé | Qté | U | PU | Rem. | Taux | HT\n01 | Location de matériel | 1 | mois | 295,81 |  | 20 % | 295,81\n02 | Transport de marchandises | 3 | u. | 763,07 |  | 20 % | 2289,21\n03 | Fournitures de bureau | 6 | u. | 43,41 | -39,06 | 20 % | 221,40\n\nRécapitulatif TVA\n20 % | base 2806,42 | TVA 561,28\n\nTotal HT | TVA | TTC\n2806,42 | 561,28 | 3367,70\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999353375826679478380\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[amount] Réglé 1 683,85 le 04/09\n[note] Payé le 02/09 - vir.",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3115,
+    "output_tokens": 527,
+    "service": "batch"
+   }
+  },
+  "f7e8339cee8be8f6129e37c67f87b9c2f71198aa14165ad89d0281dabad360e2": {
+   "seconds": 0.0,
+   "text": "{\"number\":\"FA-2026-0033\",\"issue_date\":\"2026-09-06\",\"due_date\":\"2026-10-06\",\"currency\":\"EUR\",\"seller\":{\"name\":\"Laboratoire Tauriac SA\",\"siren\":\"551280472\",\"vat_id\":\"FR61551280472\",\"street\":\"101 allée du Port\",\"postcode\":\"35000\",\"city\":\"Rennes\",\"country\":\"FR\"},\"buyer\":{\"name\":\"Groupe Sauvelin SA\",\"siren\":\"851297267\",\"vat_id\":\"FR56851297267\",\"street\":\"113 rue Pasteur\",\"postcode\":\"34000\",\"city\":\"Montpellier\",\"country\":\"FR\"},\"iban\":\"FR7699999967645796514310029\",\"payment_terms\":\"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\"lines\":[{\"number\":1,\"description\":\"Maintenance mensuelle\",\"quantity\":\"1\",\"unit_code\":\"MON\",\"unit_price\":\"479.27\",\"vat_rate\":\"20\",\"net_amount\":\"479.27\",\"allowance\":null}],\"allowances\":[],\"vat\":[{\"rate\":\"20\",\"taxable_amount\":\"479.27\",\"tax_amount\":\"95.85\"}],\"totals\":{\"line_total\":\"479.27\",\"allowance_total\":\"0.00\",\"tax_basis\":\"479.27\",\"tax_total\":\"95.85\",\"grand_total\":\"575.12\",\"amount_due\":\"575.12\"},\"marks\":[{\"kind\":\"stamp\",\"text\":\"COMPTABILISÉ\"}]}",
+   "usage": {
+    "cache_read_tokens": 3962,
+    "cache_write_tokens": 0,
+    "input_tokens": 2863,
+    "output_tokens": 486,
+    "service": "batch"
+   }
+  },
+  "faadf8b36f45b5664ae365a85b07379beed70619b6dbea5caeccbe32f67f46ea": {
+   "seconds": 0.0,
+   "text": "FACTURE N° INV-00574 du 2026-09-06\n\nCLIENT\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\néchéance 2026-10-06\n\nFOURNISSEUR\nMaison Lorvane SA\n136 boulevard des Peupliers\n69003 Lyon\nSIREN 264 761 479\nTVA FR46264761479\n\nMontants en euros.\n\nRéf | Libellé | Qté | U | PU | Rem. | Taux | HT\n01 | Traiteur pour séminaire | 5 | u. | 39,51 | | 10 % | 197,55\n02 | Fournitures de bureau | 9 | u. | 38,70 | | 20 % | 348,30\n03 | Location de matériel | 2 | mois | 73,42 | | 20 % | 146,84\n04 | Prestation de nettoyage | 2 | mois | 249,07 | | 20 % | 498,14\n\nRécapitulatif TVA\n20 % | base 993,28 | TVA 198,66\n10 % | base 197,55 | TVA 19,76\n\nTotal HT | TVA | TTC\n1190,83 | 218,42 | 1409,25\n\nPaiement : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nIBAN FR7699999000687907403686017\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[correction] TTC 1409,25 struck through, handwritten 1 359,25\n[note] \"Compte 6226\"\n[note] \"Cde n° 84208\"",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 1613,
+    "output_tokens": 597,
+    "service": "batch"
+   }
+  },
+  "ff900788ec32cb7f373c4bf63e1a51fcf2042030462c23d5684f921dcbf92bbd": {
+   "seconds": 0.0,
+   "text": "Laboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nFACTURE\nN° FA-2026-0011\nDate : 15/08/2026\nÉchéance : 14/09/2026\n\nClient\nAteliers Fendrel EURL\n29 allée du Marché\n35000 Rennes\nSIREN 110 136 983\nTVA FR55110136983\n\nDésignation | Qté | Unité | PU HT | Remise | TVA | Total HT\nDéjeuner de travail | 3 | u. | 32,50 | | 10 % | 97,50\nFormation intra-entreprise | 6 | jours | 1 028,59 | | 20 % | 6 171,54\nDéveloppement logiciel | 3 | jours | 541,91 | -10 % | 20 % | 1 463,16\nJournée de conseil | 2 | jours | 505,13 | | 20 % | 1 010,26\n\nTaux | Base HT | TVA\n20 % | 8 644,96 | 1 728,99\n10 % | 97,50 | 9,75\n\nTotal HT | 8 742,46 €\nTotal TVA | 1 738,74 €\nTotal TTC | 10 481,20 €\nNet à payer | 10 481,20 €\n\nConditions : Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nRèglement par virement - IBAN FR76 9999 9967 6457 9651 4310 029\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS:\n[correction] Net à payer 10 481,20 € struck through, handwritten 10 331,20\n[stamp] REÇU LE 16 AOÛT 2026",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2080,
+    "output_tokens": 625,
+    "service": "batch"
+   }
+  }
+ },
+ "model": "claude-opus-5-5",
+ "params": {
+  "max_tokens_extra": 8000,
+  "output_config": {
+   "effort": "low"
+  }
+ },
+ "provider": "claude",
+ "recorded_on": "2026-12-21"
+}

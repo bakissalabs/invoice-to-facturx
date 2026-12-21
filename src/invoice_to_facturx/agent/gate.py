@@ -5,7 +5,8 @@ code around the model: checks, retries, parsing, prices. A change to a prompt or
 setting changes the requests: they are no longer recorded and the gate fails until they are
 (`make record`), then the new answers are held to the same thresholds. A threshold only moves
 in `gate.json`, in the diff a reviewer reads. `--live` asks the model for real, by hand, before
-a release: it costs money and is never run on a pull request.
+a release: it costs money (Claude: about $0.30 through the Batches API) and never runs on a pull
+request.
 """
 
 from __future__ import annotations
@@ -73,7 +74,8 @@ def run(provider: str | None = None, *, live: bool = False) -> list[Result]:
     results: list[Result] = []
     for name in [provider] if provider else list(limits):
         try:
-            report = bench.run(recorded(name, "live" if live else "replay"), ids)
+            # Live, Claude answers through the Batches API, at the price the thresholds hold.
+            report = bench.run(recorded(name, "live" if live else "replay", batch=live), ids)
         except MissingReplayError as error:
             results.append(Result(name, {}, [f"{error}; record them with `make record`"]))
             continue

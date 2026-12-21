@@ -351,12 +351,12 @@ def _latency(report: dict[str, Any]) -> str:
     """p50 and p95 per invoice, from this run, or from the latency sample of a batched run."""
     sample = report.get("latency_sample")
     if report["latency_p50"] is not None:
-        source, n = report, report["overall"]["invoices"]
+        source, how = report, f"{report['overall']['invoices']} invoices"
     elif sample:
-        source, n = sample, sample["invoices"]
+        source, how = sample, f"{sample['invoices']} invoices, plain API calls"
     else:
         return "not measured (Batches API)"
-    return f"p50 {source['latency_p50']} s, p95 {source['latency_p95']} s ({n} invoices)"
+    return f"p50 {source['latency_p50']} s, p95 {source['latency_p95']} s ({how})"
 
 
 PROVIDERS = {
