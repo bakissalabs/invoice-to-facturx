@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 - 2026-12-21
+
+- `make check` passes on Linux machines that have fribidi (the GitHub runner): the photos'
+  pen notes and stamps now use Pillow's basic text layout everywhere, so the dataset regenerates
+  byte for byte. The published files are unchanged (dataset 1.1.0, same digest).
+
 ## 0.1.0 - 2026-12-21
 
 First release.
