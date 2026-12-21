@@ -37,9 +37,21 @@ INVALID = b"""<?xml version="1.0" encoding="UTF-8"?>
 """
 
 
+SVRL_OK = b"""<svrl:schematron-output xmlns:svrl="http://purl.oclc.org/dsdl/svrl">
+  <svrl:fired-rule context="/rsm:CrossIndustryInvoice"/>
+</svrl:schematron-output>"""
+
+SVRL_FAILED = b"""<svrl:schematron-output xmlns:svrl="http://purl.oclc.org/dsdl/svrl">
+  <svrl:failed-assert id="BR-FR-12_BT-49"><svrl:text>BT-49</svrl:text></svrl:failed-assert>
+  <svrl:failed-assert id="BR-FR-08_BT-23"><svrl:text>BT-23</svrl:text></svrl:failed-assert>
+</svrl:schematron-output>"""
+
+
 def test_summary_of_a_valid_report() -> None:
-    assert validation.summarize(VALID) == {
+    assert validation.summarize(VALID, SVRL_OK) == {
         "valid": True,
+        "br_fr": "valid",
+        "br_fr_failed": [],
         "pdf": "valid",
         "pdfa": "PDF/A-3b",
         "pdfa_compliant": True,
@@ -50,11 +62,22 @@ def test_summary_of_a_valid_report() -> None:
 
 
 def test_summary_of_an_invalid_report() -> None:
-    summary = validation.summarize(INVALID)
+    summary = validation.summarize(INVALID, SVRL_OK)
     assert not summary["valid"]
     assert summary["pdfa"] == "PDF/A-1b"
     assert not summary["pdfa_compliant"]
     assert summary["errors"] == ["Not a PDF/A-3"]
+
+
+def test_a_failed_french_rule_makes_a_valid_en16931_file_invalid() -> None:
+    summary = validation.summarize(VALID, SVRL_FAILED)
+    assert summary["xml"] == "valid"
+    assert not summary["valid"]
+    assert summary["br_fr_failed"] == ["BR-FR-08_BT-23", "BR-FR-12_BT-49"]
+
+
+def test_french_rules_that_did_not_run_are_not_a_pass() -> None:
+    assert not validation.summarize(VALID)["valid"]
 
 
 def _exits_with(code: int) -> Callable[..., subprocess.CompletedProcess[str]]:

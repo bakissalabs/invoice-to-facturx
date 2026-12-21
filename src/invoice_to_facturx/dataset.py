@@ -27,6 +27,7 @@ MANIFEST = "manifest.json"
 
 PUBLISHED = {
     "1.0.0": "9eba0b1c289bbfd143080e4a607594bff9fac2d1243102cac127b24c10c079fd",
+    "1.1.0": "487ccd817b2bea1d473f9a55a40ff03cfe972b0352b527c45e3d1b8b84f0833a",
 }
 """Digest of each released version with the default seed: `verify` fails if it moves."""
 

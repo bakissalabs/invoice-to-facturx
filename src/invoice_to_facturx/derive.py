@@ -32,7 +32,7 @@ from invoice_to_facturx.models import (
     money,
 )
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 """Bump on any change to the output: downstream benchmarks pin this version."""
 
 DEFAULT_SEED = 16931

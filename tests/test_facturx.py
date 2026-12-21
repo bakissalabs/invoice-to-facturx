@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import dataclasses
 import io
 from collections.abc import Callable
 
@@ -9,6 +10,7 @@ from pypdf import PdfReader
 
 from invoice_to_facturx import cii, facturx_pdf, render
 from invoice_to_facturx.derive import Sample
+from invoice_to_facturx.models import Invoice, Line
 
 RSM = {"rsm": cii.RSM, "ram": cii.RAM}
 
@@ -58,3 +60,13 @@ def test_srgb_profile_is_stable() -> None:
     profile = facturx_pdf.srgb_profile()
     assert profile[36:40] == b"acsp"
     assert profile[24:36] == bytes.fromhex("07ea00010001000000000000")
+
+
+def test_the_invoicing_framework_follows_what_the_lines_sell(invoices: tuple[Invoice, ...]) -> None:
+    def lines(*descriptions: str) -> tuple[Line, ...]:
+        line = invoices[0].lines[0]
+        return tuple(dataclasses.replace(line, description=d) for d in descriptions)
+
+    assert cii.business_process(lines("Audit de sécurité")) == "S1"
+    assert cii.business_process(lines("Fournitures de bureau", "Ouvrages techniques")) == "B1"
+    assert cii.business_process(lines("Fournitures de bureau", "Formation")) == "M1"
