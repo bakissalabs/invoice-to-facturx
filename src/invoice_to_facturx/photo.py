@@ -10,7 +10,7 @@ Four noise levels, from a flat scan to a hurried phone shot:
 | 3 | bad photo | steep perspective, two folds, a shadow, motion blur, low contrast, heavy JPEG |
 
 All randomness comes from a generator seeded per invoice, so a photo is the same on every run
-with the same library versions (`uv.lock`).
+with the same library versions (`uv.lock`), on any machine.
 """
 
 from __future__ import annotations
@@ -32,6 +32,9 @@ DPI = 150
 SCALE = DPI / 72
 HAND_FONT = FONT_DIR / "VeraIt.ttf"
 STAMP_FONT = FONT_DIR / "VeraBd.ttf"
+LAYOUT = ImageFont.Layout.BASIC
+"""Pillow lays text out with libraqm wherever the system has fribidi, which moves glyphs by a
+pixel: the basic layout writes the same pen notes and stamps on every machine."""
 
 type Image3 = NDArray[np.float32]
 """An RGB image, height x width x 3, values in [0, 1]."""
@@ -88,7 +91,7 @@ def _px(box: Box) -> tuple[int, int, int, int]:
 
 def _handwriting(text: str, size: int, rng: random.Random) -> Image.Image:
     """A mask (L) of `text` written by hand: each letter tilted and shifted a little."""
-    font = ImageFont.truetype(str(HAND_FONT), size)
+    font = ImageFont.truetype(str(HAND_FONT), size, layout_engine=LAYOUT)
     width = int(size * 0.75 * len(text)) + size * 2
     mask = Image.new("L", (width, size * 3), 0)
     x, baseline = size // 2, size
@@ -111,7 +114,7 @@ def _handwriting(text: str, size: int, rng: random.Random) -> Image.Image:
 
 def _stamp(text: str, size: int, rng: random.Random, np_rng: np.random.Generator) -> Image.Image:
     """A rubber stamp mask (L): double frame, bold capitals, ink gaps, tilted."""
-    font = ImageFont.truetype(str(STAMP_FONT), size)
+    font = ImageFont.truetype(str(STAMP_FONT), size, layout_engine=LAYOUT)
     width = int(font.getlength(text)) + size * 2
     height = size * 3
     mask = Image.new("L", (width, height), 0)
