@@ -52,7 +52,7 @@ from invoice_to_facturx.llm.replay import Recorded
 from invoice_to_facturx.llm.tracing import trace_calls
 from invoice_to_facturx.pa import PAError
 
-MAX_RETRIES = 2
+MAX_RETRIES = 0
 """Targeted reads after the first extraction. A third rarely fixes what two did not."""
 
 type Action = Literal["approve", "correct", "reject"]

@@ -11,13 +11,13 @@
    "silent_errors": 1
   },
   "1": {
-   "auto": 9,
+   "auto": 7,
    "failed": 0,
-   "field_accuracy": 100.0,
+   "field_accuracy": 99.3,
    "invoices": 10,
-   "invoices_exact": 100.0,
-   "review": 1,
-   "review_share": 10.0,
+   "invoices_exact": 80.0,
+   "review": 3,
+   "review_share": 30.0,
    "silent_errors": 0
   },
   "2": {
@@ -31,46 +31,50 @@
    "silent_errors": 0
   },
   "3": {
-   "auto": 6,
+   "auto": 5,
    "failed": 0,
-   "field_accuracy": 97.7,
+   "field_accuracy": 96.1,
    "invoices": 10,
-   "invoices_exact": 50.0,
-   "review": 4,
-   "review_share": 40.0,
+   "invoices_exact": 40.0,
+   "review": 5,
+   "review_share": 50.0,
    "silent_errors": 1
   }
  },
  "cost_per_invoice_usd": 0.0,
  "cost_usd": 0.0,
- "facturx_generated": 36,
- "facturx_valid": 36,
- "facturx_valid_rate": 90.0,
- "fixed_by_retry": 3,
+ "facturx_generated": 33,
+ "facturx_valid": 33,
+ "facturx_valid_rate": 82.5,
+ "fixed_by_retry": 0,
  "invoices": [
   {
    "cost_usd": 0.0,
    "facturx": {
     "generated": false,
-    "why": "1 failed checks"
+    "why": "3 failed checks"
    },
    "fields": 56,
    "first_check_issues": 3,
    "id": "INV-001",
    "issues": [
+    "seller country '' is no ISO 3166 code",
+    "buyer country '' is no ISO 3166 code",
     "buyer VAT number 'FR05851297267' does not match SIREN 851297267 (expected FR56851297267)"
    ],
    "layout": "classic",
-   "model_seconds": 47.01,
+   "model_seconds": 39.73,
    "noise": 3,
    "outcome": "review",
-   "retries": 2,
+   "retries": 0,
    "review_expected": false,
    "traps": [
     "line_allowance"
    ],
    "wrong": [
-    "buyer.vat_id"
+    "buyer.country",
+    "buyer.vat_id",
+    "seller.country"
    ]
   },
   {
@@ -123,26 +127,29 @@
   {
    "cost_usd": 0.0,
    "facturx": {
-    "generated": true,
-    "sha256": "107deccf1676a929895f773e879257bd0a0a3c928230ee5828b5fd8dbcf76894",
-    "valid": true
+    "generated": false,
+    "why": "1 failed checks"
    },
    "fields": 35,
    "first_check_issues": 1,
    "id": "INV-004",
-   "issues": [],
+   "issues": [
+    "IBAN 'FR769999967645796514310029' fails its check digits"
+   ],
    "layout": "compact",
-   "model_seconds": 67.49,
+   "model_seconds": 51.22,
    "noise": 1,
-   "outcome": "auto",
-   "retries": 1,
+   "outcome": "review",
+   "retries": 0,
    "review_expected": false,
    "traps": [
     "buyer_first",
     "handwritten_amount",
     "handwritten_note"
    ],
-   "wrong": []
+   "wrong": [
+    "iban"
+   ]
   },
   {
    "cost_usd": 0.0,
@@ -171,25 +178,32 @@
   {
    "cost_usd": 0.0,
    "facturx": {
-    "generated": true,
-    "sha256": "e2da3516a6c5938fe1997527f6988e3bc7ca4716f8c02472eb85b3ce20e9cfdb",
-    "valid": true
+    "generated": false,
+    "why": "4 failed checks"
    },
    "fields": 56,
    "first_check_issues": 4,
    "id": "INV-006",
-   "issues": [],
+   "issues": [
+    "line 2: 3 x 584.95 - 350.97 = 1403.88, not 1597.17",
+    "line 3: 1 x 1597.17 - 0.00 = 1597.17, not 5767.31",
+    "lines add up to 14051.95, total excluding VAT of lines is 9688.52",
+    "VAT 20.0 %: base 9688.52, lines minus discounts give 14051.95"
+   ],
    "layout": "letter",
-   "model_seconds": 58.48,
+   "model_seconds": 38.66,
    "noise": 3,
-   "outcome": "auto",
-   "retries": 1,
+   "outcome": "review",
+   "retries": 0,
    "review_expected": false,
    "traps": [
     "line_allowance",
     "no_table"
    ],
-   "wrong": []
+   "wrong": [
+    "lines[1].net_amount",
+    "lines[2].net_amount"
+   ]
   },
   {
    "cost_usd": 0.0,
@@ -324,10 +338,10 @@
     "IBAN 'FR7609999967645796514310229' fails its check digits"
    ],
    "layout": "compact",
-   "model_seconds": 46.57,
+   "model_seconds": 33.65,
    "noise": 3,
    "outcome": "review",
-   "retries": 2,
+   "retries": 0,
    "review_expected": false,
    "traps": [
     "buyer_first",
@@ -633,25 +647,22 @@
    "cost_usd": 0.0,
    "facturx": {
     "generated": false,
-    "why": "7 failed checks"
+    "why": "4 failed checks"
    },
    "fields": 60,
    "first_check_issues": 4,
    "id": "INV-027",
    "issues": [
     "IBAN 'FR7699999987645796514310029' fails its check digits",
-    "line 1: 1 x 1298.46 - 259.69 = 1038.77, not 1298.46",
-    "line 2: 1 x 5851.83 - 1170.37 = 4681.46, not 5851.83",
-    "line 3: 7 x 20.03 - 14.02 = 126.19, not 140.21",
-    "line 4: 1 x 507.09 - 101.42 = 405.67, not 507.09",
+    "line 3: 7 x 22.26 - 15.58 = 140.24, not 140.21",
     "VAT 20 %: base 7657.38, lines minus discounts give 7653.32",
     "VAT 10 %: base 136.15, lines minus discounts give 140.21"
    ],
    "layout": "banded",
-   "model_seconds": 68.26,
+   "model_seconds": 41.09,
    "noise": 3,
    "outcome": "review",
-   "retries": 2,
+   "retries": 0,
    "review_expected": false,
    "traps": [
     "document_allowance",
@@ -664,9 +675,13 @@
     "allowances[0].vat_rate",
     "iban",
     "lines[0].allowance.amount",
+    "lines[0].unit_price",
     "lines[1].allowance.amount",
+    "lines[1].unit_price",
     "lines[2].allowance.amount",
-    "lines[3].allowance.amount"
+    "lines[2].unit_price",
+    "lines[3].allowance.amount",
+    "lines[3].unit_price"
    ]
   },
   {
@@ -901,10 +916,10 @@
     "VAT 10.0 %: base 197.55, lines minus discounts give 0.00"
    ],
    "layout": "compact",
-   "model_seconds": 38.12,
+   "model_seconds": 23.84,
    "noise": 3,
    "outcome": "review",
-   "retries": 2,
+   "retries": 0,
    "review_expected": true,
    "traps": [
     "buyer_first",
@@ -921,25 +936,30 @@
   {
    "cost_usd": 0.0,
    "facturx": {
-    "generated": true,
-    "sha256": "e82a9eac5bcccd35d4091f0396a7892ae85fb40f0b8e09160662a4607671e55d",
-    "valid": true
+    "generated": false,
+    "why": "2 failed checks"
    },
    "fields": 44,
    "first_check_issues": 2,
    "id": "INV-049",
-   "issues": [],
+   "issues": [
+    "seller country '' is no ISO 3166 code",
+    "buyer country '' is no ISO 3166 code"
+   ],
    "layout": "classic",
-   "model_seconds": 70.21,
+   "model_seconds": 26.41,
    "noise": 1,
-   "outcome": "auto",
-   "retries": 1,
+   "outcome": "review",
+   "retries": 0,
    "review_expected": false,
    "traps": [
     "document_allowance",
     "stamp"
    ],
-   "wrong": []
+   "wrong": [
+    "buyer.country",
+    "seller.country"
+   ]
   },
   {
    "cost_usd": 0.0,
@@ -1036,19 +1056,19 @@
    "wrong": []
   }
  ],
- "latency_p50": 44.81,
- "latency_p95": 69.88,
- "max_retries": 2,
+ "latency_p50": 39.73,
+ "latency_p95": 63.95,
+ "max_retries": 0,
  "model": "qwen4",
- "model_seconds_median": 45.47,
+ "model_seconds_median": 40.34,
  "overall": {
-  "auto": 31,
+  "auto": 28,
   "failed": 0,
-  "field_accuracy": 99.3,
+  "field_accuracy": 98.7,
   "invoices": 40,
-  "invoices_exact": 85.0,
-  "review": 9,
-  "review_share": 22.5,
+  "invoices_exact": 77.5,
+  "review": 12,
+  "review_share": 30.0,
   "silent_errors": 2
  },
  "params": {
@@ -1061,6 +1081,6 @@
  },
  "provider": "local",
  "recorded_on": "2026-12-21",
- "retried": 7,
+ "retried": 0,
  "review_expected_caught": "6/6"
 }
