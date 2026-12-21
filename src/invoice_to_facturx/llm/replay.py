@@ -11,10 +11,11 @@ import hashlib
 import json
 import os
 import threading
-from collections.abc import Callable, Mapping
+from collections.abc import Callable, Mapping, Sequence
 from dataclasses import asdict
+from datetime import UTC, datetime
 from pathlib import Path
-from typing import Any, Literal
+from typing import Any, Literal, Protocol, runtime_checkable
 
 from invoice_to_facturx.llm.providers import (
     SPECS,
@@ -34,6 +35,15 @@ REPLAY_DIR = Path("replays")
 
 class MissingReplayError(LookupError):
     """Replay was asked for a request that was never recorded."""
+
+
+@runtime_checkable
+class Mapper(Protocol):
+    """A provider that answers best when the jobs asking run side by side (a batch API)."""
+
+    def map[T](self, jobs: Sequence[Callable[[], T]]) -> list[T]:
+        """Run the jobs, returning their results in order."""
+        ...
 
 
 def request_key(spec: Spec, request: Request) -> str:
@@ -82,6 +92,30 @@ class Recorded:
         self._lock = _locks.setdefault(self.path.resolve(), threading.Lock())
         self.used: set[str] = set()
         """Keys of every answer given in this run, recorded or replayed."""
+        self._live: Provider | None = None
+
+    def _provider(self) -> Provider:
+        """The live provider, built once: a batching one gathers the calls of every job."""
+        with self._lock:
+            if self._live is None:
+                if self.live is None:
+                    raise MissingReplayError("no live provider to answer")
+                self._live = self.live()
+            return self._live
+
+    def map[T](self, jobs: Sequence[Callable[[], T]]) -> list[T]:
+        """Run the jobs, side by side when the live provider batches its calls."""
+        if self.mode != "replay" and self.live is not None:
+            provider = self._provider()
+            if isinstance(provider, Mapper):
+                return provider.map(jobs)
+        return [job() for job in jobs]
+
+    def recorded_on(self) -> str | None:
+        """The day answers were last added to the recording."""
+        if not self.path.is_file():
+            return None
+        return json.loads(self.path.read_text(encoding="utf-8")).get("recorded_on")
 
     def _load(self) -> dict[str, dict[str, Any]]:
         if not self.path.is_file():
@@ -103,7 +137,7 @@ class Recorded:
         if missing:
             if self.live is None:
                 raise MissingReplayError(f"no live provider to answer {len(missing)} requests")
-            fresh = self.live().complete(missing)
+            fresh = self._provider().complete(missing)
             with self._lock:
                 self.calls += [(missing[name], reply) for name, reply in fresh.items()]
             if self.mode == "record":
@@ -131,14 +165,15 @@ class Recorded:
         with self._lock:
             answers = self._load()
             answers.update(fresh)
-            self._write(answers)
+            self._write(answers, datetime.now(UTC).date().isoformat())
 
-    def _write(self, answers: dict[str, dict[str, Any]]) -> None:
+    def _write(self, answers: dict[str, dict[str, Any]], recorded_on: str | None = None) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         data = {
             "provider": self.spec.provider,
             "model": self.spec.model,
             "params": self.spec.params,
+            "recorded_on": recorded_on or self.recorded_on(),
             "answers": dict(sorted(answers.items())),
         }
         text = json.dumps(data, indent=1, sort_keys=True, ensure_ascii=False) + "\n"
@@ -149,8 +184,11 @@ class Recorded:
         partial.replace(self.path)
 
 
-def recorded(name: str, mode: Mode, directory: Path = REPLAY_DIR) -> Recorded:
-    """Provider `name` (`local` or `claude`) behind its recording."""
+def recorded(
+    name: str, mode: Mode, directory: Path = REPLAY_DIR, *, batch: bool = False
+) -> Recorded:
+    """Provider `name` (`local` or `claude`) behind its recording; `batch`: through the
+    Batches API when a live call is needed."""
     if name not in SPECS or mode not in MODES:
         raise ValueError(f"unknown provider {name!r} or mode {mode!r}")
-    return Recorded(SPECS[name], mode, lambda: live_provider(name), directory)
+    return Recorded(SPECS[name], mode, lambda: live_provider(name, batch=batch), directory)

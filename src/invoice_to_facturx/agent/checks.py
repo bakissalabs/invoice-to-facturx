@@ -8,6 +8,7 @@ totals agree with its lines.
 
 from __future__ import annotations
 
+import re
 from collections.abc import Iterator
 from dataclasses import dataclass
 from datetime import date
@@ -60,11 +61,18 @@ def iban_valid(iban: str) -> bool:
     return int("".join(str(int(char, 36)) for char in moved.upper())) % 97 == 1
 
 
+COUNTRY = re.compile(r"[A-Z]{2}")
+
+
 def _close(a: Decimal, b: Decimal) -> bool:
     return abs(a - b) <= TOLERANCE
 
 
 def _party(party: PartyOut, role: str) -> Iterator[Issue]:
+    # EN 16931 needs a country code (BR-09, BR-11): an address read without one makes a
+    # Factur-X that every validator rejects.
+    if not COUNTRY.fullmatch(party.country.strip().upper()):
+        yield Issue("country", (role,), f"{role} country {party.country!r} is no ISO 3166 code")
     siren = party.siren.replace(" ", "")
     if not siren_valid(siren):
         yield Issue("siren", (role,), f"{role} SIREN {party.siren!r} fails its check digit")

@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+# No third-party or marketplace actions: the repository is fetched with git and uv is installed
+# with pip, pinned. Docker runs the Mustang validator; no model is called: the bench and the
+# quality gate replay the answers recorded in replays/.
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch the commit under test
+        run: |
+          git init -q .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 1 origin "${GITHUB_SHA}"
+          git checkout -q FETCH_HEAD
+      - run: node --version && python3 --version && docker compose version
+      - run: python3 -m pip install --user uv==0.13.14 && echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - run: make setup
+      - run: make check

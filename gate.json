@@ -1,0 +1,13 @@
+{
+ "note": "Thresholds the gate's 10 invoices must hold, per provider. Field accuracy and review share in %, cost in US dollars per invoice. Move one only with the reason in the same pull request.",
+ "thresholds": {
+  "local": {
+   "min_field_accuracy": 99.0,
+   "max_silent_errors": 0,
+   "max_missed_corrections": 0,
+   "max_failed": 0,
+   "max_review_share": 70.0,
+   "max_cost_per_invoice_usd": 0.0
+  }
+ }
+}

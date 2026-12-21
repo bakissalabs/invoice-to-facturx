@@ -370,16 +370,6 @@
     "output_tokens": 557
    }
   },
-  "7ae25968071eaa212f26b7348b81a5f48c31e53bd02cf9f8688cf5c79f9fbf62": {
-   "seconds": 38.41,
-   "text": "{\n  \"buyer\": {\n    \"name\": \"Groupe Sauvelin SA\",\n    \"siren\": \"851297267\",\n    \"vat_id\": \"FR05851297267\",\n    \"street\": \"113 rue Pasteur\",\n    \"postcode\": \"34000\",\n    \"city\": \"Montpellier\",\n    \"country\": \"\"\n  }\n}",
-   "usage": {
-    "cache_read_tokens": 0,
-    "cache_write_tokens": 0,
-    "input_tokens": 2316,
-    "output_tokens": 103
-   }
-  },
   "7be99eb7d54fe0f2203714fa13847b2b80ae72a7355d5a7d4a9f9efcd5f077a0": {
    "seconds": 20.69,
    "text": "FACTURE\nFA-2026-0020\némise le 26 août 2026\n\nFACTURÉ À\nLaboratoire Sablonne SARL\n56 place des Lilas\n44000 Nantes\nSIREN 795 239 490\nTVA FR87795239490\n\nDÉTAILS\nDate d'émission : 26 août 2026\nÉchéance : 25 septembre 2026\nRéférence : FA-2026-0020\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nMaquettes d'interface | 1 u. | 1.298,46 | 20 % | | 1.298,46\nAudit de sécurité | 1 u. | 5.851,83 | 20 % | | 5.851,83\nDéjeuner de travail | 7 u. | 20,03 | 10 % | | 140,21\nMaintenance mensuelle | 1 mois | 507,09 | 20 % | | 507,09\n\nSous-total HT | 7.797,59 EUR\nRemise exceptionnelle | -4,06 EUR\nTotal HT | 7.793,53 EUR\nTVA 20 % | 1.531,48 EUR\nTVA 10 % | 13,62 EUR\nTOTAL TTC | 9.338,63 EUR\n\nBase TVA 20 % : 7.657,38 EUR\nBase TVA 10 % : 136,15 EUR\n\nCompte 6226\n\nLaboratoire Tauriac SA\n101 allée du Port, 35000 Rennes\nSIREN 551280472 - TVA FR61551280472 - IBAN FR76 9999 9987 6457 9651 4310 029\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS: none",
@@ -660,6 +650,17 @@
     "output_tokens": 488
    }
   },
+  "c9b2923bb75a3e08d44386daba369d62e35dde9a1a586f27d7947ee164b689d1": {
+   "seconds": 5.64,
+   "text": "{\n  \"seller\": {\n    \"name\": \"Laboratoire Tauriac SA\",\n    \"siren\": \"551280472\",\n    \"vat_id\": \"FR61551280472\",\n    \"street\": \"101 allée du Port\",\n    \"postcode\": \"35000\",\n    \"city\": \"Rennes\",\n    \"country\": \"FR\"\n  },\n  \"buyer\": {\n    \"name\": \"Groupe Sauvelin SA\",\n    \"siren\": \"851297267\",\n    \"vat_id\": \"FR05851297267\",\n    \"street\": \"113 rue Pasteur\",\n    \"postcode\": \"34000\",\n    \"city\": \"Montpellier\",\n    \"country\": \"FR\"\n  }\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2444,
+    "output_tokens": 207,
+    "service": "standard"
+   }
+  },
   "ca5020a8952887d4f20527707e3fccebac4975330f06c37d0f278f5e7004641e": {
    "seconds": 24.33,
    "text": "FACTURE\n202600058\némise le 12 août 2026\n\nFACTURÉ À\nLaboratoire Tauriac SA\n101 allée du Port\n35000 Rennes\nSIREN 551 280 472\nTVA FR61551280472\n\nDÉTAILS\nDate d'émission : 12 août 2026\nÉchéance : 11 septembre 2026\nRéférence : 202600058\n\nDescription | Quantité | Prix unitaire | Remise | TVA | Montant HT\nOuvrages techniques | 3 u. | 38,65 | | 5,5 % | 115,95\nTraiteur pour séminaire | 10 u. | 21,81 | | 10 % | 218,10\nPrestation de nettoyage | 3 mois | 622,32 | | 20 % | 1.866,96\n\nSous-total HT | 2.201,01 EUR\nTotal HT | 2.201,01 EUR\nTVA 20 % | 373,39 EUR\nTVA 10 % | 21,81 EUR\nTVA 5,5 % | 6,38 EUR\nTOTAL TTC | 2.602,59 EUR\n\nBase TVA 20 % : 1.866,96 EUR\nBase TVA 10 % : 218,10 EUR\nBase TVA 5,5 % : 115,95 EUR\n\nAteliers Mirandol SAS\n114 place de la République, 35000 Rennes\nSIREN 453631558 - TVA FR12453631558 - IBAN FR76 9999 9607 1322 3825 6358 514\nPaiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\nEn cas de retard de paiement : pénalités au taux de 3 fois le taux d'intérêt légal et indemnité forfaitaire de 40 € pour frais de recouvrement.\n\nMARKS: none",
@@ -708,6 +709,17 @@
     "cache_write_tokens": 0,
     "input_tokens": 2387,
     "output_tokens": 864
+   }
+  },
+  "d6777c83ea5ed4a41d2e5519f07b69c6668658c8d7746a000308e6401229fe8e": {
+   "seconds": 43.8,
+   "text": "{\n  \"seller\": {\n    \"name\": \"Laboratoire Tauriac SA\",\n    \"siren\": \"551280472\",\n    \"vat_id\": \"FR61551280472\",\n    \"street\": \"101 allée du Port\",\n    \"postcode\": \"35000\",\n    \"city\": \"Rennes\",\n    \"country\": \"FR\"\n  },\n  \"buyer\": {\n    \"name\": \"Compagnie Valbrune SAS\",\n    \"siren\": \"714010618\",\n    \"vat_id\": \"FR72714010618\",\n    \"street\": \"74 boulevard Victor Hugo\",\n    \"postcode\": \"67000\",\n    \"city\": \"Strasbourg\",\n    \"country\": \"FR\"\n  }\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 3087,
+    "output_tokens": 207,
+    "service": "standard"
    }
   },
   "db994e3db59b07fb5918ebfcbede21f503c73e242705ef4cc17fe51c3ef172ff": {
@@ -830,6 +842,17 @@
     "output_tokens": 700
    }
   },
+  "f5e6bd81bed28405ffcbb9a44a0392ceba317267462418315efce14cf3541b32": {
+   "seconds": 1.64,
+   "text": "{\n  \"buyer\": {\n    \"name\": \"Groupe Sauvelin SA\",\n    \"siren\": \"851297267\",\n    \"vat_id\": \"FR05851297267\",\n    \"street\": \"113 rue Pasteur\",\n    \"postcode\": \"34000\",\n    \"city\": \"Montpellier\",\n    \"country\": \"FR\"\n  }\n}",
+   "usage": {
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "input_tokens": 2318,
+    "output_tokens": 105,
+    "service": "standard"
+   }
+  },
   "f674bc8f8bb275c409e71d1309503925693fede43fbd084ffab8c4c1dc934d6e": {
    "seconds": 20.51,
    "text": "{\n  \"number\": \"FA-2026-0004\",\n  \"issue_date\": \"2026-08-08\",\n  \"due_date\": \"2026-09-07\",\n  \"currency\": \"EUR\",\n  \"seller\": {\n    \"name\": \"Laboratoire Tauriac SA\",\n    \"siren\": \"551280472\",\n    \"vat_id\": \"FR61551280472\",\n    \"street\": \"101 allée du Port\",\n    \"postcode\": \"35000\",\n    \"city\": \"Rennes\",\n    \"country\": \"FR\"\n  },\n  \"buyer\": {\n    \"name\": \"Bureau Corvelle EURL\",\n    \"siren\": \"322903923\",\n    \"vat_id\": \"FR38322903923\",\n    \"street\": \"72 rue du Moulin\",\n    \"postcode\": \"34000\",\n    \"city\": \"Montpellier\",\n    \"country\": \"FR\"\n  },\n  \"iban\": \"FR7699999967645796514310029\",\n  \"payment_terms\": \"Paiement à 30 jours par virement. Pas d'escompte pour paiement anticipé.\",\n  \"lines\": [\n    {\n      \"number\": 1,\n      \"description\": \"Journée de conseil\",\n      \"quantity\": \"2\",\n      \"unit_code\": \"DAY\",\n      \"unit_price\": \"460.08\",\n      \"vat_rate\": \"20.0\",\n      \"net_amount\": \"920.16\",\n      \"allowance\": null\n    },\n    {\n      \"number\": 2,\n      \"description\": \"Maintenance mensuelle\",\n      \"quantity\": \"3\",\n      \"unit_code\": \"MON\",\n      \"unit_price\": \"584.95\",\n      \"vat_rate\": \"20.0\",\n      \"net_amount\": \"1597.17\",\n      \"allowance\": {\n        \"amount\": \"350.97\",\n        \"reason\": \"Remise 20 %\",\"percent\": null,\n        \"base\": null\n      }\n    },\n    {\n      \"number\": 3,\n      \"description\": \"Maquettes d'interface\",\n      \"quantity\": \"1\",\n      \"unit_code\": \"C62\",\n      \"unit_price\": \"1597.17\",\n      \"vat_rate\": \"20.0\",\n      \"net_amount\": \"5767.31\",\n      \"allowance\": null\n    },\n    {\n      \"number\": 4,\n      \"description\": \"Audit de sécurité\",\n      \"quantity\": \"1\",\n      \"unit_code\": \"C62\",\n      \"unit_price\": \"5767.31\",\n      \"vat_rate\": \"20.0\",\n      \"net_amount\": \"5767.31\",\n      \"allowance\": null\n    }\n  ],\n  \"allowances\": [],\n  \"vat\": [\n    {\n      \"rate\": \"20.0\",\n      \"taxable_amount\": \"9688.52\",\n      \"tax_amount\": \"1937.70\"\n    }\n  ],\n  \"totals\": {\n    \"line_total\": \"9688.52\",\n    \"allowance_total\": \"0.00\",\n    \"tax_basis\": \"9688.52\",\n    \"tax_total\": \"1937.70\",\n    \"grand_total\": \"11626.22\",\n    \"amount_due\": \"11626.22\"\n  },\n  \"marks\": []\n}",
@@ -880,5 +903,6 @@
   },
   "temperature": 0
  },
- "provider": "local"
+ "provider": "local",
+ "recorded_on": "2026-12-21"
 }

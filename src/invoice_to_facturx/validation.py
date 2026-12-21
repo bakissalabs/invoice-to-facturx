@@ -35,20 +35,36 @@ class ValidationError(Exception):
     """The validator could not run."""
 
 
-def run(raw_dir: Path = RAW_DIR) -> None:
-    """Run the validator container over `data/dataset/facturx`, one XML report per file."""
+def run(raw_dir: Path = RAW_DIR, pdf_dir: Path | None = None) -> None:
+    """Run the validator container over `pdf_dir` (the dataset's Factur-X by default), one XML
+    report per file in `raw_dir`."""
     raw_dir.mkdir(parents=True, exist_ok=True)
     for old in raw_dir.glob("*.xml"):
         old.unlink()
     # Run as the calling user, so the container can write the reports to the bind mount.
     user = f"{os.getuid()}:{os.getgid()}"
-    command = ("docker", "compose", "run", "--rm", "--build", "--user", user, "validator")
+    command: tuple[str, ...] = ("docker", "compose", "run", "--rm", "--build", "--user", user)
+    if pdf_dir is None:
+        args = ("validator", "/in", "/out")
+    else:
+        mounts = ("-v", f"{pdf_dir.resolve()}:/other:ro", "-v", f"{raw_dir.resolve()}:/other-out")
+        args = (*mounts, "validator", "/other", "/other-out")
     result = subprocess.run(  # noqa: S603
-        (*command, "/in", "/out"), capture_output=True, text=True, check=False
+        (*command, *args), capture_output=True, text=True, check=False
     )
     # SOME_INVALID is a result, read from the reports; any other failure is not.
     if result.returncode not in (0, SOME_INVALID):
         raise ValidationError(f"validator failed ({result.returncode}): {result.stderr[-2000:]}")
+
+
+def verdicts(pdf_dir: Path, raw_dir: Path) -> dict[str, bool]:
+    """Mustang's verdict on every PDF of `pdf_dir`, by file stem."""
+    run(raw_dir, pdf_dir)
+    return {
+        pdf.stem: (raw_dir / f"{pdf.stem}.xml").is_file()
+        and summarize((raw_dir / f"{pdf.stem}.xml").read_bytes())["valid"]
+        for pdf in sorted(pdf_dir.glob("*.pdf"))
+    }
 
 
 def summarize(report: bytes) -> dict[str, Any]:

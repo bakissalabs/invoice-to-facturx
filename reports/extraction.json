@@ -13,12 +13,12 @@
   "1": {
    "auto": 9,
    "failed": 0,
-   "field_accuracy": 99.5,
+   "field_accuracy": 100.0,
    "invoices": 10,
-   "invoices_exact": 90.0,
+   "invoices_exact": 100.0,
    "review": 1,
    "review_share": 10.0,
-   "silent_errors": 1
+   "silent_errors": 0
   },
   "2": {
    "auto": 9,
@@ -33,7 +33,7 @@
   "3": {
    "auto": 6,
    "failed": 0,
-   "field_accuracy": 97.3,
+   "field_accuracy": 97.7,
    "invoices": 10,
    "invoices_exact": 50.0,
    "review": 4,
@@ -41,19 +41,27 @@
    "silent_errors": 1
   }
  },
+ "cost_per_invoice_usd": 0.0,
  "cost_usd": 0.0,
- "fixed_by_retry": 2,
+ "facturx_generated": 36,
+ "facturx_valid": 36,
+ "facturx_valid_rate": 90.0,
+ "fixed_by_retry": 3,
  "invoices": [
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": false,
+    "why": "1 failed checks"
+   },
    "fields": 56,
-   "first_check_issues": 1,
+   "first_check_issues": 3,
    "id": "INV-001",
    "issues": [
     "buyer VAT number 'FR05851297267' does not match SIREN 851297267 (expected FR56851297267)"
    ],
    "layout": "classic",
-   "model_seconds": 116.55,
+   "model_seconds": 47.01,
    "noise": 3,
    "outcome": "review",
    "retries": 2,
@@ -62,13 +70,16 @@
     "line_allowance"
    ],
    "wrong": [
-    "buyer.country",
-    "buyer.vat_id",
-    "seller.country"
+    "buyer.vat_id"
    ]
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "043152686d5df078647d793b4fa2b8c12cea2cd33cec7f77bf9e3e4326ac8973",
+    "valid": true
+   },
    "fields": 49,
    "first_check_issues": 0,
    "id": "INV-002",
@@ -89,6 +100,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "5f866e4b15585c5444341524cd6c7ae0b694e158c00e9634cbc08dfd0f1c4a34",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-003",
@@ -106,6 +122,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "304e340328e7edb4c50ce032d50df44aae3c2c250626a3ed121808e6bf6ab011",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 1,
    "id": "INV-004",
@@ -125,6 +146,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "6790b70d14273ed3655998edab7dd2cfcc827f774ad070979634324a91523fd4",
+    "valid": true
+   },
    "fields": 49,
    "first_check_issues": 0,
    "id": "INV-005",
@@ -144,6 +170,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "f473cb59d0080cf4ca9ad04763527f453a7e0c9e328f13f9745c139ccd87a615",
+    "valid": true
+   },
    "fields": 56,
    "first_check_issues": 4,
    "id": "INV-006",
@@ -162,6 +193,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "3b9c3535830691c879e4120eec0339065c0c185787438612408f260f7f98a603",
+    "valid": true
+   },
    "fields": 49,
    "first_check_issues": 0,
    "id": "INV-007",
@@ -179,6 +215,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "2fb8257934014c521b2067ba4c334f08f567df65444cd84dcdbd4677f9342aca",
+    "valid": true
+   },
    "fields": 58,
    "first_check_issues": 0,
    "id": "INV-008",
@@ -200,6 +241,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "b58ad649acabee6f406c99a83d73787908b857305168f4f35b4d10a025392420",
+    "valid": true
+   },
    "fields": 51,
    "first_check_issues": 0,
    "id": "INV-009",
@@ -220,6 +266,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "83f726fbbdc681573f4843fc55acc8183d3b62c17139853b40384a08f8b2e744",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-010",
@@ -238,6 +289,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "afde62f69841b3484b598ef8be92c1dd6a7d7ed2b722fe04840032a2f5cf679f",
+    "valid": true
+   },
    "fields": 53,
    "first_check_issues": 0,
    "id": "INV-011",
@@ -257,6 +313,10 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": false,
+    "why": "1 failed checks"
+   },
    "fields": 56,
    "first_check_issues": 1,
    "id": "INV-012",
@@ -279,6 +339,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "43c0c9608d115ddce4dde3992639320dd23c0cfa97c15a16ec8c3c6070028962",
+    "valid": true
+   },
    "fields": 58,
    "first_check_issues": 0,
    "id": "INV-013",
@@ -302,6 +367,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "7f2573723ebebe1c288030c08493afe0348208ef7b74a127901f80b885c02fc5",
+    "valid": true
+   },
    "fields": 58,
    "first_check_issues": 0,
    "id": "INV-014",
@@ -322,6 +392,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "dd1914ac226fff88138f88b1ee65f4a49545b85e7ee6b7c441d61d0b0e21fc7e",
+    "valid": true
+   },
    "fields": 49,
    "first_check_issues": 0,
    "id": "INV-015",
@@ -341,6 +416,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "d4dbe8c77139bdcc4e2ebea982630b9ae377ba12c68428c0fa94df70cf6a6729",
+    "valid": true
+   },
    "fields": 51,
    "first_check_issues": 0,
    "id": "INV-016",
@@ -361,6 +441,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "7776c110993fff4dc0179cd51a4db7cdc6b7a63bb22c50060b822a04fdd39bab",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-017",
@@ -382,6 +467,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "a60e5205a68b047c9076bcd365dccaa66db061ee7e5acce125afc3286aa88598",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-018",
@@ -402,6 +492,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "fa0b140122d97b41b98e8e5f81dfba2d56cddbcc5c93dc1d58f622c9af221a3a",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-019",
@@ -420,6 +515,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "0a04314b046cf217788531ea133a8ad644bf6e76fb854d80948f31a890d8ed1f",
+    "valid": true
+   },
    "fields": 53,
    "first_check_issues": 0,
    "id": "INV-020",
@@ -440,6 +540,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "76e5ac6228396b197c4c82330ec4e2c22f5b26ba8c1706b9a8e7ff697cb9dae3",
+    "valid": true
+   },
    "fields": 44,
    "first_check_issues": 0,
    "id": "INV-023",
@@ -457,6 +562,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "ba6ff4bf9579ab2595c00cce55de57cf74b7362f260026c0041b40f6935b296f",
+    "valid": true
+   },
    "fields": 53,
    "first_check_issues": 0,
    "id": "INV-024",
@@ -476,6 +586,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "7b1124a95b9f9a3397827a964df827fd94e026b5386aeb0132375cf42d382d88",
+    "valid": true
+   },
    "fields": 42,
    "first_check_issues": 0,
    "id": "INV-025",
@@ -496,6 +611,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "01815f8e7aeb53912a2e1b8ea4116f169d952cfb4dd5fd05c7d16eabd011dc23",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-026",
@@ -511,6 +631,10 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": false,
+    "why": "7 failed checks"
+   },
    "fields": 60,
    "first_check_issues": 4,
    "id": "INV-027",
@@ -547,6 +671,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "179d94f354ab5428fca226a3e3bd7453cfd0cc153d2840df33cbb49b1b59a053",
+    "valid": true
+   },
    "fields": 51,
    "first_check_issues": 0,
    "id": "INV-028",
@@ -565,6 +694,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "0ffa173f20df6f839d9f3ba3f064fd08c46e683a7bf0e102b9c38f018cc1ec08",
+    "valid": true
+   },
    "fields": 58,
    "first_check_issues": 0,
    "id": "INV-029",
@@ -586,6 +720,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "8a64dfec466c82a4eb5f2f51a8085b0fe7ed7aa00623251a4d79a72d70a27e21",
+    "valid": true
+   },
    "fields": 51,
    "first_check_issues": 0,
    "id": "INV-030",
@@ -604,6 +743,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "8c3dedb49568f3168f868d6476a47cde1a0a790bb5e175df168383f8ad3bbf76",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-031",
@@ -623,6 +767,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "7924e247ab732a609514e520cc497ca761815341a2a6b8508a5a46adeefa2ae3",
+    "valid": true
+   },
    "fields": 37,
    "first_check_issues": 0,
    "id": "INV-032",
@@ -642,6 +791,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "54b0bdaf5d01782a94f699258ab70c533fd1c881ba9b065423e8f818a439c7ba",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-034",
@@ -660,6 +814,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "4e4391195eb486b354b4ea0208fd51b15c421735a5984790eb81dcf9323aeba8",
+    "valid": true
+   },
    "fields": 58,
    "first_check_issues": 0,
    "id": "INV-036",
@@ -680,6 +839,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "8f3e2ae5d1648d2f6bae41e9eb371dfe6d5bbda2ff6e93cb3daeab3152f45173",
+    "valid": true
+   },
    "fields": 58,
    "first_check_issues": 0,
    "id": "INV-037",
@@ -699,6 +863,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "c6dce38adf619a21c8ea96df7d8f63c4e5213889b2c1a850ebb264774bc785c0",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-043",
@@ -717,6 +886,10 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": false,
+    "why": "5 failed checks"
+   },
    "fields": 58,
    "first_check_issues": 5,
    "id": "INV-044",
@@ -747,27 +920,34 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "49ff05a6be99af2bf72e6145b5c1a108d2ebd9b3e2ed3a130d44d105ab0d330c",
+    "valid": true
+   },
    "fields": 44,
-   "first_check_issues": 0,
+   "first_check_issues": 2,
    "id": "INV-049",
    "issues": [],
    "layout": "classic",
-   "model_seconds": 26.41,
+   "model_seconds": 70.21,
    "noise": 1,
    "outcome": "auto",
-   "retries": 0,
+   "retries": 1,
    "review_expected": false,
    "traps": [
     "document_allowance",
     "stamp"
    ],
-   "wrong": [
-    "buyer.country",
-    "seller.country"
-   ]
+   "wrong": []
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "ddf853d391ab071b39a39f00a135ba5d548ea58a43887af45e3ff54d480912ea",
+    "valid": true
+   },
    "fields": 51,
    "first_check_issues": 0,
    "id": "INV-054",
@@ -786,6 +966,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "90e79a46c6cb6fa3c56588fd272800b5838e71b8ed1c65aef0881449b7a9f63b",
+    "valid": true
+   },
    "fields": 51,
    "first_check_issues": 0,
    "id": "INV-074",
@@ -806,6 +991,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "059b05cdfe42c7c778b78bc5380c47e64563f090e0e4066c47caf39c6b4ed738",
+    "valid": true
+   },
    "fields": 42,
    "first_check_issues": 0,
    "id": "INV-086",
@@ -824,6 +1014,11 @@
   },
   {
    "cost_usd": 0.0,
+   "facturx": {
+    "generated": true,
+    "sha256": "72c56aaea6df28fe74635b396c47ed0947b572652270102863f12dfcb2d460c5",
+    "valid": true
+   },
    "fields": 35,
    "first_check_issues": 0,
    "id": "INV-088",
@@ -841,18 +1036,20 @@
    "wrong": []
   }
  ],
+ "latency_p50": 44.81,
+ "latency_p95": 69.88,
  "max_retries": 2,
  "model": "qwen4",
- "model_seconds_median": 44.34,
+ "model_seconds_median": 45.47,
  "overall": {
   "auto": 31,
   "failed": 0,
-  "field_accuracy": 99.1,
+  "field_accuracy": 99.3,
   "invoices": 40,
-  "invoices_exact": 82.5,
+  "invoices_exact": 85.0,
   "review": 9,
   "review_share": 22.5,
-  "silent_errors": 3
+  "silent_errors": 2
  },
  "params": {
   "extra_body": {
@@ -863,6 +1060,7 @@
   "temperature": 0
  },
  "provider": "local",
- "retried": 6,
+ "recorded_on": "2026-12-21",
+ "retried": 7,
  "review_expected_caught": "6/6"
 }

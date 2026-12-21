@@ -34,4 +34,5 @@ def cost(spec: Spec, usage: Usage) -> float:
         + usage.cache_read_tokens * price.cache_read
         + usage.cache_write_tokens * price.cache_write
     )
-    return total / 1_000_000
+    # The Batches API bills every token at half the price.
+    return total / 1_000_000 * (0.5 if usage.service == "batch" else 1)

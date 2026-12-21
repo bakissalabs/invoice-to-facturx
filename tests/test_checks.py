@@ -55,6 +55,8 @@ def test_every_true_invoice_passes(truth: Truth) -> None:
         ({"due_date": "2026-01-01"}, "date"),
         ({"lines__0__vat_rate": "19.6"}, "vat_rate"),
         ({"number": " "}, "number"),
+        ({"seller__country": ""}, "country"),
+        ({"buyer__country": "France"}, "country"),
         ({"iban": "FR76999999676457965143100²9"}, "iban"),
     ],
 )
