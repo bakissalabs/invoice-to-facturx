@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "invoice-to-facturx"
-version = "0.1.0"
+version = "0.1.1"
 description = "Turns photos of French invoices into validated Factur-X EN 16931 files."
 readme = "README.md"
 license = "MIT"
