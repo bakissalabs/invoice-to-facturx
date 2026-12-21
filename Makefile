@@ -5,12 +5,6 @@ UV := uv run --locked
 # Where the Anthropic key is read from, for the targets that call Claude (never logged).
 ENV_FILE ?= .env
 NPM := npm --prefix web
-# numpy picks its float routines by CPU: with AVX-512 they differ from AVX2 and ARM in the last
-# bits, enough to change some photo pixels. Without them the photos regenerate byte for byte on
-# macOS arm64 and Linux arm64 and x86-64.
-ifeq ($(shell uname -m),x86_64)
-export NPY_DISABLE_CPU_FEATURES := X86_V4 AVX512_ICL AVX512_SPR
-endif
 
 setup:
 	uv sync --locked
