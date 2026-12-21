@@ -9,7 +9,7 @@ NPM := npm --prefix web
 # bits, enough to change some photo pixels. Without them the photos regenerate byte for byte on
 # macOS arm64 and Linux arm64 and x86-64.
 ifeq ($(shell uname -m),x86_64)
-export NPY_DISABLE_CPU_FEATURES := AVX512F AVX512_SKX AVX512_ICL AVX512_SPR
+export NPY_DISABLE_CPU_FEATURES := X86_V4 AVX512_ICL AVX512_SPR
 endif
 
 setup:
