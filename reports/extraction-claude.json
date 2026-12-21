@@ -41,8 +41,8 @@
    "silent_errors": 0
   }
  },
- "cost_per_invoice_usd": 0.02278,
- "cost_usd": 0.911,
+ "cost_per_invoice_usd": 0.02341,
+ "cost_usd": 0.9362,
  "facturx_generated": 39,
  "facturx_valid": 39,
  "facturx_valid_rate": 97.5,
@@ -861,7 +861,7 @@
    "wrong": []
   },
   {
-   "cost_usd": 0.021326,
+   "cost_usd": 0.046542,
    "facturx": {
     "generated": false,
     "why": "1 failed checks"
@@ -876,7 +876,7 @@
    "model_seconds": 0.0,
    "noise": 3,
    "outcome": "review",
-   "retries": 0,
+   "retries": 2,
    "review_expected": true,
    "traps": [
     "buyer_first",
@@ -1009,13 +1009,13 @@
  "latency_p50": null,
  "latency_p95": null,
  "latency_sample": {
-  "cost_per_invoice_usd": 0.04705,
+  "cost_per_invoice_usd": 0.0521,
   "invoices": 10,
   "latency_p50": 10.21,
-  "latency_p95": 11.89,
+  "latency_p95": 13.89,
   "recorded_on": "2026-12-21"
  },
- "max_retries": 0,
+ "max_retries": 2,
  "model": "claude-opus-5-5",
  "model_seconds_median": null,
  "overall": {
@@ -1036,6 +1036,6 @@
  },
  "provider": "claude",
  "recorded_on": "2026-12-21",
- "retried": 0,
+ "retried": 1,
  "review_expected_caught": "6/6"
 }
